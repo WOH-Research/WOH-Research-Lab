@@ -11,7 +11,7 @@ page-layout: full
 ::::: {.contact-left}
 
 ::: {.contact-kicker}
-CONTACT / WHO RESEARCH
+CONTACT / WOH RESEARCH LAB
 :::
 
 # Get in touch.
@@ -69,7 +69,7 @@ LINKS
 
 [Google Scholar →](#){.contact-small-link}
 
-[GitHub →](https://nasabiii.github.io/WHO-Research/){.contact-small-link}
+[GitHub →](https://nasabiii.github.io/WOH-Research-Lab/){.contact-small-link}
 
 ::::
 

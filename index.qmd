@@ -10,7 +10,7 @@ page-layout: full
 ::::: {.hero-copy}
 
 :::: {.eyebrow}
-WHO RESEARCH / VINUNIVERSITY
+WOH RESEARCH LAB / VINUNIVERSITY
 ::::
 
 # research team from abc123

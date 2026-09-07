@@ -225,7 +225,7 @@ LABEL
 DETAILS
 
 ::: {.award-meta}
-WHO RESEARCH
+WOH RESEARCH LAB
 :::
 
 :::::
