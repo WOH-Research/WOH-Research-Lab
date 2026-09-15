@@ -13,12 +13,13 @@ page-layout: full
 01
 :::
 
-## Editorial
+## Journal Articles
 
 :::::
 
 
 ::::: {.publication-list}
+
 
 :::: {.publication-item}
 
@@ -26,21 +27,91 @@ page-layout: full
 2026
 :::
 
-### hello world
+### Development of microbial source tracking markers for detection of human-associated Clostridium perfringens
 
 ::: {.publication-authors}
-Anh L. hello world
+T. T. H. Nguyen, T. Nakanishi, R. Gomi, S. Itoh
 :::
 
 ::: {.publication-meta}
-Institution - year - ...
+Water Research, 298, 125814
 :::
 
 ::: {.publication-links}
-[DOI](https://doi.org/) · [PDF](#)
+[DOI](https://doi.org/10.1016/j.watres.2026.125814) · [PDF](#)
 :::
 
 ::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### QMRA for assessing treatment needs of surface water for drinking: trends and challenges in fecal pathogen quantification
+
+::: {.publication-authors}
+T. T. H. Nguyen, M. Yasui, J. Zeng, T. Nakanishi, S. Itoh
+:::
+
+::: {.publication-meta}
+Journal of Water and Health, 23(10), 1269–1285
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.2166/wh.2025.096) · [PDF](#)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Cosubstrates in azo dye decolorization: From conventional anaerobic systems to microbial fuel cells
+
+::: {.publication-authors}
+T. H. Nguyen, A-V. Nguyen, T. T. H. Nguyen, T. Hidaka, T. Fujiwara, T. Watari, T. Yamaguchi
+:::
+
+::: {.publication-meta}
+Bioresource Technology, 436, 132962
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1016/j.biortech.2025.132962) · [PDF](#)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2023
+:::
+
+### Synthesis and optimization of visible-light-driven g-C₃N₄/CoMoO₄ for the removal of Tetracycline
+
+::: {.publication-authors}
+T. T. H. Nguyen, T. V. H. Tran, P. M. Nguyen, I. Kasuga
+:::
+
+::: {.publication-meta}
+Journal of Water and Environment Technology, 21(1), 1–18
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.2965/jwet.22-060) · [PDF](#)
+:::
+
+::::
+
 
 :::::
 
@@ -56,7 +127,7 @@ Institution - year - ...
 02
 :::
 
-## Journal Articles
+## Conference Presentations / Papers
 
 :::::
 
@@ -70,18 +141,14 @@ Institution - year - ...
 2026
 :::
 
-### hello world
+### Robust Multi-View Discovery of Dynamic Cell States via Probabilistic CCA Fusion and Deterministic HMM Smoothing
 
 ::: {.publication-authors}
-authors
+Minh Toan Hoang and Tien-Dung Do
 :::
 
 ::: {.publication-meta}
-Institution - year - ...
-:::
-
-::: {.publication-links}
-[DOI](https://doi.org/) · [PDF](#)
+Proceedings of the 16th International Conference on Biomedical Engineering and Technology (ICBET) · In press
 :::
 
 ::::
@@ -93,18 +160,14 @@ Institution - year - ...
 2025
 :::
 
-### hello world - name of journal
+### Microbial source tracking markers as reliable indicators of protozoa in surface water
 
 ::: {.publication-authors}
-authors ~~
+T. T. H. Nguyen, T. Muroyama, Y. Arai, Y. Morise, T. Nakanishi, M. Yasui, S. Itoh
 :::
 
 ::: {.publication-meta}
-Institution - year - ...
-:::
-
-::: {.publication-links}
-[DOI](https://doi.org/) · [PDF](#)
+The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN) · Kyoto, Japan
 :::
 
 ::::
@@ -116,18 +179,14 @@ Institution - year - ...
 2025
 :::
 
-### title
+### Development of human-specific genetic markers in Clostridium perfringens for microbial source tracking
 
 ::: {.publication-authors}
-authors
+T. T. H. Nguyen, T. Nakanishi, R. Gomi, S. Itoh
 :::
 
 ::: {.publication-meta}
-Institution - year - ...
-:::
-
-::: {.publication-links}
-[DOI](https://doi.org/) · [PDF](#)
+The 22nd Health Related Water Microbiology Conference (IWC-WM2025) · Amersfoort, Netherlands
 :::
 
 ::::
@@ -139,18 +198,14 @@ Institution - year - ...
 2025
 :::
 
-### title
+### Unsupervised Discovery of Dynamic Cell States via GNN and Hidden Markov Models
 
 ::: {.publication-authors}
-authors
+Minh Toan Hoang, Viet Quang Nguyen, Xuan Truong Dinh, Mazlee Bin Mazalan, and Tien-Dung Do
 :::
 
 ::: {.publication-meta}
-Institution - year - ...
-:::
-
-::: {.publication-links}
-[DOI](https://doi.org/) · [PDF](#)
+Proceedings of the 15th International Conference on Biomedical Engineering and Technology (ICBET) · IEEE
 :::
 
 ::::
@@ -159,21 +214,17 @@ Institution - year - ...
 :::: {.publication-item}
 
 ::: {.publication-year}
-2024
+2022
 :::
 
-### title
+### Synthesis and optimization of visible-light-driven g-C₃N₄/CoMoO₄ for the application of Tetracycline antibiotic removal
 
 ::: {.publication-authors}
-authors
+T. T. H. Nguyen, T. V. H. Tran, P. M. Nguyen, I. Kasuga
 :::
 
 ::: {.publication-meta}
-Institution - year - ...
-:::
-
-::: {.publication-links}
-[DOI](https://doi.org/) · [PDF](#)
+The Water and Environment Technology Conference (WET2022) · Virtual
 :::
 
 ::::
@@ -182,21 +233,17 @@ Institution - year - ...
 :::: {.publication-item}
 
 ::: {.publication-year}
-2024
+2021
 :::
 
-### title
+### Synthesis of g-C₃N₄/CoMoO₄ visible light active heterojunction photocatalyst for enhanced removal of antibiotic in the aqueous environment
 
 ::: {.publication-authors}
-authors
+T. T. H. Nguyen, T. V. H. Tran, P. M. Nguyen
 :::
 
 ::: {.publication-meta}
-Institution - year - ...
-:::
-
-::: {.publication-links}
-[DOI](https://doi.org/) · [PDF](#)
+The 15th ASEAN University Network Southeast Engineering Education Development Network Regional Conference in Environmental Engineering (SEED-RCEnvE2021) · Virtual
 :::
 
 ::::
@@ -216,73 +263,6 @@ Institution - year - ...
 03
 :::
 
-## Conference Papers
-
-:::::
-
-
-::::: {.publication-list}
-
-
-:::: {.publication-item}
-
-::: {.publication-year}
-2026
-:::
-
-### title
-
-::: {.publication-authors}
-Author One, Author Two, Author Three.
-:::
-
-::: {.publication-meta}
-Conference Name · Location · 2026
-:::
-
-::: {.publication-links}
-[PAPER](#) · [PROJECT](#)
-:::
-
-::::
-
-
-:::: {.publication-item}
-
-::: {.publication-year}
-2025
-:::
-
-### Paper title
-
-::: {.publication-authors}
-Author One, Author Two.
-:::
-
-::: {.publication-meta}
-Conference Name · 2025
-:::
-
-::: {.publication-links}
-[PAPER](#)
-:::
-
-::::
-
-
-:::::
-
-::::::
-
-
-:::::: {.publication-group}
-
-::::: {.publication-group-heading}
-
-::: {.publication-group-number}
-04
-:::
-
 ## Other Publications
 
 :::::
@@ -294,21 +274,32 @@ Conference Name · 2025
 :::: {.publication-item}
 
 ::: {.publication-year}
-2024
+In preparation
 :::
 
-### title
+### Microbial source tracking markers for protozoan risk assessment: evaluation and QMRA-based thresholds in a wastewater-impacted watershed
 
 ::: {.publication-authors}
-author
+T. T. H. Nguyen, T. Nakanishi, Y. Arai, Y. Morise, T. Muroyama, M. Yasui, S. Itoh
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+Under review
+:::
+
+### Management of surface water resources: significance of artificial intelligence in water sustainability
+
+::: {.publication-authors}
+T. V. H. Tran, T. T. H. Nguyen, M. V., T. A. H. Nguyen, K. Q. Le, A. L.
 :::
 
 ::: {.publication-meta}
-Institution - year - ...
-:::
-
-::: {.publication-links}
-[VIEW](#)
+In *Artificial Intelligence Driven Strategies for Conservation of Surface Water Resources* · CRC Press
 :::
 
 ::::

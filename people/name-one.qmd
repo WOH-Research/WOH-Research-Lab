@@ -1,0 +1,126 @@
+---
+page-layout: full
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/team-1.jpg){.profile-photo}
+
+::: {.profile-name}
+# Nguyen Thi Thu Huong
+:::
+
+::: {.profile-role}
+Postdoctoral Researcher
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[huong.ntt5@vinuni.edu.vn](mailto:huong.ntt5@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LINKS
+:::
+
+[GOOGLE SCHOLAR →](https://scholar.google.com/citations?user=Lfn4rMYAAAAJ&hl)
+
+[ORCID →](https://orcid.org/0009-0004-3036-8540)
+
+[LINKEDIN →](https://www.linkedin.com/in/huong-nguyen-tt/)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Environmental microbiology
+
+Environmental genomics
+
+Wastewater treatment technology
+
+Microbial source tracking (MST)
+
+Quantitative microbial risk assessment (QMRA)
+
+Antimicrobial resistance (AMR).
+
+:::
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Dr. Nguyen Thi Thu Huong is an environmental engineer specializing in microbial source tracking and quantitative microbial risk assessment and currently a Postdoctoral Researcher at VinUniversity. She holds a Ph.D. in Environmental Engineering from Kyoto University. Her research integrates molecular biology assays with computational data modeling to safeguard water resources, advance environmental genomics, and improve wastewater treatment technologies.
+
+## Research Interests
+
+- Environmental microbiology
+- Environmental genomics
+- Wastewater treatment technology
+- Microbial source tracking (MST)
+- Quantitative microbial risk assessment (QMRA)
+- Antimicrobial resistance (AMR).
+
+
+## Education
+
+**PhD in Environmental Engineering**  
+Kyoto University (Kyoto, Japan) | Oct 2022 – Nov 2025
+
+**M.Sc. in Environmental Technology**  
+Vietnam Japan University (Hanoi, Vietnam) | Oct 2020 – Jul 2022
+
+**B.A. in Economics (Minor: Environmental Economics)**
+National Economic University (Hanoi, Vietnam) | Aug 2013 – Jul 2017
+
+
+## Professional Experience
+
+**Project Coordinator @ Nexus Frontier Tech Ltd., (Hanoi, Vietnam)  |  Apr 2018 – Sep 2019**
+
+- Coordinated the design and delivery of machine learning training programs that equipped computer science students with AI skills and facilitated industry internship placements.
+- Planned and coordinated government-sponsored technology events, including summits, hackathons, and networking sessions, engaging stakeholders from academia, industry, and the startup ecosystem.
+
+:::::
+
+
+::::::
+
+:::::::

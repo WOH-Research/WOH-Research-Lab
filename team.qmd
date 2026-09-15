@@ -2,256 +2,163 @@
 page-layout: full
 ---
 
-::::::: {.team-page}
+::::::: {.people-page}
 
-:::::: {.team-group}
+:::::: {.people-heading}
 
-::::: {.team-group-heading}
-
-::: {.team-group-number}
+::: {.people-heading-number}
 01
 :::
 
-## Prof
-
-:::::
-
-
-::::: {.team-grid}
-
-
-:::: {.member-card}
-
-![](images/teams/team-1.jpg){.member-photo}
-
-### Name One
-
-::: {.member-role}
-Principal Investigator
-:::
-
-::: {.member-affiliation}
-VinUniversity
-:::
-
-::: {.member-contact}
-
-[EMAIL](mailto:name@vinuni.edu.vn)
-
-[GOOGLE SCHOLAR](https://scholar.google.com/)
-
-:::
-
-::::
-
-
-:::::
+## Our Team
 
 ::::::
 
 
+:::::: {.people-grid}
 
-:::::: {.team-group}
 
-::::: {.team-group-heading}
+::::: {.person-card}
 
-::: {.team-group-number}
-02
+![](images/teams/team-1.jpg){.person-card-photo}
+
+### Nguyen Thi Thu Huong
+
+::: {.person-card-role}
+Postdoctoral Researcher
 :::
 
-## Collaborators / Professors
-
-:::::
-
-
-::::: {.team-grid}
-
-
-:::: {.member-card}
-
-![](images/teams/team-2.jpg){.member-photo}
-
-### Name Two
-
-::: {.member-role}
-Collaborator · Professor
-:::
-
-::: {.member-affiliation}
-University / Institution
-:::
-
-::: {.member-contact}
-
-[EMAIL](mailto:name@university.edu)
-
-[PROFILE](https://example.com)
-
-:::
-
-::::
-
-
-
-:::: {.member-card}
-
-![](images/teams/team-3.jpg){.member-photo}
-
-### Name Three
-
-::: {.member-role}
-Collaborator · Professor
-:::
-
-::: {.member-affiliation}
-University / Institution
-:::
-
-::: {.member-contact}
-
-[EMAIL](mailto:name@university.edu)
-
-[PROFILE](https://example.com)
-
-:::
-
-::::
-
-
-
-:::: {.member-card}
-
-![](images/teams/team-4.jpg){.member-photo}
-
-### Name Four
-
-::: {.member-role}
-Collaborator · Professor
-:::
-
-::: {.member-affiliation}
-University / Institution
-:::
-
-::: {.member-contact}
-
-[EMAIL](mailto:name@university.edu)
-
-[PROFILE](https://example.com)
-
-:::
-
-::::
-
-
-
-:::: {.member-card}
-
-::: {.member-placeholder}
-NF
-:::
-
-### Name Five
-
-::: {.member-role}
-Collaborator · Professor
-:::
-
-::: {.member-affiliation}
-University / Institution
-:::
-
-::: {.member-contact}
-
-[EMAIL](mailto:name@university.edu)
-
-[PROFILE](https://example.com)
-
-:::
-
-::::
-
-
-:::::
-
-::::::
-
-
-
-:::::: {.team-group}
-
-::::: {.team-group-heading}
-
-::: {.team-group-number}
-03
-:::
-
-## Researchers & Students
-
-:::::
-
-
-::::: {.team-grid}
-
-
-:::: {.member-card}
-
-::: {.member-placeholder}
-RS
-:::
-
-### Researcher Name
-
-::: {.member-role}
-Researcher
-:::
-
-::: {.member-affiliation}
+::: {.person-card-institution}
 VinUniversity
 :::
 
-::: {.member-contact}
-
-[EMAIL](mailto:name@vinuni.edu.vn)
-
-[PROFILE](https://example.com)
-
+::: {.person-card-action}
+VIEW PROFILE →
 :::
 
-::::
-
-
-
-:::: {.member-card}
-
-::: {.member-placeholder}
-GS
-:::
-
-### Student Name
-
-::: {.member-role}
-Graduate Student
-:::
-
-::: {.member-affiliation}
-VinUniversity
-:::
-
-::: {.member-contact}
-
-[EMAIL](mailto:name@vinuni.edu.vn)
-
-[PROFILE](https://example.com)
-
-:::
-
-::::
-
+[View profile](people/name-one.qmd){.person-card-link}
 
 :::::
 
-::::::
 
+::::: {.person-card}
+
+![](images/teams/team-2.jpg){.person-card-photo}
+
+### Hoang Minh Toan
+
+::: {.person-card-role}
+Research Assistant
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/name-two.qmd){.person-card-link}
+
+:::::
+
+::::: {.person-card}
+
+![](images/teams/team-3.jpg){.person-card-photo}
+
+### Pham Nguyen Thanh Tung
+
+::: {.person-card-role}
+Research Assistant
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/name-three.qmd){.person-card-link}
+
+:::::
+
+
+::::: {.person-card}
+
+![](images/teams/team-4.jpg){.person-card-photo}
+
+### Name
+
+::: {.person-card-role}
+Role
+:::
+
+::: {.person-card-institution}
+Institution
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/name-four.qmd){.person-card-link}
+
+:::::
+
+
+::::: {.person-card}
+
+::: {.person-card-placeholder}
+NSB
+:::
+
+### Name
+
+::: {.person-card-role}
+Role
+:::
+
+::: {.person-card-institution}
+Institution
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/name-five.qmd){.person-card-link}
+
+:::::
+
+
+::::: {.person-card}
+
+::: {.person-card-placeholder}
+NSB
+:::
+
+### Name
+
+::: {.person-card-role}
+Role
+:::
+
+::: {.person-card-institution}
+Institution
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/student-name.qmd){.person-card-link}
+
+:::::
+
+
+::::::
 
 :::::::

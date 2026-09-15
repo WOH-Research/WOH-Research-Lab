@@ -1,0 +1,122 @@
+---
+page-layout: full
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/team-2.jpg){.profile-photo}
+
+::: {.profile-name}
+# Hoang Minh Toan
+:::
+
+::: {.profile-role}
+Research Assistant
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[toan.hm@vinuni.edu.vn](mailto:toan.hm@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LINKS
+:::
+
+[GITHUB →](https://github.com/toan01072003)
+
+[ORCID →](https://orcid.org/0009-0006-7756-069X)
+
+[LINKEDIN →](https://www.linkedin.com/in/to%C3%A0n-ho%C3%A0ng-4517061b7/)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Biomedical computer vision
+
+Computational pathology
+
+Bacterial colony imaging
+
+Model-Informed Precision Dosing (MIPD)
+
+:::
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Hoang Minh Toan is an AI Researcher specializing in computational biology and medical imaging currently Research Assistant in VinUniversity. Her work focuses on applying generative models to time-lapse microscopy, developing classification systems for whole-slide computational pathology, and optimizing Bayesian methods for individualized drug dosing. She currently serves as an AI Researcher at Thinkslabs Company and a Research Assistant at the Posts and Telecommunications Institute of Technology (PTIT) in Hanoi.
+
+## Research Interests
+
+- Biomedical computer vision
+- Computational pathology
+- Bacterial colony imaging
+- Model-Informed Precision Dosing (MIPD)
+
+
+## Professional Experience
+
+**AI Researcher @ Thinkslabs Company | Feb. 2025 – Present**
+
+* Developed whole-slide image (WSI) processing and annotation workflows for hospitals.
+* Built classification and segmentation AI models for medical imaging.
+* Translated stakeholder requirements into functional AI system workflows.
+
+**Research Assistant @ Posts and Telecommunications Institute of Technology (PTIT) | Aug. 2024 – Present**
+
+* Conducted computational biology research focused on time-lapse microscopy.
+* Co-authored and presented research manuscripts at international conferences.
+* Applied GANs and diffusion models to simulate dynamic cellular behaviors.
+* Implemented multi-view representation-learning for biological and image features.
+* Optimized Bayesian methods for individualized drug dosing.
+
+**AI Intern @ SOTATEK Company | Sep. 2025 – Dec. 2025**
+
+* Developed AI-agent workflows for translation, OCR, and quality checking.
+* Deployed and synchronized LLM services across remote servers.
+
+:::::
+
+
+::::::
+
+:::::::

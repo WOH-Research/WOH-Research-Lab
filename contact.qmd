@@ -32,7 +32,7 @@ For research collaborations, academic enquiries, student opportunities, or other
 GENERAL ENQUIRIES
 :::
 
-[25anh.ln2@vinuni.edu.vn (for example)](mailto:research@vinuni.edu.vn){.contact-main-link}
+[peiyee.w@vinuni.edu.vn](mailto:peiyee.w@vinuni.edu.vn){.contact-main-link}
 
 ::::
 
@@ -66,8 +66,6 @@ We welcome conversations with researchers, institutions, and students interested
 ::: {.contact-label}
 LINKS
 :::
-
-[Google Scholar →](#){.contact-small-link}
 
 [GitHub →](https://nasabiii.github.io/WOH-Research-Lab/){.contact-small-link}
 

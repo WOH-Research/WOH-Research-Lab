@@ -13,10 +13,10 @@ page-layout: full
 WOH RESEARCH LAB / VINUNIVERSITY
 ::::
 
-# research team from abc123
+# Translating biological complexity into global solutions.
 
 :::: {.hero-text}
-We are a multidisciplinary research team ...... description .....
+We are a multidisciplinary research team at VinUniversity operating at the intersection of artificial intelligence, clinical medicine, and environmental engineering. By leveraging advanced computational modeling, we translate complex biological data into actionable global solutions.
 ::::
 
 :::: {.hero-actions}
@@ -37,7 +37,7 @@ We are a multidisciplinary research team ...... description .....
 
 ::: {.meta-block}
 [APPROACH]{.meta-label}  
-[Interdisciplinary]{.meta-value}
+[Computation]{.meta-value}
 :::
 
 ::: {.meta-block}
@@ -70,15 +70,15 @@ We are a multidisciplinary research team ...... description .....
 :::
 
 ::: {.floating-chip .chip-1}
-Health Systems
+Environmental Health & Microbiology
 :::
 
 ::: {.floating-chip .chip-2}
-Data & Innovation
+Computatioinal Molecular Biology
 :::
 
 ::: {.floating-chip .chip-3}
-Global Health
+Clinical AI & Medical Imaging
 :::
 
 ::::
@@ -110,9 +110,9 @@ Global Health
 01
 :::
 
-### Global Health
+### Environmental Health & Microbiology
 
-Research addressing major population health challenges through evidence, implementation, and policy-oriented inquiry.
+Research addressing ecological safety and public health through wastewater treatment technologies, microbial source tracking, quantitative risk assessment, and antimicrobial resistance monitoring.
 
 ::::
 
@@ -123,9 +123,9 @@ Research addressing major population health challenges through evidence, impleme
 02
 :::
 
-### Health Systems
+### Computational Molecular Biology
 
-Work focused on quality of care, access, delivery models, and strengthening healthcare institutions and services.
+Interdisciplinary approaches combining geometric deep learning and foundation models to decode biological sequences, protein structures, environmental genomics, and gene regulatory networks.
 
 ::::
 
@@ -136,9 +136,9 @@ Work focused on quality of care, access, delivery models, and strengthening heal
 03
 :::
 
-### Data & Innovation
+### Clinical AI & Medical Imaging
 
-Interdisciplinary approaches combining analytics, digital tools, and translational research for real-world impact.
+AI applications for clinical medicine, focusing on biomedical computer vision, computational pathology, and model-informed precision dosing to improve diagnostics and individualized patient care.
 
 ::::
 
@@ -170,8 +170,8 @@ Interdisciplinary approaches combining analytics, digital tools, and translation
 
 ![](images/teams/team-1.jpg){.team-photo}
 
-[NAME ONE]{.team-person-name}  
-[Researcher]{.team-person-role}
+[Nguyen Thi Thu Huong]{.team-person-name}  
+[Postdoctoral Researcher]{.team-person-role}
 
 :::
 
@@ -180,8 +180,8 @@ Interdisciplinary approaches combining analytics, digital tools, and translation
 
 ![](images/teams/team-2.jpg){.team-photo}
 
-[NAME TWO]{.team-person-name}  
-[Researcher]{.team-person-role}
+[Hoang Minh Toan]{.team-person-name}  
+[Research Assistant]{.team-person-role}
 
 :::
 
@@ -190,8 +190,8 @@ Interdisciplinary approaches combining analytics, digital tools, and translation
 
 ![](images/teams/team-3.jpg){.team-photo}
 
-[NAME THREE]{.team-person-name}  
-[Researcher]{.team-person-role}
+[Pham Nguyen Thanh Tung]{.team-person-name}  
+[Research Assistant]{.team-person-role}
 
 :::
 
@@ -200,8 +200,8 @@ Interdisciplinary approaches combining analytics, digital tools, and translation
 
 ![](images/teams/team-4.jpg){.team-photo}
 
-[NAME FOUR]{.team-person-name}  
-[Researcher]{.team-person-role}
+[WOH PEI YEE]{.team-person-name}  
+[Professor]{.team-person-role}
 
 :::
 
@@ -244,9 +244,26 @@ Interdisciplinary approaches combining analytics, digital tools, and translation
 
 ::: {.list-body}
 
-#### Publication title
+####  Development of microbial source tracking markers for detection of human-associated Clostridium perfringens.
 
-Journal Name
+Water Research
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2026
+:::
+
+::: {.list-body}
+
+#### Generative Models for Time-Lapse Cell Datasets: A Structured Review of GAN and Diffusion Approaches.
+
+Journal of Conmputer Science and Cybernetics
 
 :::
 
@@ -261,14 +278,13 @@ Journal Name
 
 ::: {.list-body}
 
-#### Publication title
+#### QMRA for assessing treatment needs of surface water for drinking: trends and challenges in fecal pathogen quantification
 
-Journal Name
+Journal of Water and Health
 
 :::
 
 ::::
-
 
 :::: {.list-row}
 
@@ -278,9 +294,25 @@ Journal Name
 
 ::: {.list-body}
 
-#### Publication title
+#### Cosubstrates in azo dye decolorization: From conventional anaerobic systems to microbial fuel cells. 
 
-Journal Name
+Bioresource Technology
+
+:::
+
+::::
+
+:::: {.list-row}
+
+::: {.list-year}
+2023
+:::
+
+::: {.list-body}
+
+#### Synthesis and optimization of visible-light-driven g-C₃N₄/CoMoO₄ for the removal of Tetracycline. 
+
+Journal of Water and Environment Technology
 
 :::
 
@@ -313,14 +345,14 @@ Journal Name
 :::: {.list-row}
 
 ::: {.list-year}
-2026
+2025
 :::
 
 ::: {.list-body}
 
-#### Award
+#### International Research Conference Presentation Grant
 
-Institution
+Kyoto University Foundation for the Promotion of Education and Research
 
 :::
 
@@ -335,9 +367,9 @@ Institution
 
 ::: {.list-body}
 
-#### Grant
+#### Best Oral Presentation Award
 
-Institution
+The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN)
 
 :::
 

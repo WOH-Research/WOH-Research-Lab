@@ -1,0 +1,116 @@
+---
+page-layout: full
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/team-2.jpg){.profile-photo}
+
+::: {.profile-name}
+# Pham Nguyen Thanh Tung
+::: 
+
+::: {.profile-role}
+Research Assistant
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[tung.pnt@vinuni.edu.vn](mailto:tung.pnt@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LINKS
+:::
+
+[ORCID →](https://orcid.org/0009-0000-9627-1750)
+
+[LINKEDIN →](https://www.linkedin.com/in/thanh-tung-pham-nguyen-32b61b1a6/)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Protein structure representation learning
+
+Foundation models for biological sequences
+
+Genomics
+
+Gene regulatory networks
+
+Geometric deep learning
+
+:::
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Pham Nguyen Thanh Tung is a Research Assistant specializing in machine learning and deep learning. He holds a Bachelor’s degree in Artificial Intelligence from FPT University, where he received the Golden Toad Award as the top-ranked IT student. His current research bridges AI and computational biology, with a focus on geometric deep learning, protein structure representation, and foundation models for biological sequences and gene regulatory networks.
+
+## Research Interests
+
+- Protein structure representation learning
+- Foundation models for biological sequences
+- Genomics
+- Gene regulatory networks
+- Geometric deep learning
+
+
+## Education
+
+**Bachelor’s Degree in Artificial Intelligence**  
+FPT University
+
+
+## Awards & Honors
+
+* The Golden Toad Award (Top-ranked student, Faculty of Information Technology), FPT University (2024)
+
+* 70% Academic Scholarship (Four-year program), FPT University (2021)
+
+* Second Prize, Hanoi Biology Olympiad (2018)
+
+:::::
+
+
+::::::
+
+:::::::

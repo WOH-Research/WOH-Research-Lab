@@ -13,9 +13,9 @@ page-layout: full
 FEATURED RECOGNITION · 2025
 :::
 
-## Conference Award
+## Best Oral Presentation Awards
 
-NAME
+The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN) - Kyoto - Japan
 
 ::: {.award-featured-link}
 [VIEW RECOGNITION →](#)
@@ -59,19 +59,19 @@ AWARD
 ::::: {.award-card}
 
 ::: {.award-card-label}
-NAME
+GRANT
 :::
 
 ::: {.award-big-number}
 02
 :::
 
-### NAME
+### International Research Conference Presentation GRant
 
-DETAILS
+2,500 USD Granted
 
 ::: {.award-meta}
-2024 · INSTITUTION
+2025 · Kyoto University Foundation for the Promotion of Education and Research
 :::
 
 :::::
@@ -81,19 +81,19 @@ DETAILS
 ::::: {.award-card}
 
 ::: {.award-card-label}
-JOURNAL ARTICLES
+Award type
 :::
 
 ::: {.award-big-number}
 03
 :::
 
-### Peer-reviewed journal articles published or accepted
+### Award name
 
-TOP 1
+Award details
 
 ::: {.award-meta}
-RESEARCH OUTPUT
+Year · Institution
 :::
 
 :::::
@@ -103,19 +103,19 @@ RESEARCH OUTPUT
 ::::: {.award-card}
 
 ::: {.award-card-label}
-NAME
+Award type
 :::
 
 ::: {.award-big-number}
 04
 :::
 
-### NAME
+### Award name
 
-DETAILS
+Award details
 
 ::: {.award-meta}
-PEER-REVIEWED CONFERENCES ETC
+Year · Institution
 :::
 
 :::::
@@ -125,19 +125,19 @@ PEER-REVIEWED CONFERENCES ETC
 ::::: {.award-card}
 
 ::: {.award-card-label}
-NAME
+Award type
 :::
 
 ::: {.award-big-number}
 05
 :::
 
-### TITLE
+### Award name
 
-Presented at leading conferences including ...
+Award details
 
 ::: {.award-meta}
-INTERNATIONAL PRESENTATIONS
+Year · Institution
 :::
 
 :::::
@@ -147,19 +147,19 @@ INTERNATIONAL PRESENTATIONS
 ::::: {.award-card}
 
 ::: {.award-card-label}
-LABEL
+Award type
 :::
 
 ::: {.award-big-number}
 06
 :::
 
-### Invited talks delivered
+### Award name
 
-Delivered regionally and internationally across universities, research institutions, and conferences.
+Award details
 
 ::: {.award-meta}
-ACADEMIC ENGAGEMENT
+Year · Institution
 :::
 
 :::::
@@ -169,19 +169,19 @@ ACADEMIC ENGAGEMENT
 ::::: {.award-card}
 
 ::: {.award-card-label}
-LABEL
+Award type
 :::
 
 ::: {.award-big-number}
 07
 :::
 
-### Journal articles submitted or in progress
+### Award name
 
-NAME
+Award details
 
 ::: {.award-meta}
-ONGOING RESEARCH
+Year · Institution
 :::
 
 :::::
@@ -191,19 +191,19 @@ ONGOING RESEARCH
 ::::: {.award-card}
 
 ::: {.award-card-label}
-BOOK CHAPTER
+Award type
 :::
 
 ::: {.award-big-number}
 08
 :::
 
-### Book chapter published
+### Award name
 
-NAME
+Award details
 
 ::: {.award-meta}
-YEAR - INSTITUTION
+Year · Institution
 :::
 
 :::::
@@ -213,19 +213,19 @@ YEAR - INSTITUTION
 ::::: {.award-card .award-card-accent}
 
 ::: {.award-card-label}
-LABEL
+Award type
 :::
 
 ::: {.award-big-number}
 09
 :::
 
-### NAME
+### Award name
 
-DETAILS
+Award details
 
 ::: {.award-meta}
-WOH RESEARCH LAB
+Year · Institution
 :::
 
 :::::
