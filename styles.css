@@ -1503,6 +1503,7 @@ main.content {
   width: 175px;
   height: 175px;
   object-fit: cover;
+  object-position: center 10%;
   border-radius: 50%;
   border: 5px solid var(--paper);
   box-shadow: 0 16px 38px rgba(23, 31, 48, 0.13);
@@ -4010,6 +4011,8 @@ main.content {
 
   object-fit: cover;
 
+  object-position: center 10%;
+
   border-radius: 50%;
 
   filter:
@@ -4454,6 +4457,8 @@ main.content {
     18px;
 
   object-fit: cover;
+
+  object-position: center 10%;
 
   border-radius: 50%;
 
