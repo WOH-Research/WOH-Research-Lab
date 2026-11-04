@@ -210,7 +210,7 @@ Year · Institution
 
 
 
-::::: {.award-card .award-card-accent}
+::::: {.award-card}
 
 ::: {.award-card-label}
 Award type
