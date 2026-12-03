@@ -1,0 +1,121 @@
+---
+page-layout: full
+pagetitle: "Projects"
+---
+
+:::::::: {.awards-page}
+
+
+:::::: {.page-hero}
+
+::: {.page-kicker}
+WOH Research Lab · Research
+:::
+
+## Projects[.]{.page-hero-dot}
+
+::: {.page-hero-intro}
+Current and past research projects of the WOH Research Lab.
+:::
+
+::::::
+
+
+::::::: {.awards-section}
+
+:::::: {.awards-grid}
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Ongoing
+:::
+
+::: {.award-big-number}
+01
+:::
+
+### Project name
+
+Short project description.
+
+::: {.award-meta}
+Year – Present · Funder / Partner
+:::
+
+:::::
+
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Ongoing
+:::
+
+::: {.award-big-number}
+02
+:::
+
+### Project name
+
+Short project description.
+
+::: {.award-meta}
+Year – Present · Funder / Partner
+:::
+
+:::::
+
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Completed
+:::
+
+::: {.award-big-number}
+03
+:::
+
+### Project name
+
+Short project description.
+
+::: {.award-meta}
+Year – Year · Funder / Partner
+:::
+
+:::::
+
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Completed
+:::
+
+::: {.award-big-number}
+04
+:::
+
+### Project name
+
+Short project description.
+
+::: {.award-meta}
+Year – Year · Funder / Partner
+:::
+
+:::::
+
+
+::::::
+
+:::::::
+
+
+::::::::

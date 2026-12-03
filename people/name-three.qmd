@@ -1,5 +1,6 @@
 ---
 page-layout: full
+pagetitle: "Pham Nguyen Thanh Tung"
 ---
 
 ::::::: {.profile-page}
@@ -12,11 +13,11 @@ page-layout: full
 
 :::::: {.profile-hero}
 
-![](../images/teams/team-2.jpg){.profile-photo}
+![](../images/teams/team-3.jpg){.profile-photo}
 
 ::: {.profile-name}
 # Pham Nguyen Thanh Tung
-::: 
+:::
 
 ::: {.profile-role}
 Research Assistant

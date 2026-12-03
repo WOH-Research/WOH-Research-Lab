@@ -1,54 +1,39 @@
 ---
 page-layout: full
+pagetitle: "Grants + Awards"
 ---
 
 :::::::: {.awards-page}
 
 
-::::::: {.awards-featured}
+:::::: {.page-hero}
 
-:::::: {.award-featured-copy}
-
-::: {.award-eyebrow}
-FEATURED RECOGNITION · 2025
+::: {.page-kicker}
+WOH Research Lab · Recognition
 :::
 
-## Best Oral Presentation Awards
+## Grants & Awards[.]{.page-hero-dot}
 
-The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN) - Kyoto - Japan
-
-::: {.award-featured-link}
-[VIEW RECOGNITION →](#)
+::: {.page-hero-intro}
+Research funding and recognition earned by members of the lab.
 :::
 
-::::::
-
-
-:::::: {.award-featured-mark}
-
-::: {.award-featured-number}
-01
-:::
-
-::: {.award-featured-word}
-AWARD
+::: {.page-jump}
+[Awards](#awards) [Grants](#grants)
 :::
 
 ::::::
 
-:::::::
 
-
-
-::::::: {.awards-section}
+::::::: {#awards .awards-section}
 
 :::::: {.awards-section-heading}
 
 ::: {.awards-section-number}
-02
+01
 :::
 
-## Press & Recognition
+## Awards
 
 ::::::
 
@@ -59,16 +44,311 @@ AWARD
 ::::: {.award-card}
 
 ::: {.award-card-label}
-GRANT
+Fellowship
+:::
+
+::: {.award-big-number}
+01
+:::
+
+### Singapore Academies South-East Asia Fellowship (SASEAF)
+
+Dr. Peggy Woh
+
+::: {.award-meta}
+2026 · Singapore Academies
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Scholarship
 :::
 
 ::: {.award-big-number}
 02
 :::
 
-### International Research Conference Presentation GRant
+### One Health Platform Germany Scholarship
 
-2,500 USD Granted
+Dr. Peggy Woh
+
+::: {.award-meta}
+2026 · Germany
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Bursary
+:::
+
+::: {.award-big-number}
+03
+:::
+
+### AMR – Genomes, Big Data and Emerging Technologies Bursary
+
+Dr. Peggy Woh
+
+::: {.award-meta}
+2026 · Wellcome Connecting Science
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Conference Award
+:::
+
+::: {.award-big-number}
+04
+:::
+
+### Best Oral Presentation Awards
+
+Nguyen Thi Thu Huong · The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN), Kyoto, Japan
+
+::: {.award-meta}
+2025 · 31st KKNN Symposium
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Conference Award
+:::
+
+::: {.award-big-number}
+05
+:::
+
+### Best 2nd Poster Award
+
+Nguyen Dang Khoa · “Influences of Extraction Conditions on Polyphenols, Chlorophyll, and Antioxidant Activity of *Camellia sinensis*”
+
+::: {.award-meta}
+2025 · 3rd International Conference on Biotechnology, Ho Chi Minh City Open University
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Bursary
+:::
+
+::: {.award-big-number}
+06
+:::
+
+### Antimicrobial Resistance in Bacterial Pathogens Bursary
+
+Dr. Peggy Woh
+
+::: {.award-meta}
+2025 · Wellcome Connecting Science
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Bursary
+:::
+
+::: {.award-big-number}
+07
+:::
+
+### Next Generation Sequencing Bioinformatics Asia Bursary
+
+Dr. Peggy Woh
+
+::: {.award-meta}
+2024 · Wellcome Connecting Science
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Conference Award
+:::
+
+::: {.award-big-number}
+08
+:::
+
+### 3rd Prize, Oral Presentation
+
+Nguyen Ngan Ha · Learning disabilities in medical and nursing education
+
+::: {.award-meta}
+2024 · 8th Annual Conference of the Vietnam Association for Medical Education (VAME)
+:::
+
+:::::
+
+
+::::::
+
+:::::::
+
+
+
+::::::: {#grants .awards-section}
+
+:::::: {.awards-section-heading}
+
+::: {.awards-section-number}
+02
+:::
+
+## Grants
+
+::::::
+
+
+:::::: {.awards-grid}
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Research Grant · PI
+:::
+
+::: {.award-big-number}
+01
+:::
+
+### AI-assisted bacterial identification using colony imaging to reduce clinical laboratory screening time
+
+USD 100,000 · Dr. Peggy Woh · VUNI.2526.IHS.06
+
+::: {.award-meta}
+2026 – 2029 · VinUni Innovations in Health Sciences Grant
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Research Grant · Co-PI
+:::
+
+::: {.award-big-number}
+02
+:::
+
+### Eradication of *Helicobacter pylori* and gastric cancer in Vietnam
+
+USD 100,000 · Dr. Peggy Woh · VUNI.2526.AREP.015
+
+::: {.award-meta}
+2026 – 2028 · VinUni Accelerating Research Excellence Program
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Research Grant · PI
+:::
+
+::: {.award-big-number}
+03
+:::
+
+### A multi-modal machine learning model for antimicrobial resistance prediction
+
+USD 20,000 · Dr. Peggy Woh · CHS_UNI.2025.DA054
+
+::: {.award-meta}
+2026 – 2028 · VinUni Seed Grant
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Collaboration Grant
+:::
+
+::: {.award-big-number}
+04
+:::
+
+### Australian IEIF ASEAN Research Collaboration Project
+
+Dr. Peggy Woh
+
+::: {.award-meta}
+2026 · Australia
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Travel Grant
+:::
+
+::: {.award-big-number}
+05
+:::
+
+### Fully Funded Travel Grant, 9th World One Health Congress
+
+Nguyen Ngan Ha · Lisbon, Portugal
+
+::: {.award-meta}
+2026 · World One Health Congress (WOHC)
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Travel Grant
+:::
+
+::: {.award-big-number}
+06
+:::
+
+### International Research Conference Presentation Grant
+
+2,500 USD Granted · Nguyen Thi Thu Huong
 
 ::: {.award-meta}
 2025 · Kyoto University Foundation for the Promotion of Education and Research
@@ -77,155 +357,148 @@ GRANT
 :::::
 
 
-
 ::::: {.award-card}
 
 ::: {.award-card-label}
-Award type
-:::
-
-::: {.award-big-number}
-03
-:::
-
-### Award name
-
-Award details
-
-::: {.award-meta}
-Year · Institution
-:::
-
-:::::
-
-
-
-::::: {.award-card}
-
-::: {.award-card-label}
-Award type
-:::
-
-::: {.award-big-number}
-04
-:::
-
-### Award name
-
-Award details
-
-::: {.award-meta}
-Year · Institution
-:::
-
-:::::
-
-
-
-::::: {.award-card}
-
-::: {.award-card-label}
-Award type
-:::
-
-::: {.award-big-number}
-05
-:::
-
-### Award name
-
-Award details
-
-::: {.award-meta}
-Year · Institution
-:::
-
-:::::
-
-
-
-::::: {.award-card}
-
-::: {.award-card-label}
-Award type
-:::
-
-::: {.award-big-number}
-06
-:::
-
-### Award name
-
-Award details
-
-::: {.award-meta}
-Year · Institution
-:::
-
-:::::
-
-
-
-::::: {.award-card}
-
-::: {.award-card-label}
-Award type
+Mobility Grant
 :::
 
 ::: {.award-big-number}
 07
 :::
 
-### Award name
+### Ernst Mach Grant Worldwide
 
-Award details
+Dr. Peggy Woh · Postdoctoral visiting scholar, University of Veterinary Medicine Vienna
 
 ::: {.award-meta}
-Year · Institution
+2025 · Austria
 :::
 
 :::::
 
 
-
 ::::: {.award-card}
 
 ::: {.award-card-label}
-Award type
+Travel Grant
 :::
 
 ::: {.award-big-number}
 08
 :::
 
-### Award name
+### NTDAsia Early Career Scholar Travel Grant
 
-Award details
+Dr. Peggy Woh · Thailand
 
 ::: {.award-meta}
-Year · Institution
+2025 · NTDAsia
 :::
 
 :::::
 
 
-
 ::::: {.award-card}
 
 ::: {.award-card-label}
-Award type
+Travel Grant
 :::
 
 ::: {.award-big-number}
 09
 :::
 
-### Award name
+### ICTMM 2024 Asia Pacific Developing Country Travel Grant
 
-Award details
+Dr. Peggy Woh · Student & Young Scientist, Malaysia
 
 ::: {.award-meta}
-Year · Institution
+2024 · ICTMM
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Seed Grant
+:::
+
+::: {.award-big-number}
+10
+:::
+
+### U.S.–ASEAN Science, Technology, Innovation and Cooperation (STIC) Seed Grant
+
+Dr. Peggy Woh · AI-powered AMR prediction models in *Salmonella*
+
+::: {.award-meta}
+2023 · U.S.–ASEAN STIC
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Research Grant · PI
+:::
+
+::: {.award-big-number}
+11
+:::
+
+### DAAD Germany / RGC Hong Kong Joint Research Scheme
+
+Dr. Peggy Woh · One Health AMR collaboration between Hong Kong and Germany · G-PolyU507/23
+
+::: {.award-meta}
+DAAD Germany · Research Grants Council, Hong Kong
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Mobility Grant
+:::
+
+::: {.award-big-number}
+12
+:::
+
+### Ernst Mach Grant, Eurasia-Pacific Uninet Award
+
+Dr. Peggy Woh
+
+::: {.award-meta}
+2022 · Austria
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Research Grant · PI
+:::
+
+::: {.award-big-number}
+13
+:::
+
+### Anti-inflammatory effects of natural compounds isolated from Vietnam medicinal plants
+
+Dr. Pham Ngoc Khanh · Vietnam–Slovakia cooperation project QTSK01.03/21/22
+
+::: {.award-meta}
+2020 – 2022 · VAST, Vietnam & Slovak Academy of Sciences
 :::
 
 :::::

@@ -1,0 +1,196 @@
+---
+page-layout: full
+pagetitle: "Nguyen Dang Khoa, MSc"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/dang-khoa.jpg){.profile-photo}
+
+::: {.profile-name}
+# Nguyen Dang Khoa, MSc
+:::
+
+::: {.profile-role}
+Research Scholar
+:::
+
+::: {.profile-institution}
+Van Lang University, Ho Chi Minh City
+:::
+
+::: {.profile-tagline}
+Exploring natural products for health, functional foods and sustainable biotechnology.
+:::
+
+::::::
+
+
+:::::: {.profile-highlights}
+
+::: {.profile-highlight}
+[30+]{.profile-highlight-value}
+
+[peer-reviewed publications]{.profile-highlight-label}
+:::
+
+::: {.profile-highlight}
+[10]{.profile-highlight-value}
+
+[h-index (Google Scholar) · 9 (Web of Science)]{.profile-highlight-label}
+:::
+
+::: {.profile-highlight}
+[VN · KR]{.profile-highlight-value}
+
+[research experience in Vietnam and South Korea]{.profile-highlight-label}
+:::
+
+::: {.profile-highlight}
+[PI]{.profile-highlight-value}
+
+[of a Van Lang University project]{.profile-highlight-label}
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LINKS
+:::
+
+[GOOGLE SCHOLAR →](https://scholar.google.com/citations?hl=en&user=olUHUvUAAAAJ)
+
+[ORCID →](https://orcid.org/0000-0002-4659-2465)
+
+[WEB OF SCIENCE →](https://www.webofscience.com/wos/author/record/GSN-6977-2022)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Natural products chemistry
+
+Medicinal plants & mushrooms
+
+Functional foods & nutraceuticals
+
+Molecular docking & dynamics
+
+AI-assisted natural product discovery
+
+:::
+
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Nguyen Dang Khoa is a researcher specializing in natural products, medicinal plants, functional foods and bioactive compounds. His work integrates phytochemical characterization, bioactivity evaluation, food biotechnology, cell-based studies and computational approaches, including molecular docking and molecular dynamics simulations. His research aims to discover and develop natural-product-based solutions for human health, sustainable agriculture and the value-added use of biological resources. He also reviews for international journals, and his expertise spans wet-lab experiments and computational biology.
+
+
+## Research Interests
+
+- Natural products chemistry
+- Medicinal plants and medicinal mushrooms
+- Functional foods and nutraceuticals
+- Food biotechnology and agricultural by-product valorization
+- Antioxidant, anti-inflammatory, antimicrobial and neuroprotective compounds
+- Cell culture-based bioactivity evaluation
+- Molecular docking and molecular dynamics simulations
+- AI-assisted and computational natural product discovery
+- Nanoformulation and delivery systems for bioactive compounds
+
+
+## Education
+
+**PhD in Biochemistry (in progress)**  
+Faculty of Biology and Biotechnology, VNUHCM – University of Science | 2023 – Present
+
+**Master of Engineering in Biotechnology**  
+Ho Chi Minh City University of Technology | 2014 – 2018
+
+**Bachelor of Engineering in Biotechnology**  
+Ho Chi Minh City University of Technology | 2008 – 2014
+
+
+## Professional Experience
+
+**Researcher, Natural Products and Food Science @ Institute of Applied Science and Technology, Van Lang University  |  2023 – Present**
+
+**Research Assistant, Wound Healing and Biomaterial Laboratory @ Thu Dau Mot University  |  2020 – 2023**
+
+**Research Assistant, Cellular Mechanotransduction and Bio-nano System Laboratory @ Chonnam National University (Korea)  |  2019 – 2020**
+
+**Research Assistant, Department of Biotechnology Engineering @ Ho Chi Minh City University of Technology  |  2017 – 2019**
+
+**QA Team Leader @ Kido Food Corporation  |  2015 – 2017**
+
+**Research Assistant, Department of Biotechnology Engineering @ Ho Chi Minh City University of Technology  |  2014 – 2015**
+
+
+## Selected Publications
+
+
+*First and corresponding author*
+
+- **2026** — Chemical composition and bioactivities of ethanolic volatile and hexane extract from *Hedychium neocarneum* rhizomes: antioxidant, antibacterial activity, and in silico study. Khoa D. Nguyen et al. (under revision)
+- **2026** — Physicochemical stability and functional quality of hydrolysed collagen-fortified *Hibiscus sabdariffa* beverages: effects of collagen concentration, pasteurisation, and storage. Mai T. Tran, Chanh M. Nguyen, Hung T. Huynh, Lien-Thuong T. Nguyen, Tam V. Nguyen, Khoa D. Nguyen. *International Journal of Food Science and Technology* (corresponding author).
+- **2024** — Antioxidant activities and chemical composition of rhizome essential oil from *Zingiber plicatum* Škorničk. & Q.B. Nguyen from Vietnam. Sy Vo Van, Nguyen Hoang Tuan, Le Duc Giang, Hieu Tran-Trung, Vi Thi Thuan, Nguyen Thi Giang An, Nguyen Xuan Ha, Chi Toan Le, Chanh M. Nguyen, Khoa D. Nguyen.
+- **2024** — The mixture of *Ganoderma lucidum* and *Cordyceps militaris*: chemical compositions and protective effects against oxidative stress. Khoa D. Nguyen et al.
+- **2023** — *Alpinia nelumboides* Nob.Tanaka, T.T.K. Van & V. Hoang: phytochemical analysis and antioxidant activities of pseudo-stem and rhizome essential oils. Tuan Nguyen Hoang, Hieu Tran-Trung, Le Duc Giang, Nguyen Thanh Triet, Chen Tran Van, Danh C. Vu, Anh Van Nguyen, Nhi Nguyen Thanh To, Khoa V.A. Nguyen, Khoa Dang Nguyen.
+
+*Selected co-author publications*
+
+- **2026** — Bioactivity of *Cyperus amuricus* extracts against hepatocellular carcinoma and molecular docking analysis targeting the PI3K/AKT/mTOR pathway. Nguyen et al. *PLOS ONE*.
+- **2026** — DFT investigation of hydroxyl radical scavenging mechanisms in bioactive terpenoids from *Syzygium nervosum*. Nguyen et al. *Scientific Reports*.
+- **2025** — Low-glycemic index cookies supplemented with *Cordyceps militaris* substrate: nutritional values, physicochemical properties, antioxidant activity, bioactive constituents, and bioaccessibility. Nguyen et al. *Food Chemistry: X*.
+- **2020** — Mechanoadaptive organization of stress fiber subtypes in epithelial cells under cyclic stretches and stretch release. Roshanzadeh et al. *Scientific Reports*.
+- **2019** — Real-time monitoring of intracellular NADPH levels in living cells using fluorescence-enhancing protein bound to NADPH. Roshanzadeh et al. *Biosensors and Bioelectronics*.
+
+
+## Conference Presentations
+
+- **2026** — In silico evaluation of spice-derived phytochemicals as potential dual inhibitors of DNA gyrase and NorA efflux pump in *Staphylococcus aureus*. International Conference on Pharmacy, Vietnam.
+- **2026** — In silico screening of phytochemicals from Vietnamese medicinal plants as potential inhibitors of human acetylcholinesterase. International Conference on Pharmacy, Vietnam.
+- **2025** — Nanoencapsulation of *Cordyceps militaris* extract using biomaterials and its antioxidant, anti-inflammatory, and anti-cancer activities. International Conference on Biotechnology, Vietnam.
+- **2023** — Chemical compositions, antioxidant and protective effects against oxidative stress of the mixture extracts from *Ganoderma lucidum* and *Cordyceps militaris*. KSBMB International Conference, Korea.
+- **2022** — Neuroprotective effects of natural products from fermented teas. The 1st Research Conference on Vietnamese Tea Resources, Dalat University (keynote speaker).
+
+
+## Awards
+
+- **2025** — Best 2nd Poster Award for “Influences of Extraction Conditions on Polyphenols, Chlorophyll, and Antioxidant Activity of *Camellia sinensis*”, The 3rd International Conference on Biotechnology, Ho Chi Minh City Open University.
+- **2019** — Global Scholarship for International Graduate Students, Chonnam National University (Korea).
+
+
+:::::
+
+
+::::::
+
+
+:::::::

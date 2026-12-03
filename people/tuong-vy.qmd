@@ -1,0 +1,139 @@
+---
+page-layout: full
+pagetitle: "Le Thi Tuong Vy (Ivy)"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/tuong-vy.jpg){.profile-photo}
+
+::: {.profile-name}
+# Le Thi Tuong Vy (Ivy)
+:::
+
+::: {.profile-role}
+Undergraduate Student · Medicine
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[25vy.ltt@vinuni.edu.vn](mailto:25vy.ltt@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+One Health
+
+Public health
+
+Microbiology
+
+Psychology & cognitive science
+
+Neuroendocrinology
+
+:::
+
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Le Thi Tuong Vy (Ivy) is a medical student at VinUniversity with a passion for scientific research. She values a logical and practical approach to achieving meaningful outcomes, and aims to bridge the gap between academic theory and practical healthcare solutions through discipline, integrity and a continuous pursuit of excellence.
+
+
+## Research Interests
+
+- One Health
+- Public health
+- Microbiology
+- Psychology and cognitive science
+- Neuroendocrinology and endocrine pathology
+
+
+## Education
+
+**Doctor of Medicine (MD)**  
+VinUniversity | 2025 – 2031 (expected) · Dean’s List, Fall & Spring 2025–2026
+
+**Integrated English Program (IGCSE)**  
+Tran Dai Nghia High School for the Gifted | 2022 – 2025 · CGPA 4.0/4.0
+
+
+## Research Experience
+
+**Researcher — KAP on Antibiotic Consumption: A Cross-Sectional Study @ College of Health Sciences, VinUniversity  |  Dec 2025 – Aug 2026**
+
+**Student Volunteer, Bacteria Culture Sub-group (wet lab) @ Center of Environmental Intelligence (CEI), VinUniversity  |  Oct 2025 – Jun 2026**
+
+- Project evaluating the living environment in Vinhomes Ocean Park, Hanoi.
+
+**Co-author, High School Research Project @ Tran Dai Nghia High School for the Gifted  |  Aug 2022 – Feb 2023**
+
+- Family-related psychological distress among high school students aged 15–17 in Ho Chi Minh City.
+
+
+## Leadership & Activities
+
+**Research Member @ VinUni Research Club  |  Jun 2026 – Aug 2027 (expected)**
+
+- Research bootcamp attendance and research participation among undergraduate registrants at VinUniversity: a quasi-experimental study.
+
+**Biochemistry Tutor @ MD Peer Tutoring Program, VinUniversity  |  Nov 2026 – Jun 2027 (expected)**
+
+**Head of Research and Development @ ICEHUG (student-led start-up)  |  Sep 2025 – Feb 2026**
+
+
+## Awards
+
+- **2026** — Dean’s List, Fall and Spring semesters of 2025–2026, College of Health Sciences, VinUniversity.
+- **2026** — Top 10 start-up, VENTURE-X Season II, Entrepreneurship Lab, VinUniversity.
+- **2025** — Runner-up, Melody of Heritage Choral & Choir Festival, Standard Chartered Hanoi Marathon.
+- **2023** — Third Prize, Academic Research Competition, Tran Dai Nghia High School for the Gifted.
+
+
+## Skills
+
+Gel electrophoresis · PCR · DNA extraction & purification · Gram staining · bacterial culture & media formulation · scale construction · literature review · reference management · data collection
+
+
+:::::
+
+
+::::::
+
+
+:::::::

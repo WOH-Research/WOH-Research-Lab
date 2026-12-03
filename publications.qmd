@@ -1,11 +1,31 @@
 ---
 page-layout: full
+pagetitle: "Publications"
 ---
 
 ::::::: {.publications-page}
 
 
-:::::: {.publication-group}
+:::::: {.page-hero}
+
+::: {.page-kicker}
+WOH Research Lab · Research Output
+:::
+
+## Publications[.]{.page-hero-dot}
+
+::: {.page-hero-intro}
+Journal articles, conference presentations, books and patents by members of the lab.
+:::
+
+::: {.page-jump}
+[Journal Articles](#journal-articles) [Conferences](#conferences) [Books & Patents](#books-patents)
+:::
+
+::::::
+
+
+:::::: {#journal-articles .publication-group}
 
 ::::: {.publication-group-heading}
 
@@ -27,7 +47,26 @@ page-layout: full
 2026
 :::
 
-### Development of microbial source tracking markers for detection of human-associated Clostridium perfringens
+### Rethinking virulence screening in *Klebsiella pneumoniae*: a case for a standardised *Galleria mellonella* infection model
+
+::: {.publication-authors}
+K. Schaufler, …, P. Y. Woh, et al.
+:::
+
+::: {.publication-meta}
+The Lancet Microbe
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Development of microbial source tracking markers for detection of human-associated *Clostridium perfringens*
 
 ::: {.publication-authors}
 T. T. H. Nguyen, T. Nakanishi, R. Gomi, S. Itoh
@@ -38,7 +77,250 @@ Water Research, 298, 125814
 :::
 
 ::: {.publication-links}
-[DOI](https://doi.org/10.1016/j.watres.2026.125814) · [PDF](#)
+[DOI](https://doi.org/10.1016/j.watres.2026.125814)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Generative models for time-lapse cell datasets: a structured review of GAN and diffusion approaches
+
+::: {.publication-meta}
+Journal of Computer Science and Cybernetics
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Predicting antimicrobial resistance in *E. coli* using whole-genome sequencing: a comprehensive machine learning process with natural compound synergy screening
+
+::: {.publication-authors}
+Pham Ngoc Khanh, Nguyen Xuan Nhiem, Nguyen Lam Tung, Nguyen Tien Dat, Nguyen Cuong
+:::
+
+::: {.publication-meta}
+Journal of Chemistry and Application, 3B(81), 362–375
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Physicochemical stability and functional quality of hydrolysed collagen-fortified *Hibiscus sabdariffa* beverages: effects of collagen concentration, pasteurisation, and storage
+
+::: {.publication-authors}
+Mai T. Tran, Chanh M. Nguyen, Hung T. Huynh, Lien-Thuong T. Nguyen, Tam V. Nguyen, Khoa D. Nguyen
+:::
+
+::: {.publication-meta}
+International Journal of Food Science and Technology
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Bioactivity of *Cyperus amuricus* extracts against hepatocellular carcinoma and molecular docking analysis targeting the PI3K/AKT/mTOR pathway
+
+::: {.publication-authors}
+Thanh Luan Nguyen, Thanh Khoi Tu, Thien-Vy Phan, Chanh M. Nguyen, Khoa D. Nguyen, Minh Quan Pham, Hai Ha Pham Thi
+:::
+
+::: {.publication-meta}
+PLOS ONE
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### DFT investigation of hydroxyl radical scavenging mechanisms in bioactive terpenoids from *Syzygium nervosum*
+
+::: {.publication-authors}
+Hieu Linh Duong, Duy Hien Tong, Dinh Phi Le, Thi Lien Thuong Nguyen, Trong Hong Phuc Nguyen, Minh Chanh Nguyen, Dang Khoa Nguyen, Thuat T. Trinh
+:::
+
+::: {.publication-meta}
+Scientific Reports
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### A starch propionate–triacetin system for flexible biological tissue preservation: a pilot study in chicken hearts
+
+::: {.publication-authors}
+D. M. Hoang, et al. (incl. Dao Ha Chi)
+:::
+
+::: {.publication-meta}
+Translational Research in Anatomy, 44, 100502
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Antimicrobial resistance and climate change in the One Health food safety paradigm: a global perspective
+
+::: {.publication-authors}
+P. Y. Woh, M. C. Chau, W. Wang
+:::
+
+::: {.publication-meta}
+Science of the Total Environment
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Genomic insights into nontyphoidal *Salmonella*: prediction of antimicrobial resistance with whole genome-based machine learning
+
+::: {.publication-authors}
+P. Y. Woh, F. Soengkono, Y. Chen, Z. H. Azizul, S. N. Mohd Zain, J. Quiroga, K. W. H. Kwok
+:::
+
+::: {.publication-meta}
+International Journal of Antimicrobial Agents
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Bayesian phylogeographic analysis infers cross-border transmission dynamics of drug-resistant *Salmonella* Enteritidis
+
+::: {.publication-authors}
+P. Y. Woh, Y. Chen, J. Quiroga, K. W. H. Kwok
+:::
+
+::: {.publication-meta}
+Microbiology Spectrum
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Bridging the phylodynamic antimicrobial resistance of *Salmonella* in Southeast Asia and Hong Kong through a One Health lens
+
+::: {.publication-authors}
+P. Y. Woh, Y. Chen, D. Nurjadi
+:::
+
+::: {.publication-meta}
+International Journal of Food Microbiology
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Microplastic toxicity on gut microbiota and intestinal cells: evidence from the Simulator of the Human Intestinal Microbial Ecosystem (SHIME)
+
+::: {.publication-authors}
+X. Ren, C. Su, Y. Zhu, J. H. K. Fang, P. Y. Woh
+:::
+
+::: {.publication-meta}
+Toxics
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Reevaluation of the gastrointestinal methanogenic archaeome in multiple sclerosis and its association with treatment
+
+::: {.publication-authors}
+P. Y. Woh, Y. Chen, R. Mohammadzadeh, L. Schmidt, C. Moissl-Eichinger
+:::
+
+::: {.publication-meta}
+Microbiology Spectrum
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### First-year dynamics of the anaerobic microbiome and archaeome in infants’ oral and gastrointestinal systems
+
+::: {.publication-authors}
+C. J. Neumann, …, P. Y. Woh, et al.
+:::
+
+::: {.publication-meta}
+mSystems
 :::
 
 ::::
@@ -61,7 +343,7 @@ Journal of Water and Health, 23(10), 1269–1285
 :::
 
 ::: {.publication-links}
-[DOI](https://doi.org/10.2166/wh.2025.096) · [PDF](#)
+[DOI](https://doi.org/10.2166/wh.2025.096)
 :::
 
 ::::
@@ -73,7 +355,7 @@ Journal of Water and Health, 23(10), 1269–1285
 2025
 :::
 
-### Cosubstrates in azo dye decolorization: From conventional anaerobic systems to microbial fuel cells
+### Cosubstrates in azo dye decolorization: from conventional anaerobic systems to microbial fuel cells
 
 ::: {.publication-authors}
 T. H. Nguyen, A-V. Nguyen, T. T. H. Nguyen, T. Hidaka, T. Fujiwara, T. Watari, T. Yamaguchi
@@ -84,7 +366,202 @@ Bioresource Technology, 436, 132962
 :::
 
 ::: {.publication-links}
-[DOI](https://doi.org/10.1016/j.biortech.2025.132962) · [PDF](#)
+[DOI](https://doi.org/10.1016/j.biortech.2025.132962)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Knowledge and attitudes toward learning disabilities among medical and nursing students in Vietnam: findings from a national cross-sectional survey
+
+::: {.publication-authors}
+Q. Hong Ngoc Nguyen, D. Thi Thuy Nguyen, T. A. Hoang, C. A. Nguyen, H. N. Nguyen, S. De La Paz, P. Liamputtong, H. Thi Hoa Nguyen, H. Tran Dieu Nguyen, P. Van Le
+:::
+
+::: {.publication-meta}
+BMC Medical Education, 25(1)
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1186/s12909-025-07956-4)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Low-glycemic index cookies supplemented with *Cordyceps militaris* substrate: nutritional values, physicochemical properties, antioxidant activity, bioactive constituents, and bioaccessibility
+
+::: {.publication-authors}
+Chanh M. Nguyen, Khoa D. Nguyen, Truc N. T. Tran, Tin H. Trang, N. M. N. Ton, V. V. M. Le, T. T. T. Tran
+:::
+
+::: {.publication-meta}
+Food Chemistry: X
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Therapeutic effects of *Chrysanthemum zawadzkii* and its active compound eupatilin in rheumatoid arthritis: in silico and in vitro validation
+
+::: {.publication-authors}
+Vu Thanh Loc, Tsolmon Bolor, Erdenetsogt Purevdorj, Amgalan Solongo, Nguyen Xuan Ha, Tran Thu Huong, Pham Ngoc Khanh, Do Thi Thao, Hai Pham-The, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Natural Product Research
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1080/14786419.2025.2508835)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Aristolochic acids and phenolic compounds from *Aristolochia balansae*, their cancer cell inhibitory and radical scavenging activity
+
+::: {.publication-authors}
+Vu Thanh Loc, Tsolmon Bolor, Erdenetsogt Purevdorj, Amgalan Solongo, Nguyen Xuan Ha, Tran Thu Huong, Pham Ngoc Khanh, Do Thi Thao, Hai Pham-The, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Chemical Papers, 1–12
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1007/s11696-025-04261-8)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2024
+:::
+
+### The mixture of *Ganoderma lucidum* and *Cordyceps militaris*: chemical compositions and protective effects against oxidative stress
+
+::: {.publication-authors}
+Khoa D. Nguyen, Chanh M. Nguyen, Hung T. Huynh, Mai T. Tran, Anh T. N. Truong, Trang H. D. Nguyen, Danh C. Vu, Lien-Thuong T. Nguyen
+:::
+
+::: {.publication-meta}
+Journal of Agriculture and Food Research, 15, 101045
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2024
+:::
+
+### Antioxidant activities and chemical composition of rhizome essential oil from *Zingiber plicatum* Škorničk. & Q.B. Nguyen from Vietnam
+
+::: {.publication-authors}
+Sy Vo Van, Nguyen Hoang Tuan, Le Duc Giang, Hieu Tran-Trung, Vi Thi Thuan, Nguyen Thi Giang An, Nguyen Xuan Ha, Chi Toan Le, Chanh M. Nguyen, Khoa D. Nguyen
+:::
+
+::: {.publication-meta}
+Journal of Essential Oil Bearing Plants
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2024
+:::
+
+### In vitro and in silico inhibitory activity of angiotensin-converting enzyme 2 (ACE-2) and anti-inflammatory effects of natural compounds from *Rheum officinale* roots, Vietnam
+
+::: {.publication-authors}
+Pham Ngoc Khanh, Tran Thu Huong, Nguyen Xuan Ha, Hoang Thi Ngoc Anh, Vu Thanh Loc, Do Huu Nghi, Do Thi Thao, Trinh Thi Thu Ha, Nguyen Phi Hung, Vu Thi Ha, Ludger A. Wessjohann, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Vietnam Journal of Science and Technology, 62(4), 697–712
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.15625/2525-2518/18989)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2024
+:::
+
+### In vitro and in silico study of new biscoumarin glycosides from *Paramignya trimera* against angiotensin-converting enzyme 2 (ACE-2) for preventing SARS-CoV-2 infection
+
+::: {.publication-authors}
+Nguyen Xuan Ha, Tran Thu Huong, Pham Ngoc Khanh, Nguyen Phi Hung, Vu Thanh Loc, Vu Thi Ha, Dang Thu Quynh, Do Huu Nghi, Pham The Hai, Christopher J. Scarlett, Ludger A. Wessjohann, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Chemical and Pharmaceutical Bulletin, 72(6), 574–583
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1248/cpb.c23-00844)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2024
+:::
+
+### In silico and in vivo study of anti-inflammatory activity of *Morinda longissima* (Rubiaceae) extract and phytochemicals for treatment of inflammation-mediated diseases
+
+::: {.publication-authors}
+Hafidha Mehallah, Noureddine Djebli, Pham Ngoc Khanh, Nguyen Xuan Ha, Vu Thi Ha, Tran Thu Huong, Do Dinh Tung, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Journal of Ethnopharmacology
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1016/j.jep.2024.118051)
 :::
 
 ::::
@@ -107,7 +584,358 @@ Journal of Water and Environment Technology, 21(1), 1–18
 :::
 
 ::: {.publication-links}
-[DOI](https://doi.org/10.2965/jwet.22-060) · [PDF](#)
+[DOI](https://doi.org/10.2965/jwet.22-060)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2023
+:::
+
+### *Alpinia nelumboides* Nob.Tanaka, T.T.K. Van & V. Hoang: phytochemical analysis and antioxidant activities of pseudo-stem and rhizome essential oils
+
+::: {.publication-authors}
+Tuan Nguyen Hoang, Hieu Tran-Trung, Le Duc Giang, Nguyen Thanh Triet, Chen Tran Van, Danh C. Vu, Anh Van Nguyen, Nhi Nguyen Thanh To, Khoa V. A. Nguyen, Khoa Dang Nguyen
+:::
+
+::: {.publication-meta}
+Natural Product Research
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2023
+:::
+
+### Studies on hepatoprotective effects of Vietnamese medicinal plants
+
+::: {.publication-authors}
+Pham Ngoc Khanh, Katarina Bauerova, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Vietnam Journal of Science and Technology, 61(5), 725–750
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.15625/2525-2518/17426)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2023
+:::
+
+### In silico and ADMET study of *Morinda longissima* phytochemicals against TNF-α for treatment of inflammation-mediated diseases
+
+::: {.publication-authors}
+Nguyen Xuan Ha, Hoang Thi Ngoc Anh, Pham Ngoc Khanh, Vu Thi Ha, Nguyen Viet Ha, Tran Thu Huong, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Vietnam Journal of Chemistry
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1002/vjch.202200214)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2023
+:::
+
+### Acetylcholinesterase inhibitory activities of some flavonoids from the root bark of *Pinus krempfii* Lecomte: in vitro and in silico study
+
+::: {.publication-authors}
+Nguyen Manh Cuong, Pham Ngoc Khanh, Le Thi Hong Nhung, Nguyen Xuan Ha, Tran Thu Huong, Katarina Bauerova, Young Ho Kim, Do Dinh Tung, Trinh Thi Thuy, Nguyen Thi Hoang Anh
+:::
+
+::: {.publication-meta}
+Journal of Biomolecular Structure and Dynamics
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1080/07391102.2023.2223664)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2022
+:::
+
+### In vitro and in silico cytotoxic activities of triterpenoids from the leaves of *Aralia dasyphylla* Miq. and the assessment of their ADMET properties
+
+::: {.publication-authors}
+Hien Nguyen Thi Thu, Duyen Nguyen Huu Huong, Thuan Nguyen Thi Dieu, Hanh Tran Thi Ngoc, Huyen Pham Van, Anh Hoang Thi Ngoc, Ha Nguyen Xuan, Ngoc Khanh Pham, Cuong Nguyen Manh, Phan Nguyen Huu Toan
+:::
+
+::: {.publication-meta}
+Journal of Biomolecular Structure and Dynamics
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1080/07391102.2022.2098822)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2022
+:::
+
+### Compounds isolated from *Lawsonia inermis* L. collected in Vietnam and evaluation of their potential activity against the main protease of SARS-CoV-2 using in silico molecular docking and molecular dynamic simulation
+
+::: {.publication-authors}
+Nguyen Anh Tuan, Pham Ngoc Khanh, Nguyen Xuan Ha, Ta Chi Binh, Nguyen Duy Khanh, Tran Thi Oanh
+:::
+
+::: {.publication-meta}
+Natural Product Communications, 17(9), 1–14
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1177/1934578X221125161)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2021
+:::
+
+### Dammarane triterpenes and phytosterols from *Dysoxylum tpongense* Pierre and their anti-inflammatory activity against liver X receptors and NF-κB activation
+
+::: {.publication-authors}
+Ngoc Khanh Pham, Huu Tai Bui, Thu Huong Tran, Ngoc Anh Hoang, Thi Ha Vu, Duc Tung Do, Young Ho Kim, Manh Cuong Nguyen
+:::
+
+::: {.publication-meta}
+Steroids, 175, 108902
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2021
+:::
+
+### Chemical composition and antibacterial properties of essential oil extracted from the leaves and the rhizomes of *Stahlianthus thorelii* Gagnep. (Zingiberaceae)
+
+::: {.publication-authors}
+Nguyen Hoang Tuan, Nghiem Duc Trong, Nguyen Thanh Tung, Pham Ngoc Khanh
+:::
+
+::: {.publication-meta}
+Journal of Essential Oil-Bearing Plants, 24, 1–9
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2021
+:::
+
+### A review on the ethnomedicinal uses, phytochemistry and pharmacology of plant species belonging to *Kaempferia* L. genus (Zingiberaceae)
+
+::: {.publication-authors}
+Ngoc Khanh Pham, Hoang Tuan Nguyen, Quoc Binh Nguyen
+:::
+
+::: {.publication-meta}
+Pharmaceutical Sciences Asia, 48(1), 1–24
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2020
+:::
+
+### *Kaempferia daklakensis* N.H.Tuan & N.D.Trong (Zingiberaceae): a new species from Daklak province, Central Vietnam
+
+::: {.publication-authors}
+Nguyen Hoang Tuan, Nghiem Duc Trong, Nguyen Thanh Tung, Pham Ngoc Khanh
+:::
+
+::: {.publication-meta}
+Bioscience Discovery, 11(2), 103–110
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2020
+:::
+
+### Vasorelaxing activity of R-(−)-3′-hydroxy-2,4,5-trimethoxydalbergiquinol from *Dalbergia tonkinensis*: involvement of smooth muscle CaV1.2 channels
+
+::: {.publication-authors}
+Nguyen Manh Cuong, Ninh The Son, Ngu Truong Nhan, Pham Ngoc Khanh, Tran Thu Huong, Nguyen Thi Thu Tram, Giampietro Sgaragli, Amer Ahmed, Alfonso Trezza, Ottavia Spiga, Fabio Fusi
+:::
+
+::: {.publication-meta}
+Planta Medica, 86(4), 284–293
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1055/a-1099-2929)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2020
+:::
+
+### Mechanoadaptive organization of stress fiber subtypes in epithelial cells under cyclic stretches and stretch release
+
+::: {.publication-authors}
+Amir Roshanzadeh, Tham Thi Nguyen, Khoa Dang Nguyen, Dong-Su Kim, Bong-Kee Lee, Dong-Weon Lee, Eung-Sam Kim
+:::
+
+::: {.publication-meta}
+Scientific Reports, 10(1), 18684
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2019
+:::
+
+### Identification of soluble epoxide hydrolase inhibitors from the seeds of *Passiflora edulis* cultivated in Vietnam
+
+::: {.publication-authors}
+To Dao Cuong, Hoang Thi Ngoc Anh, Tran Thu Huong, Pham Ngoc Khanh, Vu Thi Ha, Tran Manh Hung, Young Ho Kim, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Natural Product Sciences, 25(4), 348–353
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.20307/nps.2019.25.4.348)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2019
+:::
+
+### Research on chemical compositions and antimicrobial activity of the essential oil of the rhizome of *Kaempferia daklakensis* N.H.Tuan & N.D.Trong: a new record from Vietnam flora
+
+::: {.publication-authors}
+Nguyen Hoang Tuan, Nguyen Thanh Tung, Pham Ngoc Khanh
+:::
+
+::: {.publication-meta}
+Journal of King Saud University – Science, 31(4), 1505–1510
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2019
+:::
+
+### Real-time monitoring of intracellular NADPH levels in living cells using fluorescence-enhancing protein bound to NADPHs
+
+::: {.publication-authors}
+Amir Roshanzadeh, Hyuno Kang, Sung-Hwan You, Jaehong Park, Nguyen Dang Khoa, Dong-Hyun Lee, Geun-Joong Kim, Eung-Sam Kim
+:::
+
+::: {.publication-meta}
+Biosensors and Bioelectronics
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2018
+:::
+
+### In silico screening of anthraquinones from *Prismatomeris memecyloides* as novel phosphodiesterase type-5 inhibitors (PDE-5Is)
+
+::: {.publication-authors}
+Pham Ngoc Khanh, Tran Thu Huong, Ottavia Spiga, Alfonso Trezza, Ninh The Son, To Dao Cuong, Vu Thi Ha, Nguyen Manh Cuong
+:::
+
+::: {.publication-meta}
+Revista Internacional de Andrología, 16(4), 147–158
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+Recent
+:::
+
+### The burden of ESKAPE pathogen-related hospital-acquired infections: clinical and financial perspective from a systematic review
+
+::: {.publication-authors}
+P. Y. Woh, X. Zhang
+:::
+
+::: {.publication-meta}
+Journal of Hospital Infection
 :::
 
 ::::
@@ -119,7 +947,7 @@ Journal of Water and Environment Technology, 21(1), 1–18
 
 
 
-:::::: {.publication-group}
+:::::: {#conferences .publication-group}
 
 ::::: {.publication-group-heading}
 
@@ -141,14 +969,128 @@ Journal of Water and Environment Technology, 21(1), 1–18
 2026
 :::
 
-### Robust Multi-View Discovery of Dynamic Cell States via Probabilistic CCA Fusion and Deterministic HMM Smoothing
+### Robust multi-view discovery of dynamic cell states via probabilistic CCA fusion and deterministic HMM smoothing
 
 ::: {.publication-authors}
-Minh Toan Hoang and Tien-Dung Do
+Minh Toan Hoang, Tien-Dung Do
 :::
 
 ::: {.publication-meta}
 Proceedings of the 16th International Conference on Biomedical Engineering and Technology (ICBET) · In press
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Global genomic epidemiology and transmission dynamics of methicillin-resistant *Staphylococcus aureus* (MRSA): a One Health perspective
+
+::: {.publication-authors}
+Nguyen Ngan Ha, Le Trung Nam, Nguyen Uyen Phuong, Woh Pei Yee
+:::
+
+::: {.publication-meta}
+9th World One Health Congress (WOHC 2026) · Lisbon, Portugal · Poster
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Artificial intelligence models for predicting methicillin-resistant *Staphylococcus aureus* in clinical settings
+
+::: {.publication-authors}
+Nguyen Ngan Ha, Le Trung Nam, Le Mai Thanh Son, Woh Pei Yee
+:::
+
+::: {.publication-meta}
+12th International Congress of the Asia Pacific Society of Infection Control (APSIC 2026) · Poster
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### In silico evaluation of spice-derived phytochemicals as potential dual inhibitors of DNA gyrase and NorA efflux pump in *Staphylococcus aureus*
+
+::: {.publication-authors}
+Nguyen Dang Khoa, et al.
+:::
+
+::: {.publication-meta}
+International Conference on Pharmacy · Vietnam
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### In silico screening of phytochemicals from Vietnamese medicinal plants as potential inhibitors of human acetylcholinesterase
+
+::: {.publication-authors}
+Nguyen Dang Khoa, et al.
+:::
+
+::: {.publication-meta}
+International Conference on Pharmacy: Vietnam’s Pharmaceutical Ecosystem – Integration and Sustainable Development
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Predicting antimicrobial resistance in *E. coli* using whole-genome sequencing: a comprehensive machine learning process with natural compound synergy screening
+
+::: {.publication-authors}
+Pham Ngoc Khanh, Nguyen Xuan Nhiem, Nguyen Lam Tung, Nguyen Tien Dat, Nguyen Cuong
+:::
+
+::: {.publication-meta}
+National Conference of Chemistry 2026 · Vietnam
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Bacterial volatile organic compounds at the interface of plant growth, stress adaption and induced resistance
+
+::: {.publication-authors}
+Pham Ngoc Khanh, Nguyen Van Phuong
+:::
+
+::: {.publication-meta}
+Biology Conference 2026: From Connection to Collaboration · Vietnam
 :::
 
 ::::
@@ -179,7 +1121,7 @@ The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN) · 
 2025
 :::
 
-### Development of human-specific genetic markers in Clostridium perfringens for microbial source tracking
+### Development of human-specific genetic markers in *Clostridium perfringens* for microbial source tracking
 
 ::: {.publication-authors}
 T. T. H. Nguyen, T. Nakanishi, R. Gomi, S. Itoh
@@ -198,14 +1140,113 @@ The 22nd Health Related Water Microbiology Conference (IWC-WM2025) · Amersfoort
 2025
 :::
 
-### Unsupervised Discovery of Dynamic Cell States via GNN and Hidden Markov Models
+### Unsupervised discovery of dynamic cell states via GNN and hidden Markov models
 
 ::: {.publication-authors}
-Minh Toan Hoang, Viet Quang Nguyen, Xuan Truong Dinh, Mazlee Bin Mazalan, and Tien-Dung Do
+Minh Toan Hoang, Viet Quang Nguyen, Xuan Truong Dinh, Mazlee Bin Mazalan, Tien-Dung Do
 :::
 
 ::: {.publication-meta}
 Proceedings of the 15th International Conference on Biomedical Engineering and Technology (ICBET) · IEEE
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Nanoencapsulation of *Cordyceps militaris* extract using biomaterials and its antioxidant, anti-inflammatory, and anti-cancer activities
+
+::: {.publication-authors}
+Nguyen Dang Khoa, et al.
+:::
+
+::: {.publication-meta}
+International Conference on Biotechnology · Vietnam
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Learning disabilities among medical and nursing students in Vietnam: a knowledge, attitude, and practice (KAP) study
+
+::: {.publication-authors}
+T. A. Hoang, C. A. Nguyen, T. T. D. Nguyen, N. H. Nguyen, N. H. N. Q. Nguyen, T. H. H. Nguyen, V. P. Le, P. Liamputtong
+:::
+
+::: {.publication-meta}
+World Federation for Medical Education (WFME) World Conference 2025 · Oral · Published in Medical Education
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1111/medu.70063)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2025
+:::
+
+### Advancing health equity: a qualitative investigation of parents and staff experiences of a community-based nurse practitioner clinic for vulnerable families
+
+::: {.publication-authors}
+M. Ankers, H. N. Nguyen, E. Willis, N. Sivertsen, S. Kendall, A. Bell, B. Oxenberry, Y. Parry
+:::
+
+::: {.publication-meta}
+International Home Care Nurses Organization (IHCNO) 5th Global Conference · Oral
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2024
+:::
+
+### Learning disabilities in medical and nursing education: insights from Vietnamese students
+
+::: {.publication-authors}
+T. A. Hoang, C. A. Nguyen, T. T. D. Nguyen, N. H. Nguyen, N. H. N. Q. Nguyen, T. H. H. Nguyen, V. P. Le, P. Liamputtong
+:::
+
+::: {.publication-meta}
+8th Annual Conference of the Vietnam Association for Medical Education (VAME) · Hanoi, Vietnam · Oral · 3rd Prize
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2023
+:::
+
+### Chemical compositions, antioxidant and protective effects against oxidative stress of the mixture extracts from *Ganoderma lucidum* and *Cordyceps militaris*
+
+::: {.publication-authors}
+Khoa Dang Nguyen, Chanh Minh Nguyen, Hung Tan Huynh, Danh Cong Vu, Thuong Lien Thi Nguyen
+:::
+
+::: {.publication-meta}
+International Conference of the Korea Society of Biochemistry and Molecular Biology (KSBMB) · Busan, Korea
 :::
 
 ::::
@@ -233,6 +1274,25 @@ The Water and Environment Technology Conference (WET2022) · Virtual
 :::: {.publication-item}
 
 ::: {.publication-year}
+2022
+:::
+
+### Neuroprotective effects of natural products from fermented teas
+
+::: {.publication-authors}
+Nguyen Dang Khoa, Nguyen Minh Chanh, Nguyen Thi Lien Thuong
+:::
+
+::: {.publication-meta}
+The 1st Research Conference on Vietnamese Tea Resources · Dalat University · Keynote
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
 2021
 :::
 
@@ -243,7 +1303,7 @@ T. T. H. Nguyen, T. V. H. Tran, P. M. Nguyen
 :::
 
 ::: {.publication-meta}
-The 15th ASEAN University Network Southeast Engineering Education Development Network Regional Conference in Environmental Engineering (SEED-RCEnvE2021) · Virtual
+The 15th AUN/SEED-Net Regional Conference in Environmental Engineering (SEED-RCEnvE2021) · Virtual
 :::
 
 ::::
@@ -255,7 +1315,7 @@ The 15th ASEAN University Network Southeast Engineering Education Development Ne
 
 
 
-:::::: {.publication-group}
+:::::: {#books-patents .publication-group}
 
 ::::: {.publication-group-heading}
 
@@ -263,12 +1323,31 @@ The 15th ASEAN University Network Southeast Engineering Education Development Ne
 03
 :::
 
-## Other Publications
+## Books, Patents & Work in Progress
 
 :::::
 
 
 ::::: {.publication-list}
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+Under revision
+:::
+
+### Chemical composition and bioactivities of ethanolic volatile and hexane extract from *Hedychium neocarneum* rhizomes: antioxidant, antibacterial activity, and in silico study
+
+::: {.publication-authors}
+Khoa D. Nguyen, Chanh M. Nguyen, Nhu T. T. Le, Pham Thi Thanh Dat, Vo Thi Minh Thao, Ngan N. T. Nguyen, Lien-Thuong T. Nguyen
+:::
+
+::: {.publication-meta}
+PLOS ONE
+:::
+
+::::
 
 
 :::: {.publication-item}
@@ -300,6 +1379,63 @@ T. V. H. Tran, T. T. H. Nguyen, M. V., T. A. H. Nguyen, K. Q. Le, A. L.
 
 ::: {.publication-meta}
 In *Artificial Intelligence Driven Strategies for Conservation of Surface Water Resources* · CRC Press
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2018
+:::
+
+### Natural compounds and medicinal plants from Vietnam with biological effects in prevention and treatment of cardiovascular diseases (monograph, 300 pp.)
+
+::: {.publication-authors}
+Nguyen Manh Cuong, Pham Ngoc Khanh
+:::
+
+::: {.publication-meta}
+Natural Science and Technology Publisher
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2018
+:::
+
+### Process for production of plant extracts for prevention and treatment of hepatitis B virus from *Morinda longissima* root (useful solution patent)
+
+::: {.publication-authors}
+Nguyen Manh Cuong, Pham Ngoc Khanh, et al.
+:::
+
+::: {.publication-meta}
+Vietnam Intellectual Property Office · No. 2-2018-00079
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2017
+:::
+
+### Process for extraction of coumarin compounds with vasodilatory activity from *Murraya paniculata* (L.) Jack. and their coumarin-containing products (useful solution patent)
+
+::: {.publication-authors}
+Nguyen Manh Cuong, Pham Ngoc Khanh, et al.
+:::
+
+::: {.publication-meta}
+Vietnam Intellectual Property Office · No. 2-2017-00141
 :::
 
 ::::

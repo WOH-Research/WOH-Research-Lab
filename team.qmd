@@ -1,19 +1,39 @@
 ---
 page-layout: full
+pagetitle: "Team"
 ---
 
-::::::: {.people-page}
+::::::::: {.people-page}
 
-:::::: {.people-heading}
+:::::: {.page-hero}
 
-::: {.people-heading-number}
-01
+::: {.page-kicker}
+WOH Research Lab · People
 :::
 
-## Our Team
+## Our Team[.]{.page-hero-dot}
+
+::: {.page-hero-intro}
+The researchers, students and volunteers behind WOH Research Lab.
+:::
+
+::: {.page-jump}
+[Postdocs](#postdoc) [Assistants & Scholars](#research-assistants) [Undergraduates](#undergraduates) [Interns & Volunteers](#interns) [Lab Life](#lab-life)
+:::
 
 ::::::
 
+:::::::: {#postdoc .people-group}
+
+:::: {.people-group-heading}
+
+::: {.people-group-number}
+01
+:::
+
+### Postdoctoral Researchers
+
+::::
 
 :::::: {.people-grid}
 
@@ -41,6 +61,49 @@ VIEW PROFILE →
 :::::
 
 
+::::::
+
+::::::::
+
+
+:::::::: {#research-assistants .people-group}
+
+:::: {.people-group-heading}
+
+::: {.people-group-number}
+02
+:::
+
+### Research Assistants & Research Scholars
+
+::::
+
+:::::: {.people-grid}
+
+
+::::: {.person-card}
+
+![](images/teams/team-3.jpg){.person-card-photo}
+
+### Pham Nguyen<br>Thanh Tung
+
+::: {.person-card-role}
+Research Assistant
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/name-three.qmd){.person-card-link}
+
+:::::
+
+
 ::::: {.person-card}
 
 ![](images/teams/team-2.jpg){.person-card-photo}
@@ -63,11 +126,14 @@ VIEW PROFILE →
 
 :::::
 
+
 ::::: {.person-card}
 
-![](images/teams/team-3.jpg){.person-card-photo}
+::: {.person-card-placeholder}
+XN
+:::
 
-### Pham Nguyen Thanh Tung
+### Pham Thi Xuan Ngoc
 
 ::: {.person-card-role}
 Research Assistant
@@ -81,84 +147,272 @@ VinUniversity
 VIEW PROFILE →
 :::
 
-[View profile](people/name-three.qmd){.person-card-link}
+[View profile](people/xuan-ngoc.qmd){.person-card-link}
 
 :::::
 
 
 ::::: {.person-card}
 
-![](images/teams/team-4.jpg){.person-card-photo}
+![](images/teams/ngoc-khanh.jpg){.person-card-photo}
 
-### Name
+### Pham Ngoc Khanh
 
 ::: {.person-card-role}
-Role
+Research Scholar
 :::
 
 ::: {.person-card-institution}
-Institution
+GUST, Vietnam Academy of Science and Technology
 :::
 
 ::: {.person-card-action}
 VIEW PROFILE →
 :::
 
-[View profile](people/name-four.qmd){.person-card-link}
+[View profile](people/ngoc-khanh.qmd){.person-card-link}
 
 :::::
 
 
 ::::: {.person-card}
 
-::: {.person-card-placeholder}
-NSB
-:::
+![](images/teams/dang-khoa.jpg){.person-card-photo}
 
-### Name
+### Nguyen Dang Khoa
 
 ::: {.person-card-role}
-Role
+Research Scholar
 :::
 
 ::: {.person-card-institution}
-Institution
+Van Lang University
 :::
 
 ::: {.person-card-action}
 VIEW PROFILE →
 :::
 
-[View profile](people/name-five.qmd){.person-card-link}
-
-:::::
-
-
-::::: {.person-card}
-
-::: {.person-card-placeholder}
-NSB
-:::
-
-### Name
-
-::: {.person-card-role}
-Role
-:::
-
-::: {.person-card-institution}
-Institution
-:::
-
-::: {.person-card-action}
-VIEW PROFILE →
-:::
-
-[View profile](people/student-name.qmd){.person-card-link}
+[View profile](people/dang-khoa.qmd){.person-card-link}
 
 :::::
 
 
 ::::::
 
-:::::::
+::::::::
+
+
+:::::::: {#undergraduates .people-group}
+
+:::: {.people-group-heading}
+
+::: {.people-group-number}
+03
+:::
+
+### Undergraduate Students
+
+::::
+
+:::::: {.people-grid}
+
+
+::::: {.person-card}
+
+![](images/teams/nhu-anh.jpg){.person-card-photo}
+
+### Le Nhu Anh
+
+::: {.person-card-role}
+Medicine
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/nhu-anh.qmd){.person-card-link}
+
+:::::
+
+
+::::: {.person-card}
+
+![](images/teams/ngan-ha.jpg){.person-card-photo}
+
+### Nguyen Ngan Ha
+
+::: {.person-card-role}
+Medicine
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/ngan-ha.qmd){.person-card-link}
+
+:::::
+
+
+::::: {.person-card}
+
+![](images/teams/ha-chi.jpg){.person-card-photo}
+
+### Dao Ha Chi
+
+::: {.person-card-role}
+Nursing
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/ha-chi.qmd){.person-card-link}
+
+:::::
+
+
+::::: {.person-card}
+
+![](images/teams/tuong-vy.jpg){.person-card-photo}
+
+### Le Thi Tuong Vy
+
+::: {.person-card-role}
+Medicine
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/tuong-vy.qmd){.person-card-link}
+
+:::::
+
+
+::::: {.person-card}
+
+![](images/teams/dang-minh.jpg){.person-card-photo}
+
+### Tran Dang Minh
+
+::: {.person-card-role}
+Medicine
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/dang-minh.qmd){.person-card-link}
+
+:::::
+
+
+::::::
+
+::::::::
+
+
+:::::::: {#interns .people-group}
+
+:::: {.people-group-heading}
+
+::: {.people-group-number}
+04
+:::
+
+### Interns & Research Volunteers
+
+::::
+
+:::::: {.people-grid}
+
+
+::::: {.person-card .person-card-join}
+
+::: {.person-card-placeholder}
+\+
+:::
+
+### Join the lab
+
+::: {.person-card-role}
+Interns & Volunteers
+:::
+
+::: {.person-card-institution}
+We welcome motivated students
+:::
+
+::: {.person-card-action}
+JOIN US →
+:::
+
+[Join us](contact.qmd){.person-card-link}
+
+:::::
+
+
+::::::
+
+::::::::
+
+
+:::::::: {#lab-life .people-group}
+
+:::: {.people-group-heading}
+
+::: {.people-group-number}
+05
+:::
+
+### Lab Life
+
+::::
+
+```{=html}
+<div class="lab-life-grid">
+  <figure class="lab-life-item" style="--ratio: 1.5213">
+    <img src="images/lab-life/christmas-party.jpg" width="1500" height="986" alt="Lab members celebrating an antibiotic-free Christmas and New Year party" loading="lazy">
+    <figcaption>Christmas &amp; New Year party</figcaption>
+  </figure>
+  <figure class="lab-life-item" style="--ratio: 0.75">
+    <img src="images/lab-life/lab-dinner-outside.jpg" width="900" height="1200" alt="Lab members posing together outside a restaurant at night" loading="lazy">
+    <figcaption>Lab dinner night</figcaption>
+  </figure>
+  <figure class="lab-life-item" style="--ratio: 0.755">
+    <img src="images/lab-life/lab-dinner-table.jpg" width="906" height="1200" alt="Lab members seated around a long dinner table" loading="lazy">
+    <figcaption>Around the table</figcaption>
+  </figure>
+</div>
+```
+
+::::::::
+
+
+:::::::::

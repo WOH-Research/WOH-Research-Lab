@@ -1,0 +1,479 @@
+---
+page-layout: full
+pagetitle: "Leader"
+---
+
+:::::::::: {.leader-page}
+
+
+::::::::: {.leader-hero}
+
+:::::::: {.leader-portrait}
+
+![](images/teams/leader.jpg){.leader-photo fig-alt="Portrait of Dr. Peggy Woh"}
+
+::::::::
+
+
+:::::::: {.leader-intro}
+
+::: {.leader-kicker}
+Lab Leader · Principal Investigator
+:::
+
+# Dr. Peggy Woh[.]{.leader-dot}
+
+::: {.leader-alias}
+Woh Pei Yee
+:::
+
+::: {.leader-roles}
+Assistant Professor, College of Health Sciences\
+Principal Investigator, Innovations in Health Sciences\
+VinUniversity, Hanoi
+:::
+
+::: {.leader-lede}
+Her research brings One Health thinking, genomic epidemiology and machine learning to the problem of antimicrobial resistance.
+:::
+
+::: {.leader-links}
+[peiyee.w@vinuni.edu.vn](mailto:peiyee.w@vinuni.edu.vn)[ORCID](https://orcid.org/0000-0001-5950-7883) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=56348976700) [LinkedIn](https://www.linkedin.com/in/peywoh/) [ResistBiology](https://resistbiology.github.io/) [VinUni Profile](https://vinuni.ecard.vn/u/50d7d74298397ba610f2f07482ed7121?hl=en)
+:::
+
+::::::::
+
+:::::::::
+
+
+```{=html}
+<div class="leader-stats">
+  <div class="leader-stat">
+    <span class="leader-stat-value" data-count="20" data-suffix="+">20+</span>
+    <span class="leader-stat-label">peer-reviewed publications</span>
+  </div>
+  <div class="leader-stat">
+    <span class="leader-stat-value" data-count="220" data-prefix="$" data-suffix="K">$220K</span>
+    <span class="leader-stat-label">USD in active research funding</span>
+  </div>
+  <div class="leader-stat">
+    <span class="leader-stat-value" data-count="14">14</span>
+    <span class="leader-stat-label">awards, grants &amp; fellowships since 2022</span>
+  </div>
+  <div class="leader-stat">
+    <span class="leader-stat-value" data-count="4">4</span>
+    <span class="leader-stat-label">regions of training: Malaysia, Hong Kong, US, Austria</span>
+  </div>
+</div>
+```
+
+
+:::::::: {.leader-section}
+
+::: {.leader-section-kicker}
+01 · Research Focus
+:::
+
+## What the lab works on
+
+::::::: {.leader-focus-grid}
+
+::: {.leader-focus}
+[01]{.leader-focus-num}
+
+### One Health
+
+Connecting human, animal, food and environmental health.
+:::
+
+::: {.leader-focus}
+[02]{.leader-focus-num}
+
+### Antimicrobial Resistance
+
+How resistant bacteria emerge, spread and persist.
+:::
+
+::: {.leader-focus}
+[03]{.leader-focus-num}
+
+### Infectious Diseases
+
+Bacterial pathogens from the clinic to the community.
+:::
+
+::: {.leader-focus}
+[04]{.leader-focus-num}
+
+### Gut Microbiome
+
+The microbial communities that shape human health.
+:::
+
+::: {.leader-focus}
+[05]{.leader-focus-num}
+
+### Genomic Epidemiology
+
+Whole-genome data to trace transmission across borders.
+:::
+
+::: {.leader-focus}
+[06]{.leader-focus-num}
+
+### AI in Microbiology
+
+Machine learning for faster identification and resistance prediction.
+:::
+
+:::::::
+
+::::::::
+
+
+:::::::: {.leader-section}
+
+::: {.leader-section-kicker}
+02 · Profile
+:::
+
+## Get to know Dr. Woh
+
+::::::: {.panel-tabset .leader-tabs}
+
+## Biography
+
+:::::: {.leader-bio}
+
+::::: {.leader-bio-text}
+
+Assist. Prof. Peggy Woh received her BSc (2012) and MSc (2016) in Microbiology from Universiti Malaya (UM), Malaysia, and earned her PhD in Public Health from The Chinese University of Hong Kong (CUHK) in 2020. During her doctoral training, she was a PhD Exchange Student at the University of California, Berkeley. She subsequently held positions as Postdoctoral Fellow and Research Associate at CUHK, before being appointed Research Assistant Professor at The Hong Kong Polytechnic University. She was a Postdoctoral Visiting Scholar at the University of Veterinary Medicine Vienna, Austria, under the Ernst Mach Grant Worldwide before joining VinUniversity.
+
+Her research centers on One Health antimicrobial resistance (AMR), genomic epidemiology, the microbiome, and the application of machine learning in health sciences. She was the winner of the research pitching grant of the 2023 U.S.–ASEAN Science, Technology, Innovation, and Cooperation (STIC) program to support the development of AI-powered AMR prediction models in *Salmonella*, and serves as Principal Investigator of the DAAD Germany / RGC Hong Kong Joint Research Scheme to strengthen One Health AMR collaboration between Hong Kong and Germany.
+
+Her leadership in global health has been recognized internationally: she was a selected female leader at the U.S.–ASEAN Women's Leadership Academy for YSEALI (2024) and a fellow of the Pandemic Prevention Leadership Initiative (PPLI). At VinUniversity, she leads research projects on AI-driven microbiology and gastric cancer.
+
+:::::
+
+::::: {.leader-timeline}
+
+::: {.leader-timeline-title}
+Career path
+:::
+
+::: {.leader-step .is-current}
+[Now]{.leader-step-year}
+
+**Assistant Professor & PI**, VinUniversity
+:::
+
+::: {.leader-step}
+[2025]{.leader-step-year}
+
+**Postdoctoral Visiting Scholar**, University of Veterinary Medicine Vienna
+:::
+
+::: {.leader-step}
+[2022–25]{.leader-step-year}
+
+**Research Assistant Professor**, The Hong Kong Polytechnic University
+:::
+
+::: {.leader-step}
+[2020–22]{.leader-step-year}
+
+**Postdoctoral Fellow → Research Associate**, CUHK
+:::
+
+::: {.leader-step}
+[2020]{.leader-step-year}
+
+**PhD Exchange Student**, UC Berkeley
+:::
+
+::: {.leader-step}
+[2017–20]{.leader-step-year}
+
+**PhD in Public Health**, CUHK
+:::
+
+::: {.leader-step}
+[2014–16]{.leader-step-year}
+
+**MSc in Microbiology**, Universiti Malaya
+:::
+
+::: {.leader-step}
+[2009–12]{.leader-step-year}
+
+**BSc in Microbiology**, Universiti Malaya
+:::
+
+:::::
+
+::::::
+
+## Current Grants
+
+:::::: {.leader-grants}
+
+::::: {.leader-grant}
+
+::: {.leader-grant-meta}
+[PI]{.leader-grant-role} 2026 – 2029
+:::
+
+### AI-assisted bacterial identification using colony imaging to reduce clinical laboratory screening time
+
+VinUni Innovations in Health Sciences Grant AY25-26 · VUNI.2526.IHS.06
+
+[USD 100,000]{.leader-grant-amount}
+
+:::::
+
+::::: {.leader-grant}
+
+::: {.leader-grant-meta}
+[PI]{.leader-grant-role} 2026 – 2028
+:::
+
+### A multi-modal machine learning model for antimicrobial resistance prediction
+
+VinUni Seed Grant AY25-26 · CHS_UNI.2025.DA054
+
+[USD 20,000]{.leader-grant-amount}
+
+:::::
+
+::::: {.leader-grant}
+
+::: {.leader-grant-meta}
+[Co-PI]{.leader-grant-role} 2026 – 2028
+:::
+
+### Eradication of *Helicobacter pylori* and gastric cancer in Vietnam
+
+Accelerating Research Excellence Program · VUNI.2526.AREP.015
+
+[USD 100,000]{.leader-grant-amount}
+
+:::::
+
+::::::
+
+## Publications
+
+:::::: {.leader-pubs}
+
+::: {.leader-pub}
+[2026]{.leader-pub-year}
+
+Schaufler K, …, **Woh PY**, et al. Rethinking virulence screening in *Klebsiella pneumoniae*: a case for a standardised *Galleria mellonella* infection model. *The Lancet Microbe*.
+:::
+
+::: {.leader-pub}
+[2025]{.leader-pub-year}
+
+**Woh PY**, Chau MC, Wang W. Antimicrobial resistance and climate change in the One Health food safety paradigm: a global perspective. *Science of the Total Environment*.
+:::
+
+::: {.leader-pub}
+[2025]{.leader-pub-year}
+
+**Woh PY**, Soengkono F, Chen Y, Azizul ZH, Mohd Zain SN, Quiroga J, Kwok KWH. Genomic insights into nontyphoidal *Salmonella*: prediction of antimicrobial resistance with whole genome-based machine learning. *International Journal of Antimicrobial Agents*.
+:::
+
+::: {.leader-pub}
+[2025]{.leader-pub-year}
+
+**Woh PY**, Chen Y, Quiroga J, Kwok KWH. Bayesian phylogeographic analysis infers cross-border transmission dynamics of drug-resistant *Salmonella* Enteritidis. *Microbiology Spectrum*.
+:::
+
+::: {.leader-pub}
+[2025]{.leader-pub-year}
+
+**Woh PY**, Chen Y, Nurjadi D. Bridging the phylodynamic antimicrobial resistance of *Salmonella* in Southeast Asia and Hong Kong through a One Health lens. *International Journal of Food Microbiology*.
+:::
+
+::: {.leader-pub}
+[2025]{.leader-pub-year}
+
+Ren X, Su C, Zhu Y, Fang JHK, **Woh PY**. Microplastic toxicity on gut microbiota and intestinal cells: evidence from the Simulator of the Human Intestinal Microbial Ecosystem (SHIME). *Toxics*.
+:::
+
+::: {.leader-pub}
+[2025]{.leader-pub-year}
+
+**Woh PY**, Chen Y, Mohammadzadeh R, Schmidt L, Moissl-Eichinger C. Reevaluation of the gastrointestinal methanogenic archaeome in multiple sclerosis and its association with treatment. *Microbiology Spectrum*.
+:::
+
+::: {.leader-pub}
+[2025]{.leader-pub-year}
+
+Neumann CJ, …, **Woh PY**, et al. First-year dynamics of the anaerobic microbiome and archaeome in infants' oral and gastrointestinal systems. *mSystems*.
+:::
+
+::: {.leader-pub}
+[—]{.leader-pub-year}
+
+**Woh PY**, Zhang X. The burden of ESKAPE pathogen-related hospital-acquired infections: clinical and financial perspective from a systematic review. *Journal of Hospital Infection*.
+:::
+
+::::::
+
+[Full publication list on Scopus →](https://www.scopus.com/authid/detail.uri?authorId=56348976700){.leader-more}
+
+## Awards & Honors
+
+:::::: {.leader-awards}
+
+::: {.leader-award}
+[2026]{.leader-award-year}
+
+One Health Platform Germany Scholarship
+:::
+
+::: {.leader-award}
+[2026]{.leader-award-year}
+
+Singapore Academies South-East Asia Fellowship (SASEAF)
+:::
+
+::: {.leader-award}
+[2026]{.leader-award-year}
+
+Australian IEIF ASEAN Research Collaboration Project
+:::
+
+::: {.leader-award}
+[2026]{.leader-award-year}
+
+Wellcome Connecting Science: AMR – Genomes, Big Data and Emerging Technologies Bursary
+:::
+
+::: {.leader-award}
+[2025]{.leader-award-year}
+
+NTDAsia Early Career Scholar Travel Grant (Thailand)
+:::
+
+::: {.leader-award}
+[2025]{.leader-award-year}
+
+Ernst Mach Grant Worldwide (Austria)
+:::
+
+::: {.leader-award}
+[2025]{.leader-award-year}
+
+Wellcome Connecting Science: Antimicrobial Resistance in Bacterial Pathogens Bursary
+:::
+
+::: {.leader-award}
+[2024]{.leader-award-year}
+
+Fellowship, Pandemic Prevention Leadership Initiative (WCS)
+:::
+
+::: {.leader-award}
+[2024]{.leader-award-year}
+
+Wellcome Connecting Science: Next Generation Sequencing Bioinformatics Asia Bursary
+:::
+
+::: {.leader-award}
+[2024]{.leader-award-year}
+
+Women Rising Star, Women Education (Wedu)
+:::
+
+::: {.leader-award}
+[2024]{.leader-award-year}
+
+ICTMM 2024 Asia Pacific Developing Country Travel Grant – Student & Young Scientist (Malaysia)
+:::
+
+::: {.leader-award}
+[2024]{.leader-award-year}
+
+U.S.–ASEAN Women's Leadership Academy for YSEALI (Food Security)
+:::
+
+::: {.leader-award}
+[2023]{.leader-award-year}
+
+U.S.–ASEAN Science, Technology, Innovation and Cooperation (STIC) Seed Grant Award
+:::
+
+::: {.leader-award}
+[2022]{.leader-award-year}
+
+Ernst Mach Grant, Eurasia-Pacific Uninet Award (Austria)
+:::
+
+::::::
+
+## Teaching
+
+Dr. Woh teaches and supervises across microbiology and public health:
+
+::: {.leader-chips}
+[Microbiology]{.leader-chip} [Infectious diseases]{.leader-chip} [Bacteriology]{.leader-chip} [Epidemiology]{.leader-chip} [Systematic review]{.leader-chip}
+:::
+
+:::::::
+
+::::::::
+
+
+:::::::: {.leader-cta}
+
+::: {.leader-cta-text}
+## Want to work with Dr. Woh?
+
+Students, interns and collaborators interested in One Health and antimicrobial resistance are welcome to get in touch.
+:::
+
+[Join the lab →](contact.qmd){.leader-cta-button}
+
+::::::::
+
+
+::::::::::
+
+
+```{=html}
+<script>
+  (function () {
+    var stats = document.querySelectorAll(".leader-stat-value[data-count]");
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!stats.length || reduce || !("IntersectionObserver" in window)) return;
+
+    function run(el) {
+      var target = +el.dataset.count;
+      var prefix = el.dataset.prefix || "";
+      var suffix = el.dataset.suffix || "";
+      var start = null;
+      function frame(t) {
+        if (start === null) start = t;
+        var p = Math.min((t - start) / 1200, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = prefix + Math.round(target * eased) + suffix;
+        if (p < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          run(e.target);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.6 });
+
+    stats.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+```

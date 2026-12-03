@@ -70,11 +70,11 @@ We are a multidisciplinary research team at VinUniversity operating at the inter
 :::
 
 ::: {.floating-chip .chip-1}
-Environmental Health & Microbiology
+One Health & Microbiology
 :::
 
 ::: {.floating-chip .chip-2}
-Computatioinal Molecular Biology
+Computational Molecular Biology
 :::
 
 ::: {.floating-chip .chip-3}
@@ -198,10 +198,10 @@ AI applications for clinical medicine, focusing on biomedical computer vision, c
 
 ::: {.team-person}
 
-![](images/teams/team-4.jpg){.team-photo}
+![](images/teams/leader.jpg){.team-photo}
 
-[WOH PEI YEE]{.team-person-name}  
-[Professor]{.team-person-role}
+[Woh Pei Yee]{.team-person-name}  
+[Principal Investigator]{.team-person-role}
 
 :::
 
@@ -244,9 +244,9 @@ AI applications for clinical medicine, focusing on biomedical computer vision, c
 
 ::: {.list-body}
 
-####  Development of microbial source tracking markers for detection of human-associated Clostridium perfringens.
+#### Rethinking virulence screening in *Klebsiella pneumoniae*: a case for a standardised *Galleria mellonella* infection model
 
-Water Research
+*The Lancet Microbe* · Dr. Peggy Woh
 
 :::
 
@@ -261,9 +261,60 @@ Water Research
 
 ::: {.list-body}
 
-#### Generative Models for Time-Lapse Cell Datasets: A Structured Review of GAN and Diffusion Approaches.
+#### Development of microbial source tracking markers for detection of human-associated *Clostridium perfringens*
 
-Journal of Conmputer Science and Cybernetics
+*Water Research* · Nguyen Thi Thu Huong
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2026
+:::
+
+::: {.list-body}
+
+#### Generative models for time-lapse cell datasets: a structured review of GAN and diffusion approaches
+
+*Journal of Computer Science and Cybernetics* · Hoang Minh Toan
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2026
+:::
+
+::: {.list-body}
+
+#### Predicting antimicrobial resistance in *E. coli* using whole-genome sequencing: a machine learning process with natural compound synergy screening
+
+*Journal of Chemistry and Application* · Pham Ngoc Khanh
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2026
+:::
+
+::: {.list-body}
+
+#### A starch propionate–triacetin system for flexible biological tissue preservation: a pilot study in chicken hearts
+
+*Translational Research in Anatomy* · Dao Ha Chi
 
 :::
 
@@ -278,13 +329,14 @@ Journal of Conmputer Science and Cybernetics
 
 ::: {.list-body}
 
-#### QMRA for assessing treatment needs of surface water for drinking: trends and challenges in fecal pathogen quantification
+#### Genomic insights into nontyphoidal *Salmonella*: prediction of antimicrobial resistance with whole genome-based machine learning
 
-Journal of Water and Health
+*International Journal of Antimicrobial Agents* · Dr. Peggy Woh
 
 :::
 
 ::::
+
 
 :::: {.list-row}
 
@@ -294,25 +346,43 @@ Journal of Water and Health
 
 ::: {.list-body}
 
-#### Cosubstrates in azo dye decolorization: From conventional anaerobic systems to microbial fuel cells. 
+#### Antimicrobial resistance and climate change in the One Health food safety paradigm: a global perspective
 
-Bioresource Technology
+*Science of the Total Environment* · Dr. Peggy Woh
 
 :::
 
 ::::
 
+
 :::: {.list-row}
 
 ::: {.list-year}
-2023
+2025
 :::
 
 ::: {.list-body}
 
-#### Synthesis and optimization of visible-light-driven g-C₃N₄/CoMoO₄ for the removal of Tetracycline. 
+#### Knowledge and attitudes toward learning disabilities among medical and nursing students in Vietnam: findings from a national cross-sectional survey
 
-Journal of Water and Environment Technology
+*BMC Medical Education* · Nguyen Ngan Ha
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2024
+:::
+
+::: {.list-body}
+
+#### The mixture of *Ganoderma lucidum* and *Cordyceps militaris*: chemical compositions and protective effects against oxidative stress
+
+*Journal of Agriculture and Food Research* · Nguyen Dang Khoa
 
 :::
 
@@ -335,7 +405,7 @@ Journal of Water and Environment Technology
 04
 ::::
 
-## Awards & Recognition
+## Grants & Awards
 
 :::::
 
@@ -345,14 +415,48 @@ Journal of Water and Environment Technology
 :::: {.list-row}
 
 ::: {.list-year}
-2025
+2026
 :::
 
 ::: {.list-body}
 
-#### International Research Conference Presentation Grant
+#### AI-assisted bacterial identification using colony imaging — USD 100,000
 
-Kyoto University Foundation for the Promotion of Education and Research
+VinUni Innovations in Health Sciences Grant · Dr. Peggy Woh
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2026
+:::
+
+::: {.list-body}
+
+#### Singapore Academies South-East Asia Fellowship (SASEAF)
+
+Fellowship · Dr. Peggy Woh
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2026
+:::
+
+::: {.list-body}
+
+#### Fully Funded Travel Grant, 9th World One Health Congress
+
+Lisbon, Portugal · Nguyen Ngan Ha
 
 :::
 
@@ -369,7 +473,58 @@ Kyoto University Foundation for the Promotion of Education and Research
 
 #### Best Oral Presentation Award
 
-The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN)
+The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN) · Nguyen Thi Thu Huong
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2025
+:::
+
+::: {.list-body}
+
+#### International Research Conference Presentation Grant
+
+Kyoto University Foundation for the Promotion of Education and Research · Nguyen Thi Thu Huong
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2025
+:::
+
+::: {.list-body}
+
+#### Best 2nd Poster Award
+
+3rd International Conference on Biotechnology, Ho Chi Minh City Open University · Nguyen Dang Khoa
+
+:::
+
+::::
+
+
+:::: {.list-row}
+
+::: {.list-year}
+2023
+:::
+
+::: {.list-body}
+
+#### U.S.–ASEAN STIC Seed Grant for AI-powered AMR prediction in *Salmonella*
+
+U.S.–ASEAN Science, Technology, Innovation and Cooperation · Dr. Peggy Woh
 
 :::
 
@@ -378,7 +533,43 @@ The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN)
 :::::
 
 
-[View all awards →](awards.qmd){.text-link}
+[View all grants & awards →](awards.qmd){.text-link}
+
+::::::
+
+
+:::::: {.home-section .reveal}
+
+::::: {.section-heading}
+
+:::: {.section-kicker}
+05
+::::
+
+## Lab Life
+
+:::::
+
+
+```{=html}
+<div class="lab-life-grid">
+  <figure class="lab-life-item" style="--ratio: 1.5213">
+    <img src="images/lab-life/christmas-party.jpg" width="1500" height="986" alt="Lab members celebrating an antibiotic-free Christmas and New Year party" loading="lazy">
+    <figcaption>Christmas &amp; New Year party</figcaption>
+  </figure>
+  <figure class="lab-life-item" style="--ratio: 0.75">
+    <img src="images/lab-life/lab-dinner-outside.jpg" width="900" height="1200" alt="Lab members posing together outside a restaurant at night" loading="lazy">
+    <figcaption>Lab dinner night</figcaption>
+  </figure>
+  <figure class="lab-life-item" style="--ratio: 0.755">
+    <img src="images/lab-life/lab-dinner-table.jpg" width="906" height="1200" alt="Lab members seated around a long dinner table" loading="lazy">
+    <figcaption>Around the table</figcaption>
+  </figure>
+</div>
+```
+
+
+[Meet the team →](team.qmd){.text-link}
 
 ::::::
 

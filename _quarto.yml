@@ -7,14 +7,21 @@ website:
     left:
       - text: "Home"
         href: index.qmd
+      - text: "Leader"
+        href: leader.qmd
       - text: "Team"
         href: team.qmd
+      - text: "Projects"
+        href: projects.qmd
       - text: "Publications"
         href: publications.qmd
-      - text: "Awards"
+      - text: "Grants + Awards"
         href: awards.qmd
-      - text: "Contact"
+      - text: "Join Us"
         href: contact.qmd
+  page-footer:
+    left: "© 2026 WOH Research Lab. All rights reserved."
+    right: "Designed & developed by Nhu Anh Le"
 
 format:
   html:

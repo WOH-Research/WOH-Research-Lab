@@ -1,0 +1,209 @@
+---
+page-layout: full
+pagetitle: "Le Nhu Anh"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/nhu-anh.jpg){.profile-photo fig-alt="Portrait of Le Nhu Anh"}
+
+::: {.profile-name}
+# Le Nhu Anh
+:::
+
+::: {.profile-role}
+Undergraduate Student · Medicine
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[25anh.ln2@vinuni.edu.vn](mailto:25anh.ln2@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+AI & machine learning in healthcare
+
+Deep learning & computer vision
+
+AI-assisted diagnosis (AI-CAD)
+
+Disease prevention & health risk monitoring
+
+Antimicrobial resistance (AMR)
+
+One Health & environmental AMR
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+SKILLS
+:::
+
+Data collection & extraction
+
+Literature screening
+
+Data analysis
+
+Manuscript writing
+
+Wet lab & DNA extraction
+
+Python · Git · GitHub
+
+Web development & design
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LANGUAGES
+:::
+
+Vietnamese (native)
+
+English (IELTS 8.0)
+
+Korean (TOPIK I)
+
+:::
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+I am Lê Như Anh, a second-year Doctor of Medicine student at VinUniversity and a research volunteer at WOH Research Lab, interested in how AI, machine learning and computer vision can power smart healthcare, from reading medical images and computer-aided diagnosis to catching health risks early. My research so far has been in antimicrobial resistance: collecting survey data on community antibiotic use (presented as an e-poster at APSIC 2026), screening the literature for a review of AI in AMR, and extracting data for a study on resistance genes in soil. I also designed, built and maintain this lab website.
+
+
+## Research Interests
+
+- Artificial intelligence, machine learning and deep learning for smart healthcare
+- Computer vision in healthcare
+- AI-assisted diagnosis (AI-CAD) and treatment support
+- AI for disease prevention and health risk monitoring
+- Antimicrobial resistance (AMR)
+- One Health and environmental AMR
+
+
+## Education
+
+**Doctor of Medicine (MD)**\
+College of Health Sciences, VinUniversity | 2025 – Present · Class Representative, MD Cohort 6
+
+**U.S. High School Diploma**\
+Mizzou Academy, University of Missouri | 2022 – 2025 · GPA 3.9/4.0
+
+
+## Research Experience
+
+**Research Volunteer @ WOH Research Lab, VinUniversity  |  Nov 2025 – Present**
+
+- Soil-AMR: completed data extraction for a study on the degradation and spread of AMR genes in soil.
+- AI-in-AMR review: screening the literature and preparing for the data extraction round.
+- Designed, built and maintains the lab website covering research areas, team, publications and awards.
+
+**Research Team Member — AMR KAP Project  |  Nov 2025 – Jul 2026**
+
+- Collected survey data on knowledge, attitudes and practices around antibiotic use and resistance.
+- Contributed to data synthesis and manuscript drafting.
+- Designed the project's e-poster for the APSIC 2026 Conference, Malaysia, and attended the conference.
+
+**Research, Planning & Video Lead — APRU Virtual Case Competition  |  2026**
+
+- Researched background evidence for the team's water-based surveillance approach to monitoring community health risks.
+- Planned the project's structure and timeline with the team.
+- Filmed the team's case video submission.
+
+**Co-author — "Trend in Mask Purchases Among Women Aged 15–30 in Hanoi"  |  2024 – 2025**
+
+- Co-authored a consumer health-behaviour study based on surveys of 100+ participants.
+- Identified cultural and economic factors influencing health-related purchases.
+- Performed the statistical analysis and translated findings into practical recommendations.
+
+
+## Technical Projects
+
+- **WOH Research Lab website**: designed and developed with Quarto, HTML and CSS; maintained with Git and GitHub.
+- **Personal websites**: built and deployed several sites on GitHub Pages.
+- **Tools**: Python, VS Code, Git and GitHub for coding and version control.
+
+
+## Leadership & Community
+
+**Head of Event Committee @ VinUni Youth Union  |  Oct 2025 – Present**
+
+- Plans and runs Youth Union activities for VinUni students, coordinating with the Union's secretary and deputy secretary.
+
+**Class Representative @ Medical Doctor Cohort 6, VinUniversity  |  Oct 2025 – Present**
+
+- Represents the cohort in academic and student-life matters, linking students, faculty and university units.
+
+**Core Team Member @ Student Medical Academic Organization (SAMO)  |  Nov 2025 – Jun 2026**
+
+- Core team for the NMAC 2026 proposal; student engagement and community service activities.
+
+**Member, Activities Team @ VinHeals  |  Oct 2025 – Jun 2026**
+
+- Planned and ran student-led health outreach, including the "Safe Sex No Stress 2025" workshop.
+
+**Youth Union Volunteer @ Hanoi College of Medicine  |  Jan 2024 – Dec 2024**
+
+- Distributed food and medicine to 200+ elderly patients at Đống Đa Hospital.
+- Mobilised 50+ blood donors with the District Youth Union; the unit was named "Outstanding Unit" by Thanh Xuân District Youth Union (2024).
+
+
+## Awards
+
+- **2024**: Semi-finalist, Vietnam Youth Debating Tournament.
+- **2024**: 5th Best Team, International Route H Parliamentary Debate Tournament.
+- **2023**: Quarter-finalist, Hanoi Debating Championship.
+- **2022**: Champion and Top 8 Best Speaker, National School Debating Championship.
+
+
+:::::
+
+
+::::::
+
+
+:::::::

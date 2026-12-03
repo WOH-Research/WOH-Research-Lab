@@ -1,0 +1,149 @@
+---
+page-layout: full
+pagetitle: "Nguyen Ngan Ha"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/ngan-ha.jpg){.profile-photo}
+
+::: {.profile-name}
+# Nguyen Ngan Ha
+:::
+
+::: {.profile-role}
+Undergraduate Student · Medicine
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[ngaanha03@gmail.com](mailto:ngaanha03@gmail.com)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LINKS
+:::
+
+[GOOGLE SCHOLAR →](https://scholar.google.com/citations?user=x7mt--IAAAAJ&hl=en)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Antimicrobial resistance & One Health
+
+Medical AI & clinical decision support
+
+Medical education
+
+Healthcare quality
+
+Global health equity
+
+:::
+
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Nguyen Ngan Ha is a final-year medical student at VinUniversity, drawn to the intersection of clinical medicine, research and the broader systems that shape healthcare. Her experiences have taken her from investigating antimicrobial resistance through a One Health lens to studying medical education and healthcare quality. She is interested in how evidence generated beyond the bedside can inform the way we understand, deliver and improve patient care.
+
+
+## Research Interests
+
+- Antimicrobial resistance and One Health
+- Medical AI and clinical decision support
+- Medical education
+- Healthcare quality improvement
+- Health education and global health equity
+
+
+## Education
+
+**Doctor of Medicine (MD)**  
+College of Health Sciences, VinUniversity | 2021 – 2027 (expected) · GPA 3.5/4.0 · Dean’s List 2025–2026
+
+
+## Research Experience
+
+**Lead and Project Coordinator — Antimicrobial Resistance Project @ Innovations in Health Sciences, VinUniversity  |  Oct 2025 – Aug 2026**
+
+- Systematic review across PubMed, Web of Science, Scopus and IEEE, screening 1,000+ publications on AI for detecting MRSA colonization and genomic transmission across One Health domains.
+- Meta-analyses in R and Origin; poster presentations at APSIC 2026 and the 9th World One Health Congress.
+
+**Student Researcher @ Flinders University (Australia)  |  Apr 2025 – Jun 2026**
+
+- Qualitative study of an embedded nurse practitioner service for families facing housing instability; manuscript submitted to the *International Journal for Equity in Health*.
+
+**Research Intern — EQIS E-Patient Quality Improvement and Standardization @ College of Health Sciences, VinUniversity  |  Aug 2024 – Aug 2026**
+
+- Quantitative manuscript under review at *BMC Health Services Research*; supported an AI-based case system for data collection.
+
+**Research Assistant — KAP Study on Learning Disability @ College of Health Sciences, VinUniversity  |  Apr 2023 – Aug 2025**
+
+- Collected data from 800+ participants across 14 medical institutions and conducted 5 focus-group interviews.
+
+
+## Publications & Presentations
+
+- **2026** — Global genomic epidemiology and transmission dynamics of methicillin-resistant *Staphylococcus aureus* (MRSA): a One Health perspective. Nguyen Ngan Ha, Le Trung Nam, Nguyen Uyen Phuong, Woh Pei Yee. 9th World One Health Congress (WOHC 2026), Lisbon (poster).
+- **2026** — Artificial intelligence models for predicting methicillin-resistant *Staphylococcus aureus* in clinical settings. Nguyen Ngan Ha, Le Trung Nam, Le Mai Thanh Son, Woh Pei Yee. 12th International Congress of the Asia Pacific Society of Infection Control (APSIC 2026) (poster).
+- **2025** — Knowledge and attitudes toward learning disabilities among medical and nursing students in Vietnam: findings from a national cross-sectional survey. Hong Ngoc Nguyen Q, Thi Thuy Nguyen D, Hoang TA, Nguyen CA, Nguyen HN, De La Paz S, Liamputtong P, Thi Hoa Nguyen H, Tran Dieu Nguyen H, Van Le P. *BMC Medical Education*.
+- **2025** — Learning disabilities among medical and nursing students in Vietnam: a knowledge, attitude, and practice (KAP) study. Hoang TA, Nguyen CA, Nguyen TTD, Nguyen NH, Nguyen NHNQ, Nguyen THH, Le VP, Liamputtong P. WFME World Conference 2025 (oral; published in *Medical Education*).
+- **2025** — Advancing health equity: a qualitative investigation of parents and staff experiences of a community-based nurse practitioner clinic for vulnerable families. Ankers M, Nguyen HN, Willis E, Sivertsen N, Kendall S, Bell A, Oxenberry B, Parry Y. IHCNO 5th Global Conference (oral).
+- **2024** — Learning disabilities in medical and nursing education: insights from Vietnamese students. Hoang TA, Nguyen CA, Nguyen TTD, Nguyen NH, Nguyen NHNQ, Nguyen THH, Le VP, Liamputtong P. 8th Annual Conference of the Vietnam Association for Medical Education (VAME), Hanoi (oral).
+
+
+## Awards
+
+- **2026** — Fully Funded Travel Grant, 9th World One Health Congress (WOHC), Lisbon.
+- **2026** — Champions of Change Award and Top 10 Finalist (of 93 international teams), APRU Virtual Case Competition.
+- **2025–2026** — Dean’s List, College of Health Sciences, VinUniversity.
+- **2024** — 3rd Prize, Oral Presentation, 8th Annual Conference of the Vietnam Association for Medical Education (VAME).
+- **2022–2023** — Highest Club Funding Award, VinUniversity (Vin-A-House Dance Crew).
+
+
+:::::
+
+
+::::::
+
+
+:::::::

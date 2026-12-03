@@ -1,0 +1,126 @@
+---
+page-layout: full
+pagetitle: "Dao Ha Chi"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/ha-chi.jpg){.profile-photo}
+
+::: {.profile-name}
+# Dao Ha Chi
+:::
+
+::: {.profile-role}
+Undergraduate Student · Nursing
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[25chi.dh@vinuni.edu.vn](mailto:25chi.dh@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Antimicrobial resistance
+
+Genetics & genomics
+
+Bioinformatics
+
+:::
+
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Dao Ha Chi is an undergraduate nursing student at VinUniversity. Seeing how antimicrobial resistance (AMR) shapes everyday clinical decisions drew her toward the science behind it: how resistance genes emerge, spread and can be detected. She is currently learning Python and R to analyse genomic data and connect lab findings to real-world patient care.
+
+
+## Research Interests
+
+- Antimicrobial resistance (AMR): mechanisms, surveillance and clinical impact
+- Genetics and genomics: understanding resistance and disease at the DNA level
+- Bioinformatics: sequence analysis and data science for biology
+
+
+## Education
+
+**B.S. in Nursing**  
+College of Health Sciences, VinUniversity (Hanoi, Vietnam)
+
+
+## Research Experience
+
+**Research Assistant @ Vietnam Communicable Burden-of-Disease Programme  |  Sep 2026 – Present**
+
+- Analyses GBD 2023 communicable disease data using IHME data portals and R, turning estimates into datasets, figures and findings for publication.
+- Works in a three-person team on a defined burden-of-disease question under faculty supervision.
+
+**Research Assistant @ Center for Environmental Intelligence (CEI), VinUniversity  |  Jul 2026 – Present**
+
+- Screens titles, abstracts and full texts for scoping reviews on climate-related health impacts among people with disabilities and older adults.
+- Extracts and synthesises study characteristics, health outcomes, climate hazards and vulnerability factors.
+
+**Volunteer @ AMR Project, WOH Research Lab, VinUniversity  |  Jun 2026 – Present**
+
+- Assisted in revising a manuscript on the roles of mobile genetic elements and extracellular DNA in antimicrobial resistance dissemination.
+- Conducted Level 1 screening of *Escherichia coli* studies in Covidence for a systematic review.
+
+**Research Assistant @ VinUniversity Chemistry Lab  |  Oct 2025 – Aug 2026**
+
+- Conducted wet-lab tissue preservation experiments using a novel starch propionate–triacetin system on chicken heart specimens.
+- Evaluated preserved specimens for structural retention, shrinkage, mass change and flexibility.
+
+
+## Publications
+
+- **2026** — A starch propionate–triacetin system for flexible biological tissue preservation: a pilot study in chicken hearts. Hoang, D. M., et al. *Translational Research in Anatomy*, 44, 100502 (co-author).
+
+
+## Skills
+
+Covidence · IHME GBD tools · systematic & scoping reviews · literature screening · data extraction · evidence synthesis · wet-lab tissue preservation · scientific writing · data visualization
+
+
+:::::
+
+
+::::::
+
+
+:::::::

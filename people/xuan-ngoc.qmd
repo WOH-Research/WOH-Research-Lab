@@ -1,0 +1,100 @@
+---
+page-layout: full
+pagetitle: "Pham Thi Xuan Ngoc (Lisa)"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+::: {.person-card-placeholder .profile-placeholder}
+XN
+:::
+
+::: {.profile-name}
+# Pham Thi Xuan Ngoc (Lisa)
+:::
+
+::: {.profile-role}
+Research Assistant
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[ngoc.ptx@vinuni.edu.vn](mailto:ngoc.ptx@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LINKS
+:::
+
+[GITHUB →](https://github.com/lisaphmm)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Artificial intelligence
+
+Data science
+
+Biomedical systems
+
+:::
+
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Pham Thi Xuan Ngoc (Lisa) is a Research Assistant at Innovations in Health Sciences (IHS), VinUniversity. Her research focuses on the intersection of artificial intelligence, data science and biomedical systems, with a particular focus on addressing human-related challenges in healthcare.
+
+
+## Research Interests
+
+- Artificial intelligence
+- Data science
+- Biomedical systems and human-centred challenges in healthcare
+
+
+:::::
+
+
+::::::
+
+
+:::::::

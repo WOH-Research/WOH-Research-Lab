@@ -1,0 +1,141 @@
+---
+page-layout: full
+pagetitle: "Tran Dang Minh"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/dang-minh.jpg){.profile-photo}
+
+::: {.profile-name}
+# Tran Dang Minh
+:::
+
+::: {.profile-role}
+Undergraduate Student · Medicine
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[24minh.td@vinuni.edu.vn](mailto:24minh.td@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LINKS
+:::
+
+[LINKEDIN →](https://www.linkedin.com/in/dangminhtran1610-vinuni)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Hepatitis B immunology
+
+HIV & sexually transmitted infections
+
+Host–pathogen interactions
+
+Translational immunology
+
+:::
+
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Tran Dang Minh is a Doctor of Medicine student at VinUniversity, Hanoi, with an interest in the host–pathogen immunology of hepatitis B, HIV, sexually transmitted infections and other health-related research. He currently contributes to a systematic review and a cross-sectional study on menstrual health, working on evidence screening, data management and manuscript drafting. Through VinHEALS and IFMSA’s Standing Committee on Sexual and Reproductive Health and Rights, he has also worked on sexual health education and HIV advocacy, which shapes his interest in research that connects laboratory science with public health.
+
+
+## Research Interests
+
+- Hepatitis B virus (HBV) immunology
+- HIV and sexually transmitted infections
+- Host–pathogen interactions and viral immune evasion
+- Translational immunology
+
+
+## Education
+
+**Doctor of Medicine (MD)**  
+College of Health Sciences, VinUniversity | 2024 – 2030 (expected)
+
+**High School of Education Sciences**  
+VNU University of Education, Hanoi | 2024
+
+
+## Research Experience
+
+**Research Team Member — Systematic Review  |  Present**
+
+- Screens titles, abstracts and full-text articles on *Escherichia coli* and *Klebsiella pneumoniae* against predefined eligibility criteria.
+
+**Research Team Member — Cross-sectional Study  |  Present**
+
+- Cleaned the survey dataset and built the data dictionary for a study of menstrual health among young women in northern Vietnam.
+- Drafted the Introduction and Methods sections of the manuscript.
+
+**Biology Practical Laboratory @ College of Health Sciences, VinUniversity  |  2024 – 2025**
+
+- Hands-on training in DNA extraction and quantification, PCR, restriction digestion, agarose gel electrophoresis, cell staining, light microscopy and enzyme activity assays.
+
+
+## Leadership & Advocacy
+
+**SCORA Delegate — Asia-Pacific Regional Meeting 2026 @ IFMSA (Hong Kong)  |  Jul 2026**
+
+**Project Manager — Workshop “Safe Sex, No Stress” @ VinHEALS, VinUniversity  |  Nov 2025 – Present**
+
+**Vice President of External Affairs @ VinHEALS, VinUniversity  |  Aug 2025 – Aug 2026**
+
+
+## Awards
+
+- **2025** — Champion of Change, “Safe Sex, No Stress 2025”, VinUniversity / VinHEALS.
+- **2023** — Typical Young Faces of the Year, VNU University of Education.
+
+
+:::::
+
+
+::::::
+
+
+:::::::

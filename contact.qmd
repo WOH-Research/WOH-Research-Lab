@@ -1,5 +1,6 @@
 ---
 page-layout: full
+pagetitle: "Join Us"
 ---
 
 ::::::: {.contact-page}
@@ -11,7 +12,7 @@ page-layout: full
 ::::: {.contact-left}
 
 ::: {.contact-kicker}
-CONTACT / WOH RESEARCH LAB
+JOIN US / WOH RESEARCH LAB
 :::
 
 # Get in touch.
@@ -67,7 +68,7 @@ We welcome conversations with researchers, institutions, and students interested
 LINKS
 :::
 
-[GitHub →](https://nasabiii.github.io/WOH-Research-Lab/){.contact-small-link}
+[GitHub →](https://woh-research.github.io/WOH-Research-Lab/){.contact-small-link}
 
 ::::
 

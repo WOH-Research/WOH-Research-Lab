@@ -1,5 +1,6 @@
 ---
 page-layout: full
+pagetitle: "Nguyen Thi Thu Huong"
 ---
 
 ::::::: {.profile-page}
