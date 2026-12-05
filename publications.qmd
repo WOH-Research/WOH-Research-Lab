@@ -196,6 +196,75 @@ Translational Research in Anatomy, 44, 100502
 :::: {.publication-item}
 
 ::: {.publication-year}
+2026
+:::
+
+### Clinical factors associated with early vancomycin exposure target attainment in hospitalized children: a Bayesian therapeutic drug monitoring study
+
+::: {.publication-authors}
+Phung CK, Vo TN, Do PMC, Tran PN, Nguyen LP, Vu MH, Nguyen TT, Nguyen TH, Le BH
+:::
+
+::: {.publication-meta}
+World Journal of Experimental Medicine · In press
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.5493/wjem.126496)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Pharmacokinetic model of isoniazid and acetylisoniazid in Vietnamese tuberculosis patients: effects of NAT2 acetylator phenotype and clinical covariates
+
+::: {.publication-authors}
+Le TA, Le HB, Phung CK, Vu DMA, Nong TH, Hoang LM, Le HM, Nguyen PL, Pham HM, Le LT, Nguyen HLT
+:::
+
+::: {.publication-meta}
+Journal of Applied Pharmaceutical Science
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1177/22313354261457076)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2026
+:::
+
+### Model-informed precision dosing: conceptual framework for therapeutic drug monitoring integrating machine learning and artificial intelligence within population health informatics
+
+::: {.publication-authors}
+Le J, Le HN, Nguyen G, Kim R, Avedissian SN, Vo C, Le BH, Nguyen TH, Nguyen DT, Do DH, Le B, Nguyen AP, Tran T, Phung CK, Vu DAM, Singh K, Sitapati AM
+:::
+
+::: {.publication-meta}
+Journal of Personalized Medicine, 16(2), 76
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.3390/jpm16020076)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
 2025
 :::
 
@@ -463,6 +532,29 @@ Chemical Papers, 1–12
 :::: {.publication-item}
 
 ::: {.publication-year}
+2025
+:::
+
+### Model-informed precision dosing of vancomycin in Vietnamese children: innovative midpoint concentration monitoring using 2 Bayesian programs
+
+::: {.publication-authors}
+Le BH, Phung CK, Yip O, Gupta A, Phan TL, Lai H, Hoang L, Nguyen TH, Nguyen TD, Nguyen TT, Nguyen TLH, Le J
+:::
+
+::: {.publication-meta}
+Therapeutic Drug Monitoring
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.1097/FTD.0000000000001323)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
 2024
 :::
 
@@ -562,6 +654,29 @@ Journal of Ethnopharmacology
 
 ::: {.publication-links}
 [DOI](https://doi.org/10.1016/j.jep.2024.118051)
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2024
+:::
+
+### Population pharmacokinetic modeling and convenient sampling of midpoint concentration for therapeutic drug monitoring of vancomycin in Vietnamese pediatric patients
+
+::: {.publication-authors}
+Le Ba Hai, Phung Chi Kien, Nguyen Thi Dua, Nguyen Trong Hao, Vu Manh Hung, Nguyen Thanh Hai, Jennifer Le, Nguyen Thi Lien Huong
+:::
+
+::: {.publication-meta}
+Pharmaceutical Sciences Asia
+:::
+
+::: {.publication-links}
+[DOI](https://doi.org/10.29090/psa.2024.03.24.AP0723)
 :::
 
 ::::
@@ -1099,6 +1214,25 @@ Biology Conference 2026: From Connection to Collaboration · Vietnam
 :::: {.publication-item}
 
 ::: {.publication-year}
+2026
+:::
+
+### Toward precision dosing of vancomycin in continuous renal replacement therapy: a population pharmacokinetic modeling approach
+
+::: {.publication-authors}
+Phung Chi Kien, et al.
+:::
+
+::: {.publication-meta}
+25th Asian Conference on Clinical Pharmacy (ACCP) · Presenter
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
 2025
 :::
 
@@ -1236,6 +1370,25 @@ T. A. Hoang, C. A. Nguyen, T. T. D. Nguyen, N. H. Nguyen, N. H. N. Q. Nguyen, T.
 :::: {.publication-item}
 
 ::: {.publication-year}
+2024
+:::
+
+### Population pharmacokinetic modeling and convenient sampling of midpoint concentration for therapeutic drug monitoring of vancomycin in Vietnamese pediatric patients
+
+::: {.publication-authors}
+Le Ba Hai, Phung Chi Kien, et al.
+:::
+
+::: {.publication-meta}
+4th ASEAN PharmNNet 2024 & 2024 US-Thai Pharmacy Consortium Conference · Presenter
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
 2023
 :::
 
@@ -1247,6 +1400,25 @@ Khoa Dang Nguyen, Chanh Minh Nguyen, Hung Tan Huynh, Danh Cong Vu, Thuong Lien T
 
 ::: {.publication-meta}
 International Conference of the Korea Society of Biochemistry and Molecular Biology (KSBMB) · Busan, Korea
+:::
+
+::::
+
+
+:::: {.publication-item}
+
+::: {.publication-year}
+2023
+:::
+
+### A population pharmacokinetic model for individualized dosage regimens of vancomycin in Vietnamese pediatric patients
+
+::: {.publication-authors}
+Phung Chi Kien, et al.
+:::
+
+::: {.publication-meta}
+Asian Federation for Pharmaceutical Sciences (AFPS 2023) · Presenter
 :::
 
 ::::

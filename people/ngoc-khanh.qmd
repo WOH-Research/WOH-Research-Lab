@@ -20,7 +20,7 @@ pagetitle: "Pham Ngoc Khanh (Lyn)"
 :::
 
 ::: {.profile-role}
-Research Scholar
+Research Collaborator
 :::
 
 ::: {.profile-institution}

@@ -107,11 +107,32 @@ Dr. Peggy Woh
 ::::: {.award-card}
 
 ::: {.award-card-label}
-Conference Award
+National Award
 :::
 
 ::: {.award-big-number}
 04
+:::
+
+### Outstanding Award (Highest Award)
+
+Phung Chi Kien · 23rd National Youth Science and Technology Conference in the Healthcare Sector
+
+::: {.award-meta}
+2026 · Ministry of Health of Vietnam
+:::
+
+:::::
+
+
+::::: {.award-card}
+
+::: {.award-card-label}
+Conference Award
+:::
+
+::: {.award-big-number}
+05
 :::
 
 ### Best Oral Presentation Awards
@@ -132,7 +153,7 @@ Conference Award
 :::
 
 ::: {.award-big-number}
-05
+06
 :::
 
 ### Best 2nd Poster Award
@@ -153,7 +174,7 @@ Bursary
 :::
 
 ::: {.award-big-number}
-06
+07
 :::
 
 ### Antimicrobial Resistance in Bacterial Pathogens Bursary
@@ -174,7 +195,7 @@ Bursary
 :::
 
 ::: {.award-big-number}
-07
+08
 :::
 
 ### Next Generation Sequencing Bioinformatics Asia Bursary
@@ -195,7 +216,7 @@ Conference Award
 :::
 
 ::: {.award-big-number}
-08
+09
 :::
 
 ### 3rd Prize, Oral Presentation

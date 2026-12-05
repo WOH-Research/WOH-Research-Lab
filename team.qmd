@@ -129,11 +129,9 @@ VIEW PROFILE →
 
 ::::: {.person-card}
 
-::: {.person-card-placeholder}
-XN
-:::
+![](images/teams/xuan-ngoc.jpg){.person-card-photo}
 
-### Pham Thi Xuan Ngoc
+### Pham Thi<br>Xuan Ngoc
 
 ::: {.person-card-role}
 Research Assistant
@@ -159,7 +157,7 @@ VIEW PROFILE →
 ### Pham Ngoc Khanh
 
 ::: {.person-card-role}
-Research Scholar
+Research Collaborator
 :::
 
 ::: {.person-card-institution}
@@ -171,6 +169,29 @@ VIEW PROFILE →
 :::
 
 [View profile](people/ngoc-khanh.qmd){.person-card-link}
+
+:::::
+
+
+::::: {.person-card}
+
+![](images/teams/chi-kien.jpg){.person-card-photo}
+
+### Phung Chi Kien
+
+::: {.person-card-role}
+Research Collaborator
+:::
+
+::: {.person-card-institution}
+Hanoi University of Pharmacy
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/chi-kien.qmd){.person-card-link}
 
 :::::
 
@@ -333,6 +354,29 @@ VIEW PROFILE →
 :::::
 
 
+::::: {.person-card}
+
+![](images/teams/hoang-minh.jpg){.person-card-photo}
+
+### Doan Hoang Minh
+
+::: {.person-card-role}
+Medicine
+:::
+
+::: {.person-card-institution}
+VinUniversity
+:::
+
+::: {.person-card-action}
+VIEW PROFILE →
+:::
+
+[View profile](people/hoang-minh.qmd){.person-card-link}
+
+:::::
+
+
 ::::::
 
 ::::::::
@@ -397,6 +441,10 @@ JOIN US →
 
 ```{=html}
 <div class="lab-life-grid">
+  <figure class="lab-life-item" style="--ratio: 0.7583">
+    <img src="images/lab-life/apsic-2026.jpg" width="910" height="1200" alt="Lab members on stage at the APSIC 2026 congress in Kuala Lumpur, holding a certificate of achievement" loading="lazy">
+    <figcaption>APSIC 2026</figcaption>
+  </figure>
   <figure class="lab-life-item" style="--ratio: 1.5213">
     <img src="images/lab-life/christmas-party.jpg" width="1500" height="986" alt="Lab members celebrating an antibiotic-free Christmas and New Year party" loading="lazy">
     <figcaption>Christmas &amp; New Year party</figcaption>

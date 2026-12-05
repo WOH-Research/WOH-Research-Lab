@@ -1,0 +1,110 @@
+---
+page-layout: full
+pagetitle: "Doan Hoang Minh"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/hoang-minh.jpg){.profile-photo}
+
+::: {.profile-name}
+# Doan Hoang Minh
+:::
+
+::: {.profile-role}
+Undergraduate Student · Medicine
+:::
+
+::: {.profile-institution}
+VinUniversity
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[25minh.dh3@vinuni.edu.vn](mailto:25minh.dh3@vinuni.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Microbiology
+
+Epidemiology
+
+Neuropathology
+
+Cardiovascular pathology
+
+:::
+
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Doan Hoang Minh is a second-year Doctor of Medicine student at VinUniversity with a strong interest in microbiology, epidemiology, cardiovascular pathology and neuropathology, from host–pathogen interactions and microbial pathogenesis to disease transmission, cerebrovascular disease, neuroinflammation and vascular remodeling. Minh is drawn to exploring the mechanisms that underlie disease and translating scientific discoveries into meaningful clinical applications.
+
+
+## Research Interests
+
+- Microbiology: host–pathogen interactions
+- Epidemiology: disease transmission and risk factors
+- Neuropathology: cerebrovascular diseases and brain injury
+- Cardiovascular pathology: vascular remodeling and related disease mechanisms
+
+
+## Education
+
+**Doctor of Medicine (MD)**  
+College of Health Sciences, VinUniversity | In progress (second year)
+
+**High School Diploma**  
+Viet Nam Australia School | 2025
+
+
+## Research Experience
+
+**Assistant @ ViEpidemica**
+
+
+## Honors & Awards
+
+- **2026** — Bronze Medalist, IMBC.
+- **2026** — ViEpidemica Certificate.
+- **2024** — Finalist, ANU STEM Boxes International.
+
+:::::
+
+
+::::::
+
+
+:::::::

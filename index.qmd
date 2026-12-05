@@ -10,10 +10,18 @@ page-layout: full
 ::::: {.hero-copy}
 
 :::: {.eyebrow}
-WOH RESEARCH LAB / VINUNIVERSITY
+[]{.eyebrow-pulse}WOH RESEARCH LAB / VINUNIVERSITY
 ::::
 
-# Translating biological complexity into global solutions.
+```{=html}
+<h1 class="hero-title" aria-label="Translating biological complexity into global solutions.">
+  <span class="ht-line" aria-hidden="true"><span class="ht-word">Translating</span></span>
+  <span class="ht-line" aria-hidden="true"><span class="ht-word ht-grad">biological</span></span>
+  <span class="ht-line" aria-hidden="true"><span class="ht-word ht-grad">complexity</span></span>
+  <span class="ht-line" aria-hidden="true"><span class="ht-word">into global</span></span>
+  <span class="ht-line" aria-hidden="true"><span class="ht-word">solutions<span class="ht-dot">.</span></span></span>
+</h1>
+```
 
 :::: {.hero-text}
 We are a multidisciplinary research team at VinUniversity operating at the intersection of artificial intelligence, clinical medicine, and environmental engineering. By leveraging advanced computational modeling, we translate complex biological data into actionable global solutions.
@@ -86,6 +94,21 @@ Clinical AI & Medical Imaging
 :::::
 
 ::::::
+
+
+```{=html}
+<section class="home-stats" aria-label="Lab at a glance">
+  <div class="home-stats-grid">
+    <div class="home-stat"><span class="home-stat-value home-count" data-count="70" data-suffix="+">70+</span><span class="home-stat-label">publications</span></div>
+    <div class="home-stat"><span class="home-stat-value home-count" data-count="14" data-suffix="">14</span><span class="home-stat-label">researchers</span></div>
+    <div class="home-stat"><span class="home-stat-value home-count" data-count="13" data-suffix="">13</span><span class="home-stat-label">research grants</span></div>
+    <div class="home-stat"><span class="home-stat-value home-count" data-count="9" data-suffix="">9</span><span class="home-stat-label">research awards</span></div>
+  </div>
+</section>
+<div class="home-ticker" aria-hidden="true">
+  <div class="home-ticker-track"><span>One Health &amp; Microbiology</span><i aria-hidden="true">✦</i><span>Computational Molecular Biology</span><i aria-hidden="true">✦</i><span>Clinical AI &amp; Medical Imaging</span><i aria-hidden="true">✦</i><span>One Health &amp; Microbiology</span><i aria-hidden="true">✦</i><span>Computational Molecular Biology</span><i aria-hidden="true">✦</i><span>Clinical AI &amp; Medical Imaging</span><i aria-hidden="true">✦</i><span>One Health &amp; Microbiology</span><i aria-hidden="true">✦</i><span>Computational Molecular Biology</span><i aria-hidden="true">✦</i><span>Clinical AI &amp; Medical Imaging</span><i aria-hidden="true">✦</i><span>One Health &amp; Microbiology</span><i aria-hidden="true">✦</i><span>Computational Molecular Biology</span><i aria-hidden="true">✦</i><span>Clinical AI &amp; Medical Imaging</span><i aria-hidden="true">✦</i></div>
+</div>
+```
 
 
 
@@ -163,57 +186,33 @@ AI applications for clinical medicine, focusing on biomedical computer vision, c
 
 ::::: {.team-showcase}
 
-
-:::: {.team-profile-area}
-
-::: {.team-person}
-
-![](images/teams/team-1.jpg){.team-photo}
-
-[Nguyen Thi Thu Huong]{.team-person-name}  
-[Postdoctoral Researcher]{.team-person-role}
-
-:::
-
-
-::: {.team-person}
-
-![](images/teams/team-2.jpg){.team-photo}
-
-[Hoang Minh Toan]{.team-person-name}  
-[Research Assistant]{.team-person-role}
-
-:::
-
-
-::: {.team-person}
-
-![](images/teams/team-3.jpg){.team-photo}
-
-[Pham Nguyen Thanh Tung]{.team-person-name}  
-[Research Assistant]{.team-person-role}
-
-:::
-
-
-::: {.team-person}
-
-![](images/teams/leader.jpg){.team-photo}
-
-[Woh Pei Yee]{.team-person-name}  
-[Principal Investigator]{.team-person-role}
-
-:::
-
-::::
-
+```{=html}
+<div class="team-wall-area">
+  <div class="face-wall">
+    <a class="face" href="leader.qmd" style="--i:0"><img src="images/teams/leader.jpg" alt="Woh Pei Yee" loading="lazy"><span class="face-tip"><b>Woh Pei Yee</b><small>Principal Investigator</small></span></a>
+    <a class="face" href="people/name-one.qmd" style="--i:1"><img src="images/teams/team-1.jpg" alt="Nguyen Thi Thu Huong" loading="lazy"><span class="face-tip"><b>Nguyen Thi Thu Huong</b><small>Postdoctoral Researcher</small></span></a>
+    <a class="face" href="people/name-three.qmd" style="--i:2"><img src="images/teams/team-3.jpg" alt="Pham Nguyen Thanh Tung" loading="lazy"><span class="face-tip"><b>Pham Nguyen Thanh Tung</b><small>Research Assistant</small></span></a>
+    <a class="face" href="people/name-two.qmd" style="--i:3"><img src="images/teams/team-2.jpg" alt="Hoang Minh Toan" loading="lazy"><span class="face-tip"><b>Hoang Minh Toan</b><small>Research Assistant</small></span></a>
+    <a class="face" href="people/xuan-ngoc.qmd" style="--i:4"><img src="images/teams/xuan-ngoc.jpg" alt="Pham Thi Xuan Ngoc" loading="lazy"><span class="face-tip"><b>Pham Thi Xuan Ngoc</b><small>Research Assistant</small></span></a>
+    <a class="face" href="people/ngoc-khanh.qmd" style="--i:5"><img src="images/teams/ngoc-khanh.jpg" alt="Pham Ngoc Khanh" loading="lazy"><span class="face-tip"><b>Pham Ngoc Khanh</b><small>Research Collaborator</small></span></a>
+    <a class="face" href="people/chi-kien.qmd" style="--i:6"><img src="images/teams/chi-kien.jpg" alt="Phung Chi Kien" loading="lazy"><span class="face-tip"><b>Phung Chi Kien</b><small>Research Collaborator</small></span></a>
+    <a class="face" href="people/dang-khoa.qmd" style="--i:7"><img src="images/teams/dang-khoa.jpg" alt="Nguyen Dang Khoa" loading="lazy"><span class="face-tip"><b>Nguyen Dang Khoa</b><small>Research Scholar</small></span></a>
+    <a class="face" href="people/nhu-anh.qmd" style="--i:8"><img src="images/teams/nhu-anh.jpg" alt="Le Nhu Anh" loading="lazy"><span class="face-tip"><b>Le Nhu Anh</b><small>Undergraduate · Medicine</small></span></a>
+    <a class="face" href="people/ngan-ha.qmd" style="--i:9"><img src="images/teams/ngan-ha.jpg" alt="Nguyen Ngan Ha" loading="lazy"><span class="face-tip"><b>Nguyen Ngan Ha</b><small>Undergraduate · Medicine</small></span></a>
+    <a class="face" href="people/ha-chi.qmd" style="--i:10"><img src="images/teams/ha-chi.jpg" alt="Dao Ha Chi" loading="lazy"><span class="face-tip"><b>Dao Ha Chi</b><small>Undergraduate · Nursing</small></span></a>
+    <a class="face" href="people/tuong-vy.qmd" style="--i:11"><img src="images/teams/tuong-vy.jpg" alt="Le Thi Tuong Vy" loading="lazy"><span class="face-tip"><b>Le Thi Tuong Vy</b><small>Undergraduate · Medicine</small></span></a>
+    <a class="face" href="people/dang-minh.qmd" style="--i:12"><img src="images/teams/dang-minh.jpg" alt="Tran Dang Minh" loading="lazy"><span class="face-tip"><b>Tran Dang Minh</b><small>Undergraduate · Medicine</small></span></a>
+    <a class="face" href="people/hoang-minh.qmd" style="--i:13"><img src="images/teams/hoang-minh.jpg" alt="Doan Hoang Minh" loading="lazy"><span class="face-tip"><b>Doan Hoang Minh</b><small>Undergraduate · Medicine</small></span></a>
+  </div>
+  <p class="team-wall-caption"><strong><span class="home-count" data-count="14">14</span> researchers</strong> across medicine, nursing, pharmacy, AI and environmental engineering, from undergraduates to collaborators across Vietnam.</p>
+</div>
+```
 
 :::: {.team-cta-area}
 
 [↗](team.qmd){.team-orbit}
 
 ::::
-
 
 :::::
 
@@ -234,161 +233,60 @@ AI applications for clinical medicine, focusing on biomedical computer vision, c
 :::::
 
 
-::::: {.simple-list}
-
-:::: {.list-row}
-
-::: {.list-year}
-2026
-:::
-
-::: {.list-body}
-
-#### Rethinking virulence screening in *Klebsiella pneumoniae*: a case for a standardised *Galleria mellonella* infection model
-
-*The Lancet Microbe* · Dr. Peggy Woh
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2026
-:::
-
-::: {.list-body}
-
-#### Development of microbial source tracking markers for detection of human-associated *Clostridium perfringens*
-
-*Water Research* · Nguyen Thi Thu Huong
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2026
-:::
-
-::: {.list-body}
-
-#### Generative models for time-lapse cell datasets: a structured review of GAN and diffusion approaches
-
-*Journal of Computer Science and Cybernetics* · Hoang Minh Toan
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2026
-:::
-
-::: {.list-body}
-
-#### Predicting antimicrobial resistance in *E. coli* using whole-genome sequencing: a machine learning process with natural compound synergy screening
-
-*Journal of Chemistry and Application* · Pham Ngoc Khanh
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2026
-:::
-
-::: {.list-body}
-
-#### A starch propionate–triacetin system for flexible biological tissue preservation: a pilot study in chicken hearts
-
-*Translational Research in Anatomy* · Dao Ha Chi
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2025
-:::
-
-::: {.list-body}
-
-#### Genomic insights into nontyphoidal *Salmonella*: prediction of antimicrobial resistance with whole genome-based machine learning
-
-*International Journal of Antimicrobial Agents* · Dr. Peggy Woh
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2025
-:::
-
-::: {.list-body}
-
-#### Antimicrobial resistance and climate change in the One Health food safety paradigm: a global perspective
-
-*Science of the Total Environment* · Dr. Peggy Woh
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2025
-:::
-
-::: {.list-body}
-
-#### Knowledge and attitudes toward learning disabilities among medical and nursing students in Vietnam: findings from a national cross-sectional survey
-
-*BMC Medical Education* · Nguyen Ngan Ha
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2024
-:::
-
-::: {.list-body}
-
-#### The mixture of *Ganoderma lucidum* and *Cordyceps militaris*: chemical compositions and protective effects against oxidative stress
-
-*Journal of Agriculture and Food Research* · Nguyen Dang Khoa
-
-:::
-
-::::
-
-:::::
+```{=html}
+<div class="pub-cards">
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2026</span><span class="pub-card-venue">The Lancet Microbe</span></div>
+    <h4>Rethinking virulence screening in <em>Klebsiella pneumoniae</em>: a case for a standardised <em>Galleria mellonella</em> infection model</h4>
+    <a class="member-chip" href="leader.qmd"><img src="images/teams/leader.jpg" alt="" loading="lazy"><span>Dr. Peggy Woh</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2026</span><span class="pub-card-venue">Water Research</span></div>
+    <h4>Development of microbial source tracking markers for detection of human-associated <em>Clostridium perfringens</em></h4>
+    <a class="member-chip" href="people/name-one.qmd"><img src="images/teams/team-1.jpg" alt="" loading="lazy"><span>Nguyen Thi Thu Huong</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2026</span><span class="pub-card-venue">Journal of Computer Science and Cybernetics</span></div>
+    <h4>Generative models for time-lapse cell datasets: a structured review of GAN and diffusion approaches</h4>
+    <a class="member-chip" href="people/name-two.qmd"><img src="images/teams/team-2.jpg" alt="" loading="lazy"><span>Hoang Minh Toan</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2026</span><span class="pub-card-venue">Journal of Chemistry and Application</span></div>
+    <h4>Predicting antimicrobial resistance in <em>E. coli</em> using whole-genome sequencing: a machine learning process with natural compound synergy screening</h4>
+    <a class="member-chip" href="people/ngoc-khanh.qmd"><img src="images/teams/ngoc-khanh.jpg" alt="" loading="lazy"><span>Pham Ngoc Khanh</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2026</span><span class="pub-card-venue">Journal of Personalized Medicine</span></div>
+    <h4>Model-informed precision dosing: a conceptual framework for therapeutic drug monitoring integrating machine learning and AI</h4>
+    <a class="member-chip" href="people/chi-kien.qmd"><img src="images/teams/chi-kien.jpg" alt="" loading="lazy"><span>Phung Chi Kien</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2026</span><span class="pub-card-venue">Translational Research in Anatomy</span></div>
+    <h4>A starch propionate–triacetin system for flexible biological tissue preservation: a pilot study in chicken hearts</h4>
+    <a class="member-chip" href="people/ha-chi.qmd"><img src="images/teams/ha-chi.jpg" alt="" loading="lazy"><span>Dao Ha Chi</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2025</span><span class="pub-card-venue">International Journal of Antimicrobial Agents</span></div>
+    <h4>Genomic insights into nontyphoidal <em>Salmonella</em>: prediction of antimicrobial resistance with whole genome-based machine learning</h4>
+    <a class="member-chip" href="leader.qmd"><img src="images/teams/leader.jpg" alt="" loading="lazy"><span>Dr. Peggy Woh</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2025</span><span class="pub-card-venue">Science of the Total Environment</span></div>
+    <h4>Antimicrobial resistance and climate change in the One Health food safety paradigm: a global perspective</h4>
+    <a class="member-chip" href="leader.qmd"><img src="images/teams/leader.jpg" alt="" loading="lazy"><span>Dr. Peggy Woh</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2025</span><span class="pub-card-venue">BMC Medical Education</span></div>
+    <h4>Knowledge and attitudes toward learning disabilities among medical and nursing students in Vietnam: findings from a national cross-sectional survey</h4>
+    <a class="member-chip" href="people/ngan-ha.qmd"><img src="images/teams/ngan-ha.jpg" alt="" loading="lazy"><span>Nguyen Ngan Ha</span></a>
+  </article>
+  <article class="pub-card">
+    <div class="pub-card-top"><span class="pub-card-year">2024</span><span class="pub-card-venue">Journal of Agriculture and Food Research</span></div>
+    <h4>The mixture of <em>Ganoderma lucidum</em> and <em>Cordyceps militaris</em>: chemical compositions and protective effects against oxidative stress</h4>
+    <a class="member-chip" href="people/dang-khoa.qmd"><img src="images/teams/dang-khoa.jpg" alt="" loading="lazy"><span>Nguyen Dang Khoa</span></a>
+  </article>
+</div>
+```
 
 
 [View all publications →](publications.qmd){.text-link}
@@ -410,127 +308,58 @@ AI applications for clinical medicine, focusing on biomedical computer vision, c
 :::::
 
 
-::::: {.simple-list}
-
-:::: {.list-row}
-
-::: {.list-year}
-2026
-:::
-
-::: {.list-body}
-
-#### AI-assisted bacterial identification using colony imaging — USD 100,000
-
-VinUni Innovations in Health Sciences Grant · Dr. Peggy Woh
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2026
-:::
-
-::: {.list-body}
-
-#### Singapore Academies South-East Asia Fellowship (SASEAF)
-
-Fellowship · Dr. Peggy Woh
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2026
-:::
-
-::: {.list-body}
-
-#### Fully Funded Travel Grant, 9th World One Health Congress
-
-Lisbon, Portugal · Nguyen Ngan Ha
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2025
-:::
-
-::: {.list-body}
-
-#### Best Oral Presentation Award
-
-The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN) · Nguyen Thi Thu Huong
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2025
-:::
-
-::: {.list-body}
-
-#### International Research Conference Presentation Grant
-
-Kyoto University Foundation for the Promotion of Education and Research · Nguyen Thi Thu Huong
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2025
-:::
-
-::: {.list-body}
-
-#### Best 2nd Poster Award
-
-3rd International Conference on Biotechnology, Ho Chi Minh City Open University · Nguyen Dang Khoa
-
-:::
-
-::::
-
-
-:::: {.list-row}
-
-::: {.list-year}
-2023
-:::
-
-::: {.list-body}
-
-#### U.S.–ASEAN STIC Seed Grant for AI-powered AMR prediction in *Salmonella*
-
-U.S.–ASEAN Science, Technology, Innovation and Cooperation · Dr. Peggy Woh
-
-:::
-
-::::
-
-:::::
+```{=html}
+<div class="award-tiles">
+  <article class="award-tile award-tile-grant">
+    <div class="award-tile-top"><span class="award-tile-kind">Grant</span><span class="award-tile-year">2026</span></div>
+    <h4>AI-assisted bacterial identification using colony imaging</h4>
+    <span class="award-tile-amount">USD 100,000</span><p>VinUni Innovations in Health Sciences Grant</p>
+    <a class="member-chip" href="leader.qmd"><img src="images/teams/leader.jpg" alt="" loading="lazy"><span>Dr. Peggy Woh</span></a>
+  </article>
+  <article class="award-tile award-tile-fellowship">
+    <div class="award-tile-top"><span class="award-tile-kind">Fellowship</span><span class="award-tile-year">2026</span></div>
+    <h4>Singapore Academies South-East Asia Fellowship (SASEAF)</h4>
+    <p>Singapore Academies</p>
+    <a class="member-chip" href="leader.qmd"><img src="images/teams/leader.jpg" alt="" loading="lazy"><span>Dr. Peggy Woh</span></a>
+  </article>
+  <article class="award-tile award-tile-award">
+    <div class="award-tile-top"><span class="award-tile-kind">Award</span><span class="award-tile-year">2026</span></div>
+    <h4>Outstanding Award (Highest Award), National Youth Science and Technology Conference in Healthcare</h4>
+    <p>Ministry of Health of Vietnam</p>
+    <a class="member-chip" href="people/chi-kien.qmd"><img src="images/teams/chi-kien.jpg" alt="" loading="lazy"><span>Phung Chi Kien</span></a>
+  </article>
+  <article class="award-tile award-tile-grant">
+    <div class="award-tile-top"><span class="award-tile-kind">Grant</span><span class="award-tile-year">2026</span></div>
+    <h4>Fully Funded Travel Grant, 9th World One Health Congress</h4>
+    <p>Lisbon, Portugal</p>
+    <a class="member-chip" href="people/ngan-ha.qmd"><img src="images/teams/ngan-ha.jpg" alt="" loading="lazy"><span>Nguyen Ngan Ha</span></a>
+  </article>
+  <article class="award-tile award-tile-award">
+    <div class="award-tile-top"><span class="award-tile-kind">Award</span><span class="award-tile-year">2025</span></div>
+    <h4>Best Oral Presentation Award</h4>
+    <p>The 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN)</p>
+    <a class="member-chip" href="people/name-one.qmd"><img src="images/teams/team-1.jpg" alt="" loading="lazy"><span>Nguyen Thi Thu Huong</span></a>
+  </article>
+  <article class="award-tile award-tile-grant">
+    <div class="award-tile-top"><span class="award-tile-kind">Grant</span><span class="award-tile-year">2025</span></div>
+    <h4>International Research Conference Presentation Grant</h4>
+    <p>Kyoto University Foundation for the Promotion of Education and Research</p>
+    <a class="member-chip" href="people/name-one.qmd"><img src="images/teams/team-1.jpg" alt="" loading="lazy"><span>Nguyen Thi Thu Huong</span></a>
+  </article>
+  <article class="award-tile award-tile-award">
+    <div class="award-tile-top"><span class="award-tile-kind">Award</span><span class="award-tile-year">2025</span></div>
+    <h4>Best 2nd Poster Award</h4>
+    <p>3rd International Conference on Biotechnology, Ho Chi Minh City Open University</p>
+    <a class="member-chip" href="people/dang-khoa.qmd"><img src="images/teams/dang-khoa.jpg" alt="" loading="lazy"><span>Nguyen Dang Khoa</span></a>
+  </article>
+  <article class="award-tile award-tile-grant">
+    <div class="award-tile-top"><span class="award-tile-kind">Grant</span><span class="award-tile-year">2023</span></div>
+    <h4>U.S.–ASEAN STIC Seed Grant for AI-powered AMR prediction in <em>Salmonella</em></h4>
+    <p>U.S.–ASEAN Science, Technology, Innovation and Cooperation</p>
+    <a class="member-chip" href="leader.qmd"><img src="images/teams/leader.jpg" alt="" loading="lazy"><span>Dr. Peggy Woh</span></a>
+  </article>
+</div>
+```
 
 
 [View all grants & awards →](awards.qmd){.text-link}
@@ -553,6 +382,10 @@ U.S.–ASEAN Science, Technology, Innovation and Cooperation · Dr. Peggy Woh
 
 ```{=html}
 <div class="lab-life-grid">
+  <figure class="lab-life-item" style="--ratio: 0.7583">
+    <img src="images/lab-life/apsic-2026.jpg" width="910" height="1200" alt="Lab members on stage at the APSIC 2026 congress in Kuala Lumpur, holding a certificate of achievement" loading="lazy">
+    <figcaption>APSIC 2026</figcaption>
+  </figure>
   <figure class="lab-life-item" style="--ratio: 1.5213">
     <img src="images/lab-life/christmas-party.jpg" width="1500" height="986" alt="Lab members celebrating an antibiotic-free Christmas and New Year party" loading="lazy">
     <figcaption>Christmas &amp; New Year party</figcaption>
@@ -575,3 +408,135 @@ U.S.–ASEAN Science, Technology, Innovation and Cooperation · Dr. Peggy Woh
 
 
 :::::::
+
+
+```{=html}
+<script>
+  (function () {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    var hasIO = "IntersectionObserver" in window;
+
+    /* ---- count-up numbers ---- */
+    function countUp(el) {
+      var target = +el.dataset.count, suffix = el.dataset.suffix || "", start = null;
+      function frame(now) {
+        if (start === null) start = now;
+        var p = Math.min((now - start) / 1400, 1);
+        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
+        if (p < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    if (!reduce && hasIO) {
+      var countIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { countUp(e.target); countIO.unobserve(e.target); }
+        });
+      }, { threshold: 0.6 });
+      document.querySelectorAll(".home-count[data-count]").forEach(function (el) { countIO.observe(el); });
+    }
+
+    /* ---- scroll reveal, staggered within each group ---- */
+    if (!reduce && hasIO) {
+      var groups = [
+        [".home-stats", ".home-ticker"],
+        [".section-heading"],
+        [".research-card"], [".face"], [".team-wall-caption", ".team-orbit"],
+        [".pub-card"], [".award-tile"], [".lab-life-item"]
+      ];
+      var revealIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("is-in"); revealIO.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+      groups.forEach(function (sel) {
+        document.querySelectorAll(sel.join(",")).forEach(function (el) {
+          var sibs = Array.prototype.indexOf.call(el.parentNode.children, el);
+          var step = el.classList.contains("face") ? 0.045 : 0.08;
+          el.style.setProperty("--rd", Math.min(sibs, 10) * step + "s");
+          el.setAttribute("data-reveal", "");
+          revealIO.observe(el);
+        });
+      });
+      document.documentElement.classList.add("reveal-ready");
+    }
+
+    /* ---- scroll progress bar ---- */
+    if (!reduce) {
+      var bar = document.createElement("div");
+      bar.className = "home-progress";
+      document.body.appendChild(bar);
+      var ticking = false;
+      function setProgress() {
+        var max = document.documentElement.scrollHeight - innerHeight;
+        bar.style.setProperty("--progress", max > 0 ? Math.min(scrollY / max, 1) : 0);
+        ticking = false;
+      }
+      addEventListener("scroll", function () {
+        if (!ticking) { ticking = true; requestAnimationFrame(setProgress); }
+      }, { passive: true });
+      setProgress();
+    }
+
+    if (reduce || !finePointer) return;
+
+    /* ---- hero title gradient follows the cursor ---- */
+    var title = document.querySelector(".hero-title");
+    var copy = document.querySelector(".hero-copy");
+    if (title && copy) {
+      copy.addEventListener("pointermove", function (e) {
+        var r = title.getBoundingClientRect();
+        var x = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        title.classList.add("is-tracking");
+        title.style.setProperty("--gx", (x * 100).toFixed(1) + "%");
+      });
+    }
+
+    /* ---- hero visual 3D tilt + depth parallax ---- */
+    var visual = document.querySelector(".hero-visual");
+    if (visual) {
+      visual.addEventListener("pointermove", function (e) {
+        var r = visual.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        visual.classList.add("is-tracking");
+        visual.style.setProperty("--ry", (x * 10).toFixed(2) + "deg");
+        visual.style.setProperty("--rx", (-y * 8).toFixed(2) + "deg");
+        visual.style.setProperty("--px", (x * 2).toFixed(3));
+        visual.style.setProperty("--py", (y * 2).toFixed(3));
+      });
+      visual.addEventListener("pointerleave", function () {
+        visual.classList.remove("is-tracking");
+        ["--rx", "--ry", "--px", "--py"].forEach(function (p) { visual.style.removeProperty(p); });
+      });
+    }
+
+    /* ---- magnetic hero buttons ---- */
+    document.querySelectorAll(".hero-actions a").forEach(function (btn) {
+      btn.addEventListener("pointermove", function (e) {
+        var r = btn.getBoundingClientRect();
+        btn.style.setProperty("--mx-btn", ((e.clientX - r.left - r.width / 2) * 0.25).toFixed(1) + "px");
+        btn.style.setProperty("--my-btn", ((e.clientY - r.top - r.height / 2) * 0.35).toFixed(1) + "px");
+      });
+      btn.addEventListener("pointerleave", function () {
+        btn.style.removeProperty("--mx-btn");
+        btn.style.removeProperty("--my-btn");
+      });
+    });
+
+    /* ---- cursor spotlight on cards ---- */
+    document.querySelectorAll(".research-card, .pub-card, .award-tile").forEach(function (card) {
+      card.addEventListener("pointermove", function (e) {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--sx", (e.clientX - r.left).toFixed(0) + "px");
+        card.style.setProperty("--sy", (e.clientY - r.top).toFixed(0) + "px");
+      });
+      card.addEventListener("pointerleave", function () {
+        card.style.removeProperty("--sx");
+        card.style.removeProperty("--sy");
+      });
+    });
+  })();
+</script>
+```

@@ -3,6 +3,7 @@ project:
 
 website:
   title: "WOH Research Lab"
+  favicon: images/favicon.png
   navbar:
     left:
       - text: "Home"

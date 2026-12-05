@@ -6378,3 +6378,909 @@ main.content:has(> .leader-page) > #title-block-header {
     width: 100%;
   }
 }
+
+
+/* =========================================================
+   HOME — STATS BAND, TICKER, TEAM WALL, CARD LISTS
+   ========================================================= */
+
+/* ---- stats band ---- */
+
+.home-stats {
+  position: relative;
+  overflow: hidden;
+  margin: 12px 0 0;
+  padding: 46px 52px;
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(200, 53, 56, 0.35), transparent 42%),
+    radial-gradient(circle at 92% 110%, rgba(83, 109, 161, 0.55), transparent 48%),
+    var(--vin-blue-dark);
+  box-shadow: 0 30px 60px rgba(31, 49, 84, 0.22);
+}
+
+.home-stats::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent);
+  pointer-events: none;
+}
+
+.home-stats-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.home-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 28px;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.home-stat:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.home-stat-value {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(2.6rem, 4.6vw, 4.2rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.055em;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.home-stat-label {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+
+/* ---- research keyword ticker ---- */
+
+.home-ticker {
+  overflow: hidden;
+  margin: 34px 0 6px;
+  padding: 6px 0;
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+
+.home-ticker-track {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  width: max-content;
+  animation: home-ticker 60s linear infinite;
+}
+
+.home-ticker:hover .home-ticker-track {
+  animation-play-state: paused;
+}
+
+.home-ticker span {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  color: rgba(17, 19, 24, 0.78);
+}
+
+.home-ticker i {
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--vin-red);
+}
+
+@keyframes home-ticker {
+  to { transform: translateX(calc(-50% - 14px)); }
+}
+
+
+/* ---- research card icons ---- */
+
+.research-card .card-index {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.research-card .card-index::after {
+  content: "";
+  width: 42px;
+  height: 42px;
+  background: var(--vin-blue);
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+  transition:
+    transform 0.5s cubic-bezier(.16, 1, .3, 1),
+    background 0.35s ease;
+}
+
+.research-card:hover .card-index::after {
+  background: var(--vin-red);
+  transform: rotate(-8deg) scale(1.12);
+}
+
+.research-card:nth-child(1) {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.8c-3.6 4.5-6.2 8-6.2 11a6.2 6.2 0 0 0 12.4 0c0-3-2.6-6.5-6.2-11z'/%3E%3Ccircle cx='10' cy='14.5' r='1.6'/%3E%3Ccircle cx='14.2' cy='12' r='1'/%3E%3Ccircle cx='13.6' cy='16.6' r='0.9'/%3E%3C/svg%3E");
+}
+
+.research-card:nth-child(2) {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 2.5c0 5 10 5 10 9.5s-10 4.5-10 9.5'/%3E%3Cpath d='M17 2.5c0 5-10 5-10 9.5s10 4.5 10 9.5'/%3E%3Cpath d='M8.6 6h6.8M8.6 18h6.8M10 9.2h4M10 14.8h4'/%3E%3C/svg%3E");
+}
+
+.research-card:nth-child(3) {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8V5a1.5 1.5 0 0 1 1.5-1.5h3M16 3.5h3A1.5 1.5 0 0 1 20.5 5v3M20.5 16v3a1.5 1.5 0 0 1-1.5 1.5h-3M8 20.5H5A1.5 1.5 0 0 1 3.5 19v-3'/%3E%3Cpath d='M6.5 12s2-3.6 5.5-3.6 5.5 3.6 5.5 3.6-2 3.6-5.5 3.6S6.5 12 6.5 12z'/%3E%3Ccircle cx='12' cy='12' r='1.5'/%3E%3C/svg%3E");
+}
+
+
+/* ---- team face wall ---- */
+
+.team-wall-area {
+  min-width: 0;
+}
+
+.face-wall {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 22px 12px;
+  padding: 10px 0;
+}
+
+.face {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translateY(-7px);
+  transition: transform 0.5s cubic-bezier(.16, 1, .3, 1);
+}
+
+.face:nth-child(even) {
+  transform: translateY(9px);
+}
+
+.face img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 10%;
+  border-radius: 50%;
+  border: 4px solid var(--paper);
+  box-shadow: 0 12px 28px rgba(23, 31, 48, 0.13);
+  filter: saturate(0.85);
+  transition:
+    filter 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.face:hover,
+.face:focus-visible {
+  z-index: 5;
+  transform: translateY(-14px) scale(1.12);
+}
+
+.face:hover img,
+.face:focus-visible img {
+  filter: saturate(1.05);
+  box-shadow: 0 20px 40px rgba(23, 31, 48, 0.24);
+}
+
+.face-tip {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 12px);
+  z-index: 10;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: var(--ink);
+  color: #fff;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 8px) scale(0.89);
+  transition:
+    opacity 0.3s ease,
+    transform 0.4s cubic-bezier(.16, 1, .3, 1);
+}
+
+.face-tip b {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.face-tip small {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.56rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+@media (hover: hover) and (min-width: 701px) {
+  .face-tip {
+    display: flex;
+  }
+
+  .face:hover .face-tip,
+  .face:focus-visible .face-tip {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(0.89);
+  }
+}
+
+.team-wall-caption {
+  max-width: 560px;
+  margin: 40px 0 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.team-wall-caption strong {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+
+/* ---- shared member chip ---- */
+
+.member-chip {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 9px;
+  margin-top: auto;
+  padding: 4px 13px 4px 4px;
+  border-radius: 999px;
+  background: rgba(49, 74, 122, 0.08);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.member-chip img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 10%;
+}
+
+.member-chip:hover {
+  background: var(--vin-blue);
+  color: #fff;
+}
+
+
+/* ---- publication cards ---- */
+
+.pub-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.pub-card,
+.award-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow: hidden;
+  padding: 26px 28px;
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.5);
+  transition:
+    transform 0.45s cubic-bezier(.16, 1, .3, 1),
+    box-shadow 0.45s ease,
+    border-color 0.45s ease,
+    background 0.45s ease;
+}
+
+.pub-card::before,
+.award-tile::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--vin-blue), var(--vin-red));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s cubic-bezier(.16, 1, .3, 1);
+}
+
+.pub-card:hover,
+.award-tile:hover {
+  transform: translateY(-6px);
+  border-color: rgba(49, 74, 122, 0.22);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 22px 46px rgba(23, 31, 48, 0.09);
+}
+
+.pub-card:hover::before,
+.award-tile:hover::before {
+  transform: scaleX(1);
+}
+
+.pub-card-top,
+.award-tile-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pub-card-year {
+  flex: none;
+  padding: 4px 9px;
+  border: 1px solid rgba(200, 53, 56, 0.35);
+  border-radius: 999px;
+  font-weight: 600;
+  color: var(--vin-red);
+}
+
+.pub-card-venue {
+  color: var(--muted);
+}
+
+.pub-card-venue em {
+  font-style: normal;
+}
+
+.pub-card h4,
+.award-tile h4 {
+  margin: 0;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.38;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+
+/* ---- award tiles ---- */
+
+.award-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.award-tile {
+  gap: 12px;
+  padding: 22px 22px 20px;
+}
+
+.award-tile h4 {
+  font-size: 1rem;
+  line-height: 1.34;
+}
+
+.award-tile p {
+  margin: 0 0 6px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.award-tile-kind {
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.award-tile-grant .award-tile-kind {
+  background: rgba(49, 74, 122, 0.1);
+  color: var(--vin-blue);
+}
+
+.award-tile-award .award-tile-kind {
+  background: rgba(200, 53, 56, 0.1);
+  color: var(--vin-red);
+}
+
+.award-tile-fellowship .award-tile-kind {
+  background: rgba(17, 19, 24, 0.08);
+  color: var(--ink);
+}
+
+.award-tile-year {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+.award-tile-amount {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--vin-blue);
+}
+
+
+/* ---- responsive ---- */
+
+@media (max-width: 1100px) {
+  .award-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .home-stats {
+    padding: 34px 30px;
+  }
+
+  .home-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 30px;
+  }
+
+  .home-stat:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .pub-cards,
+  .award-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .pub-card {
+    padding: 22px;
+  }
+
+  .face-wall {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 10px;
+  }
+
+  .face,
+  .face:nth-child(even) {
+    width: calc((100% - 40px) / 5);
+    transform: none;
+  }
+
+  .face:hover {
+    transform: translateY(-6px) scale(1.08);
+  }
+
+  .team-wall-caption {
+    margin-top: 30px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 650px) {
+  .home-stats {
+    border-radius: 24px;
+    padding: 28px 22px;
+  }
+
+  .home-stat {
+    padding: 0 0 0 18px;
+  }
+
+  .home-stat-value {
+    font-size: 2.5rem;
+  }
+
+  .home-stat-label {
+    font-size: 0.6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-ticker-track {
+    animation: none;
+  }
+
+  .face,
+  .pub-card,
+  .award-tile {
+    transition: none;
+  }
+}
+
+
+/* =========================================================
+   HOME — ANIMATED HERO TITLE
+   ========================================================= */
+
+.hero-title .ht-line {
+  display: block;
+  overflow: hidden;
+  padding: 0 0.04em 0.11em 0;
+  margin-bottom: -0.11em;
+}
+
+.hero-title .ht-word {
+  display: inline-block;
+  animation: ht-rise 1.1s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.hero-title .ht-line:nth-child(1) .ht-word { animation-delay: 0.05s; }
+.hero-title .ht-line:nth-child(2) .ht-word { animation-delay: 0.14s; }
+.hero-title .ht-line:nth-child(3) .ht-word { animation-delay: 0.23s; }
+.hero-title .ht-line:nth-child(4) .ht-word { animation-delay: 0.32s; }
+.hero-title .ht-line:nth-child(5) .ht-word { animation-delay: 0.41s; }
+
+@keyframes ht-rise {
+  from { transform: translateY(105%) rotate(2deg); }
+  to   { transform: none; }
+}
+
+/* gradient words: colours from the hero capsules, follow the cursor */
+
+.hero-title .ht-grad {
+  background-image: linear-gradient(
+    100deg,
+    var(--vin-blue-dark) 0%,
+    var(--vin-blue) 22%,
+    var(--vin-red) 48%,
+    #E2774F 58%,
+    var(--vin-blue) 80%,
+    var(--vin-blue-dark) 100%
+  );
+  background-size: 240% 100%;
+  background-position: var(--gx, 0%) 50%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transition: background-position 1.2s cubic-bezier(.16, 1, .3, 1);
+}
+
+.hero-title:not(.is-tracking) .ht-grad {
+  animation:
+    ht-rise 1.1s cubic-bezier(.16, 1, .3, 1) both,
+    ht-shimmer 9s ease-in-out 1.4s infinite alternate;
+}
+
+.hero-title .ht-line:nth-child(2) .ht-grad { animation-delay: 0.14s, 1.4s; }
+.hero-title .ht-line:nth-child(3) .ht-grad { animation-delay: 0.23s, 1.6s; }
+
+@keyframes ht-shimmer {
+  from { background-position: 0% 50%; }
+  to   { background-position: 100% 50%; }
+}
+
+.hero-title .ht-dot {
+  display: inline-block;
+  color: var(--vin-red);
+  animation: ht-dot-pop 0.7s cubic-bezier(.34, 1.56, .64, 1) 0.95s both;
+}
+
+@keyframes ht-dot-pop {
+  from { transform: scale(0); }
+  to   { transform: scale(1); }
+}
+
+/* live pulse in the eyebrow */
+
+.eyebrow-pulse {
+  position: relative;
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 12px 1px 0;
+  border-radius: 50%;
+  background: var(--vin-red);
+  vertical-align: middle;
+}
+
+.eyebrow-pulse::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--vin-red);
+  animation: eyebrow-pulse 2.2s ease-out infinite;
+}
+
+@keyframes eyebrow-pulse {
+  from { transform: scale(1); opacity: 0.55; }
+  to   { transform: scale(3.4); opacity: 0; }
+}
+
+/* hero copy below the title fades in after it */
+
+.hero-copy .hero-text,
+.hero-copy .hero-actions,
+.hero-copy .hero-meta {
+  animation: hero-fade 0.9s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.hero-copy .hero-text    { animation-delay: 0.55s; }
+.hero-copy .hero-actions { animation-delay: 0.68s; }
+.hero-copy .hero-meta    { animation-delay: 0.8s; }
+
+.hero-visual-wrap {
+  animation: hero-fade 1.2s cubic-bezier(.16, 1, .3, 1) 0.3s both;
+}
+
+@keyframes hero-fade {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: none; }
+}
+
+
+/* =========================================================
+   HOME — POINTER INTERACTIONS
+   ========================================================= */
+
+/* hero visual follows the cursor in 3D; capsules and chips drift by depth */
+
+.hero-visual.is-tracking {
+  transform:
+    perspective(1500px)
+    rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg))
+    scale(1.015);
+  transition:
+    transform 0.25s ease-out,
+    border-radius 0.75s cubic-bezier(.16, 1, .3, 1),
+    box-shadow 0.75s cubic-bezier(.16, 1, .3, 1);
+}
+
+.hero-visual .capsule,
+.hero-visual .floating-chip {
+  translate:
+    calc(var(--px, 0) * var(--depth, 10px))
+    calc(var(--py, 0) * var(--depth, 10px));
+  transition:
+    transform 0.75s cubic-bezier(.16, 1, .3, 1),
+    translate 0.35s ease-out,
+    filter 0.4s ease,
+    box-shadow 0.4s ease,
+    background 0.35s ease;
+}
+
+.hero-visual .cap-1 { --depth: 14px; }
+.hero-visual .cap-2 { --depth: -22px; }
+.hero-visual .cap-3 { --depth: 18px; }
+.hero-visual .cap-4 { --depth: -12px; }
+.hero-visual .chip-1 { --depth: 30px; }
+.hero-visual .chip-2 { --depth: 36px; }
+.hero-visual .chip-3 { --depth: 26px; }
+
+.hero-visual .floating-chip:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+/* magnetic hero buttons */
+
+.hero-actions a {
+  translate: var(--mx-btn, 0) var(--my-btn, 0);
+  transition:
+    translate 0.3s cubic-bezier(.16, 1, .3, 1),
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* spotlight that follows the cursor across cards */
+
+.research-card,
+.pub-card,
+.award-tile {
+  background-image: radial-gradient(
+    320px circle at var(--sx, -400px) var(--sy, -400px),
+    rgba(83, 109, 161, 0.13),
+    transparent 62%
+  );
+}
+
+/* scroll progress bar */
+
+.home-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2000;
+  height: 3px;
+  background: linear-gradient(90deg, var(--vin-blue), var(--vin-red));
+  transform: scaleX(var(--progress, 0));
+  transform-origin: left;
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   HOME — SCROLL REVEAL (only when JS + motion are allowed)
+   ========================================================= */
+
+.reveal-ready [data-reveal] {
+  opacity: 0;
+  translate: 0 34px;
+  transition:
+    opacity 0.9s cubic-bezier(.16, 1, .3, 1) var(--rd, 0s),
+    translate 0.9s cubic-bezier(.16, 1, .3, 1) var(--rd, 0s),
+    transform 0.45s cubic-bezier(.16, 1, .3, 1),
+    box-shadow 0.45s ease,
+    border-color 0.45s ease,
+    background-color 0.45s ease;
+}
+
+.reveal-ready [data-reveal].is-in {
+  opacity: 1;
+  translate: 0 0;
+}
+
+.reveal-ready .face[data-reveal] {
+  translate: 0 0;
+  scale: 0.4;
+  transition:
+    opacity 0.6s ease var(--rd, 0s),
+    scale 0.75s cubic-bezier(.34, 1.56, .64, 1) var(--rd, 0s),
+    transform 0.5s cubic-bezier(.16, 1, .3, 1);
+}
+
+.reveal-ready .face[data-reveal].is-in {
+  scale: 1;
+}
+
+.reveal-ready .section-heading[data-reveal] h2 {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1.1s cubic-bezier(.16, 1, .3, 1) 0.1s;
+}
+
+.reveal-ready .section-heading[data-reveal].is-in h2 {
+  clip-path: inset(0 0 0 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-title .ht-word,
+  .hero-title .ht-grad,
+  .hero-title .ht-dot,
+  .hero-copy .hero-text,
+  .hero-copy .hero-actions,
+  .hero-copy .hero-meta,
+  .hero-visual-wrap,
+  .eyebrow-pulse::after {
+    animation: none;
+  }
+
+  .home-progress {
+    display: none;
+  }
+}
+
+.research-card:hover,
+.pub-card:hover,
+.award-tile:hover {
+  background-image: radial-gradient(
+    320px circle at var(--sx, -400px) var(--sy, -400px),
+    rgba(83, 109, 161, 0.13),
+    transparent 62%
+  );
+}
+
+
+/* Tighter gap between the hero and the stats band */
+
+.home-page .hero-shell {
+  min-height: auto;
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+@media (max-width: 700px) {
+  .home-page .hero-shell {
+    padding-top: 20px;
+    padding-bottom: 32px;
+  }
+}
+
+/* Home: drop Quarto's empty title block and top spacing above the hero */
+
+main.content:has(.home-page) {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+main.content:has(.home-page) > #title-block-header {
+  display: none;
+}
+
+
+/* Home: soft drifting glow behind the hero title (same as other page heroes) */
+
+.hero-copy {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero-copy::before,
+.hero-copy::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+  animation: page-hero-drift 14s ease-in-out infinite alternate;
+}
+
+.hero-copy::before {
+  width: 380px;
+  height: 380px;
+  top: 30px;
+  left: -60px;
+  background: rgba(49, 74, 122, 0.16);
+}
+
+.hero-copy::after {
+  width: 300px;
+  height: 300px;
+  top: 230px;
+  left: 300px;
+  background: rgba(200, 53, 56, 0.13);
+  animation-delay: -7s;
+}
+
+@media (max-width: 700px) {
+  .hero-copy::before {
+    width: 240px;
+    height: 240px;
+    left: -40px;
+  }
+
+  .hero-copy::after {
+    width: 200px;
+    height: 200px;
+    top: 170px;
+    left: auto;
+    right: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy::before,
+  .hero-copy::after {
+    animation: none;
+  }
+}

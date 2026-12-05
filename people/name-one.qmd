@@ -119,6 +119,29 @@ National Economic University (Hanoi, Vietnam) | Aug 2013 – Jul 2017
 - Coordinated the design and delivery of machine learning training programs that equipped computer science students with AI skills and facilitated industry internship placements.
 - Planned and coordinated government-sponsored technology events, including summits, hackathons, and networking sessions, engaging stakeholders from academia, industry, and the startup ecosystem.
 
+
+## Publications
+
+### Journal Articles
+
+- **2026** — Development of microbial source tracking markers for detection of human-associated *Clostridium perfringens*. T. T. H. Nguyen, T. Nakanishi, R. Gomi, S. Itoh. *Water Research* 298, 125814. [DOI](https://doi.org/10.1016/j.watres.2026.125814)
+- **2025** — QMRA for assessing treatment needs of surface water for drinking: trends and challenges in fecal pathogen quantification. T. T. H. Nguyen, M. Yasui, J. Zeng, T. Nakanishi, S. Itoh. *Journal of Water and Health* 23(10), 1269–1285. [DOI](https://doi.org/10.2166/wh.2025.096)
+- **2025** — Cosubstrates in azo dye decolorization: from conventional anaerobic systems to microbial fuel cells. T. H. Nguyen, A-V. Nguyen, T. T. H. Nguyen, T. Hidaka, T. Fujiwara, T. Watari, T. Yamaguchi. *Bioresource Technology* 436, 132962. [DOI](https://doi.org/10.1016/j.biortech.2025.132962)
+- **2023** — Synthesis and optimization of visible-light-driven g-C₃N₄/CoMoO₄ for the removal of Tetracycline. T. T. H. Nguyen, T. V. H. Tran, P. M. Nguyen, I. Kasuga. *Journal of Water and Environment Technology* 21(1), 1–18. [DOI](https://doi.org/10.2965/jwet.22-060)
+
+### Conference Presentations
+
+- **2025** — Microbial source tracking markers as reliable indicators of protozoa in surface water. T. T. H. Nguyen, T. Muroyama, Y. Arai, Y. Morise, T. Nakanishi, M. Yasui, S. Itoh. 31st KAIST-KU-NTU-NUS Symposium on Environmental Engineering (31st KKNN), Kyoto, Japan.
+- **2025** — Development of human-specific genetic markers in *Clostridium perfringens* for microbial source tracking. T. T. H. Nguyen, T. Nakanishi, R. Gomi, S. Itoh. 22nd Health Related Water Microbiology Conference (IWC-WM2025), Amersfoort, Netherlands.
+- **2022** — Synthesis and optimization of visible-light-driven g-C₃N₄/CoMoO₄ for the application of Tetracycline antibiotic removal. T. T. H. Nguyen, T. V. H. Tran, P. M. Nguyen, I. Kasuga. Water and Environment Technology Conference (WET2022), virtual.
+- **2021** — Synthesis of g-C₃N₄/CoMoO₄ visible light active heterojunction photocatalyst for enhanced removal of antibiotic in the aqueous environment. T. T. H. Nguyen, T. V. H. Tran, P. M. Nguyen. 15th AUN/SEED-Net Regional Conference in Environmental Engineering (SEED-RCEnvE2021), virtual.
+
+### In Progress
+
+- **Under review** — Management of surface water resources: significance of artificial intelligence in water sustainability. T. V. H. Tran, T. T. H. Nguyen, et al. In *Artificial Intelligence Driven Strategies for Conservation of Surface Water Resources*, CRC Press.
+- **In preparation** — Microbial source tracking markers for protozoan risk assessment: evaluation and QMRA-based thresholds in a wastewater-impacted watershed. T. T. H. Nguyen, T. Nakanishi, Y. Arai, Y. Morise, T. Muroyama, M. Yasui, S. Itoh.
+
+
 :::::
 
 

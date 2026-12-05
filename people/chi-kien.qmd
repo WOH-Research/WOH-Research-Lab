@@ -1,0 +1,129 @@
+---
+page-layout: full
+pagetitle: "Phung Chi Kien"
+---
+
+::::::: {.profile-page}
+
+
+:::::: {.profile-back}
+[← BACK TO TEAM](../team.qmd)
+::::::
+
+
+:::::: {.profile-hero}
+
+![](../images/teams/chi-kien.jpg){.profile-photo}
+
+::: {.profile-name}
+# Phung Chi Kien
+:::
+
+::: {.profile-role}
+Research Collaborator
+:::
+
+::: {.profile-institution}
+Hanoi University of Pharmacy
+:::
+
+::::::
+
+
+:::::: {.profile-layout}
+
+
+::::: {.profile-sidebar}
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+CONTACT
+:::
+
+[kienpc@hup.edu.vn](mailto:kienpc@hup.edu.vn)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+LINKS
+:::
+
+[ORCID →](https://orcid.org/0009-0001-0680-323X)
+
+[LINKEDIN →](https://www.linkedin.com/in/kienpc/)
+
+:::
+
+
+::: {.profile-sidebar-block}
+
+::: {.profile-label}
+RESEARCH AREAS
+:::
+
+Population pharmacokinetics
+
+Model-informed precision dosing
+
+Therapeutic drug monitoring
+
+Pharmacometrics
+
+AI in healthcare
+
+:::
+
+
+:::::
+
+
+::::: {.profile-main}
+
+## Biography
+
+Phung Chi Kien is a lecturer in the Department of Clinical Pharmacy, Faculty of Pharmacology & Clinical Pharmacy at Hanoi University of Pharmacy, Vietnam, and a research collaborator with VinUniversity. Kien's research centres on population pharmacokinetic modeling, model-informed precision dosing, Bayesian therapeutic drug monitoring and pharmacometrics, together with the application of artificial intelligence and machine learning in healthcare.
+
+
+## Research Interests
+
+- Population pharmacokinetic (PopPK) modeling
+- Model-informed precision dosing (MIPD)
+- Bayesian therapeutic drug monitoring
+- Pharmacometrics and pharmacogenomics
+- Artificial intelligence and machine learning in healthcare
+- Clinical pharmacology and precision medicine
+
+
+## Publications
+
+### Journal Articles
+
+- **2026** — Clinical factors associated with early vancomycin exposure target attainment in hospitalized children: a Bayesian therapeutic drug monitoring study. Phung CK, Vo TN, Do PMC, Tran PN, Nguyen LP, Vu MH, Nguyen TT, Nguyen TH, Le BH. *World Journal of Experimental Medicine* (in press). [DOI](https://doi.org/10.5493/wjem.126496)
+- **2026** — Pharmacokinetic model of isoniazid and acetylisoniazid in Vietnamese tuberculosis patients: effects of NAT2 acetylator phenotype and clinical covariates. Le TA, Le HB, Phung CK, Vu DMA, Nong TH, Hoang LM, Le HM, Nguyen PL, Pham HM, Le LT, Nguyen HLT. *Journal of Applied Pharmaceutical Science*. [DOI](https://doi.org/10.1177/22313354261457076)
+- **2026** — Model-informed precision dosing: conceptual framework for therapeutic drug monitoring integrating machine learning and artificial intelligence within population health informatics. Le J, Le HN, Nguyen G, Kim R, Avedissian SN, Vo C, Le BH, Nguyen TH, Nguyen DT, Do DH, Le B, Nguyen AP, Tran T, Phung CK, Vu DAM, Singh K, Sitapati AM. *Journal of Personalized Medicine* 16(2):76. [DOI](https://doi.org/10.3390/jpm16020076)
+- **2025** — Model-informed precision dosing of vancomycin in Vietnamese children: innovative midpoint concentration monitoring using 2 Bayesian programs. Le BH, Phung CK, Yip O, Gupta A, Phan TL, Lai H, Hoang L, Nguyen TH, Nguyen TD, Nguyen TT, Nguyen TLH, Le J. *Therapeutic Drug Monitoring*. [DOI](https://doi.org/10.1097/FTD.0000000000001323)
+- **2024** — Population pharmacokinetic modeling and convenient sampling of midpoint concentration for therapeutic drug monitoring of vancomycin in Vietnamese pediatric patients. Le Ba Hai, Phung Chi Kien, Nguyen Thi Dua, Nguyen Trong Hao, Vu Manh Hung, Nguyen Thanh Hai, Jennifer Le, Nguyen Thi Lien Huong. *Pharmaceutical Sciences Asia*. [DOI](https://doi.org/10.29090/psa.2024.03.24.AP0723)
+
+### Conference Presentations
+
+- **2026** — Toward precision dosing of vancomycin in continuous renal replacement therapy: a population pharmacokinetic modeling approach. Phung Chi Kien et al. 25th Asian Conference on Clinical Pharmacy (ACCP) (presenter).
+- **2024** — Population pharmacokinetic modeling and convenient sampling of midpoint concentration for therapeutic drug monitoring of vancomycin in Vietnamese pediatric patients. Le Ba Hai, Phung Chi Kien et al. 4th ASEAN PharmNNet 2024 & 2024 US-Thai Pharmacy Consortium Conference (presenter).
+- **2023** — A population pharmacokinetic model for individualized dosage regimens of vancomycin in Vietnamese pediatric patients. Phung Chi Kien et al. Asian Federation for Pharmaceutical Sciences (AFPS 2023) (presenter).
+
+
+## Awards
+
+- **2026** — Outstanding Award (highest award), 23rd National Youth Science and Technology Conference in the Healthcare Sector, Ministry of Health of Vietnam & Central Committee of the Ho Chi Minh Communist Youth Union.
+- **2026** — VINIF Scholarship, Science Talent Summer Camp in Health Sciences, VinFuture Foundation / VINIF.
+
+:::::
+
+
+::::::
+
+
+:::::::

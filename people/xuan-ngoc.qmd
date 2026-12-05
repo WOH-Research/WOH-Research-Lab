@@ -13,9 +13,7 @@ pagetitle: "Pham Thi Xuan Ngoc (Lisa)"
 
 :::::: {.profile-hero}
 
-::: {.person-card-placeholder .profile-placeholder}
-XN
-:::
+![](../images/teams/xuan-ngoc.jpg){.profile-photo}
 
 ::: {.profile-name}
 # Pham Thi Xuan Ngoc (Lisa)

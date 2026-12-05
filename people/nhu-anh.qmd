@@ -112,7 +112,7 @@ Korean (TOPIK I)
 
 ## Biography
 
-I am Lê Như Anh, a second-year Doctor of Medicine student at VinUniversity and a research volunteer at WOH Research Lab, interested in how AI, machine learning and computer vision can power smart healthcare, from reading medical images and computer-aided diagnosis to catching health risks early. My research so far has been in antimicrobial resistance: collecting survey data on community antibiotic use (presented as an e-poster at APSIC 2026), screening the literature for a review of AI in AMR, and extracting data for a study on resistance genes in soil. I also designed, built and maintain this lab website.
+Lê Như Anh is a second-year Doctor of Medicine student at VinUniversity and a research volunteer at WOH Research Lab, interested in how AI, machine learning and computer vision can power smart healthcare, from reading medical images and computer-aided diagnosis to catching health risks early. Như Anh's research so far has been in antimicrobial resistance: collecting survey data on community antibiotic use, screening the literature for a review of AI in AMR, and extracting data for a study on resistance genes in soil. Như Anh also designed, built and maintains this lab website.
 
 
 ## Research Interests
@@ -131,7 +131,7 @@ I am Lê Như Anh, a second-year Doctor of Medicine student at VinUniversity and
 College of Health Sciences, VinUniversity | 2025 – Present · Class Representative, MD Cohort 6
 
 **U.S. High School Diploma**\
-Mizzou Academy, University of Missouri | 2022 – 2025 · GPA 3.9/4.0
+Mizzou Academy, University of Missouri | 2022 – 2025 · GPA 3.98/4.0
 
 
 ## Research Experience

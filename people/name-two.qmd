@@ -115,6 +115,14 @@ Hoang Minh Toan is an AI Researcher specializing in computational biology and me
 * Developed AI-agent workflows for translation, OCR, and quality checking.
 * Deployed and synchronized LLM services across remote servers.
 
+
+## Publications
+
+- **2026** — Generative models for time-lapse cell datasets: a structured review of GAN and diffusion approaches. *Journal of Computer Science and Cybernetics*.
+- **2026** — Robust multi-view discovery of dynamic cell states via probabilistic CCA fusion and deterministic HMM smoothing. Minh Toan Hoang, Tien-Dung Do. Proceedings of the 16th International Conference on Biomedical Engineering and Technology (ICBET), in press.
+- **2025** — Unsupervised discovery of dynamic cell states via GNN and hidden Markov models. Minh Toan Hoang, Viet Quang Nguyen, Xuan Truong Dinh, Mazlee Bin Mazalan, Tien-Dung Do. Proceedings of the 15th International Conference on Biomedical Engineering and Technology (ICBET), IEEE. [DOI](https://doi.org/10.1109/ICBET66094.2025.11470241)
+
+
 :::::
 
 
